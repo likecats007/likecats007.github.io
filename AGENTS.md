@@ -20,3 +20,8 @@ Consult these guides before working on related tasks:
 - [Adding or managing content](https://docs.astro.build/en/guides/content-collections/)
 - [Adding styles or using Tailwind](https://docs.astro.build/en/guides/styling/)
 - [Supporting multiple languages](https://docs.astro.build/en/guides/internationalization/)
+
+
+## Blog content defaults
+
+- In blog glossary or term-definition sections, use one collapsed `<details class="term-slide">` disclosure per term instead of a full glossary table. This keeps long posts compact and uses the site styling in `src/styles/terminal.css`.
