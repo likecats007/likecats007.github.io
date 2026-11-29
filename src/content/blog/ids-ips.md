@@ -1,7 +1,7 @@
 ---
 title: "IDS/IPS에 대해 알아보자"
 description: "침입 탐지 및 방지 시스템의 동작 원리, 유형, 활용 방법, 장단점과 차이를 정리한다."
-pubDate: 2026-11-29
+pubDate: "2026-11-29T15:32"
 category: "블로그/기술문서"
 tags:
   - 보안
