@@ -29,3 +29,4 @@ Consult these guides before working on related tasks:
 - In blog articles, keep source links in the final `참고 자료` section; avoid repeating inline citation links in the body when that section is present.
 
 - For emphasis in blog posts, use HTML `<strong>...</strong>` instead of Markdown `**...**`; the current generated pages display the asterisks literally.
+- Ensure glossary tables fit within mobile viewports; keep the `max-width: 640px` override in `src/styles/terminal.css` so terms and descriptions wrap without causing page-level horizontal overflow.
