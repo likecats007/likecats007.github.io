@@ -68,8 +68,8 @@ body {
 
 /* ---------- CRT overlays ---------- */
 
-/* scanlines */
-body::before {
+/* Keep the CRT texture inside the content layer so clean photos can sit above it. */
+.crt::before {
   content: '';
   position: fixed;
   inset: 0;
@@ -84,8 +84,7 @@ body::before {
   );
 }
 
-/* vignette */
-body::after {
+.crt::after {
   content: '';
   position: fixed;
   inset: 0;
@@ -100,6 +99,7 @@ body::after {
 
 /* subtle flicker on everything */
 .crt {
+  position: relative;
   animation: flicker 4s infinite;
 }
 
@@ -514,10 +514,18 @@ button {
 }
 
 .post-hero {
-  width: 100%;
+  width: min(100%, 920px);
   height: auto;
+  max-height: min(65vh, 720px);
+  object-fit: contain;
   display: block;
-  margin-bottom: 28px;
+  margin: 0 auto 28px;
+  border: 1px solid var(--fg-dim);
+  padding: 6px;
+  background: var(--bg-deep);
+  filter: none;
+  position: relative;
+  z-index: 102;
 }
 
 .post-nav {
@@ -632,12 +640,19 @@ button {
 }
 
 .prose img {
+  width: auto;
   max-width: 100%;
+  max-height: min(72vh, 760px);
   height: auto;
+  object-fit: contain;
   display: block;
-  border: 1px solid var(--fg);
-  padding: 4px;
-  filter: var(--img-filter);
+  margin: 0 auto;
+  border: 1px solid var(--fg-dim);
+  padding: 6px;
+  background: var(--bg-deep);
+  filter: none;
+  position: relative;
+  z-index: 102;
 }
 
 /* Screenshots in practice reports stay readable without overwhelming the prose. */
@@ -651,6 +666,7 @@ button {
 
 .prose .result-shot img {
   width: 100%;
+  max-height: none;
   /* Keep evidence screenshots in their original colors, not CRT-tinted. */
   filter: none;
 }
@@ -708,8 +724,7 @@ button {
   white-space: nowrap;
 }
 
-/* Terminal tint for images: hero and in-post alike. */
-.post-hero,
+/* Keep the about portrait in the terminal palette; article photos stay true to color. */
 .about-photo {
   filter: var(--img-filter);
   border: 1px solid var(--fg);
