@@ -24,4 +24,4 @@ Consult these guides before working on related tasks:
 
 ## Blog content defaults
 
-- In blog glossary or term-definition sections, use one collapsed `<details class="term-slide">` disclosure per term instead of a full glossary table. This keeps long posts compact and uses the site styling in `src/styles/terminal.css`.
+- In blog glossary or term-definition sections, use a compact two-column Markdown table immediately after a short paragraph. The existing `.prose h2#먼저-알아둘-용어 + p + table` style gives it a bounded scroll area; preserve this structure so the internal scrollbar applies. Do not use collapsible disclosures for glossaries.
