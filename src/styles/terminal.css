@@ -1157,3 +1157,27 @@ button {
   }
 }
 
+
+
+/* Keep the glossary table within the viewport on phones. */
+@media (max-width: 640px) {
+  .prose h2#먼저-알아둘-용어 + p + table {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .prose h2#먼저-알아둘-용어 + p + table th,
+  .prose h2#먼저-알아둘-용어 + p + table td {
+    padding: 6px 8px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .prose h2#먼저-알아둘-용어 + p + table th:first-child,
+  .prose h2#먼저-알아둘-용어 + p + table td:first-child {
+    width: 7rem;
+    max-width: 7rem;
+    white-space: normal;
+  }
+}
