@@ -96,10 +96,13 @@ const updated = updatedDate?.toISOString().slice(0, 10);
     const targets = links
       .map((link) => document.getElementById(link.dataset.tocLink ?? ''))
       .filter((target): target is HTMLElement => target instanceof HTMLElement);
+    let currentHeadingId = '';
+    let headingBeforePageBottom = '';
 
     const setCurrent = (id: string) => {
       const heading = targets.find((target) => target.id === id);
-      if (!heading) return;
+      if (!heading || currentHeadingId === id) return;
+      currentHeadingId = id;
 
       links.forEach((link) => {
         if (link.dataset.tocLink === id) {
@@ -110,6 +113,25 @@ const updated = updatedDate?.toISOString().slice(0, 10);
       });
 
       if (currentLabel) currentLabel.textContent = heading.textContent?.trim() ?? '';
+    };
+
+    const syncPageBottom = () => {
+      const lastHeading = targets[targets.length - 1];
+      const atPageBottom =
+        window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 1;
+
+      if (atPageBottom && lastHeading) {
+        if (currentHeadingId !== lastHeading.id) headingBeforePageBottom = currentHeadingId;
+        setCurrent(lastHeading.id);
+        return true;
+      }
+
+      if (currentHeadingId === lastHeading?.id && headingBeforePageBottom) {
+        setCurrent(headingBeforePageBottom);
+        headingBeforePageBottom = '';
+      }
+
+      return false;
     };
 
     const headingFromHash = () => {
@@ -137,8 +159,14 @@ const updated = updatedDate?.toISOString().slice(0, 10);
         if (heading) setCurrent(heading.id);
       });
 
+      window.addEventListener('scroll', syncPageBottom, { passive: true });
+      window.addEventListener('resize', syncPageBottom, { passive: true });
+      syncPageBottom();
+
       const observer = new IntersectionObserver(
         (entries) => {
+          if (syncPageBottom()) return;
+
           const visible = entries
             .filter((entry) => entry.isIntersecting)
             .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
