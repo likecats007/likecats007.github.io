@@ -30,3 +30,11 @@ Consult these guides before working on related tasks:
 
 - For emphasis in blog posts, use HTML `<strong>...</strong>` instead of Markdown `**...**`; the current generated pages display the asterisks literally.
 - Ensure glossary tables fit within mobile viewports; keep the `max-width: 640px` override in `src/styles/terminal.css` so terms and descriptions wrap without causing page-level horizontal overflow.
+
+## Blog tag rules
+
+- For every new blog post, reuse the existing tag vocabulary when it fits. Apply only tags that are relevant to that post; the list is not a checklist.
+- The reusable tags currently in use are: `AI 보안`, `Ethernaut`, `LLM 보안`, `OWASP`, `OWASP Top 10`, `Prompt Injection`, `Solidity`, `Wargame`, `Web3`, `개인정보`, `네트워크 보안`, `논문리뷰`, `보안`, `보안 사고`, `블로그`, `애플리케이션 보안`, `침해사고 분석`, `컨퍼런스`, and `X스크랩`.
+- Add a new tag only for a broad topic likely to categorize multiple future posts. Do not create one-off tags for a specific incident, CVE, product, organization, event title, or post number; avoid near-duplicate labels. Keep spelling and capitalization consistent with the existing vocabulary.
+- For daily X security-scrap posts, use `보안` and `X스크랩`; do not add tags naming that day's incident or vulnerability.
+- When a new reusable tag is warranted, add it to the vocabulary in this section and use it consistently on related future posts.
