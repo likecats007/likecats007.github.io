@@ -3,7 +3,7 @@ title: "X에 올라오는 최신 보안이슈 매일 스크랩하기 12일차"
 description: "X에서 확인한 Project Zero 공개 정책 보안 이슈를 한 줄로 요약한다."
 pubDate: 2026-11-17T07:55
 category: "블로그/기술문서"
-tags: ["보안", "Project Zero 공개 정책", "X스크랩"]
+tags: ["보안", "X스크랩"]
 draft: false
 ---
 

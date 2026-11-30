@@ -3,7 +3,7 @@ title: "X에 올라오는 최신 보안이슈 매일 스크랩하기 18일차"
 description: "X에서 확인한 Fusionist ACE 브리지 익스플로잇 보안 이슈를 짧게 정리한다."
 pubDate: 2026-11-23T05:23
 category: "블로그/기술문서"
-tags: ["보안", "Fusionist ACE 브리지 익스플로잇", "X스크랩"]
+tags: ["보안", "X스크랩"]
 draft: false
 ---
 

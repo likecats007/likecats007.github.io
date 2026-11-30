@@ -6,8 +6,6 @@ updatedDate: 2026-11-24
 category: 블로그/기술문서
 tags:
   - OWASP Top 10
-  - A10
-  - 예외 처리
   - 애플리케이션 보안
 draft: false
 ---

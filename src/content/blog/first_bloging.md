@@ -3,7 +3,7 @@ title: 'GitHub Pages와 Astro로 기술 블로그 만들기'
 description: 'Astro Terminal 템플릿으로 블로그를 만들고 카테고리, 한글화, 폰트를 수정하면서 배운 내용을 정리했다.'
 pubDate: 2026-10-30
 category: '블로그/기술문서'
-tags: ['GitHub Pages', 'Astro', '블로그', 'CSS']
+tags: ['블로그']
 draft: false
 ---
 

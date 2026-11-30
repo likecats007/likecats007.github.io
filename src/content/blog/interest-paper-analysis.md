@@ -6,9 +6,7 @@ category: 논문/컨퍼런스
 tags:
   - 보안
   - 개인정보
-  - GDPR
   - 논문리뷰
-  - IEEE S&P
 draft: false
 ---
 ## IEEE S&P 2026 논문 리뷰: *Setting the Course, but Forgetting to Steer*

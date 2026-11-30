@@ -4,7 +4,7 @@ description: 'Lakera Agent Breaker의 Solace AI를 실습하며 입력·출력 �
 pubDate: 2026-11-10
 updatedDate: 2026-11-10
 category: 'CTF/Wargame'
-tags: ['Lakera', 'Prompt Injection', 'LLM 보안', 'Agent Breaker']
+tags: ['Prompt Injection', 'LLM 보안']
 draft: false
 ---
 

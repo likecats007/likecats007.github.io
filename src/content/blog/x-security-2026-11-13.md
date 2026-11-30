@@ -3,7 +3,7 @@ title: "X에 올라오는 최신 보안이슈 매일 스크랩하기 8일차"
 description: "X에서 확인한 The Gentlemen 랜섬웨어 보안 이슈를 한 줄로 요약한다."
 pubDate: 2026-11-13T23:21
 category: "블로그/기술문서"
-tags: ["보안", "The Gentlemen 랜섬웨어", "X스크랩"]
+tags: ["보안", "X스크랩"]
 draft: false
 ---
 

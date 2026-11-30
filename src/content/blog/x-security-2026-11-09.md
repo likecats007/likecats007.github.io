@@ -3,7 +3,7 @@ title: "X에 올라오는 최신 보안이슈 매일 스크랩하기 4일차"
 description: "X에서 확인한 ForgeRock 자동차 인증 보안 이슈를 한 줄로 요약한다."
 pubDate: 2026-11-09T23:58
 category: "블로그/기술문서"
-tags: ["보안", "ForgeRock 자동차 인증", "X스크랩"]
+tags: ["보안", "X스크랩"]
 draft: false
 ---
 

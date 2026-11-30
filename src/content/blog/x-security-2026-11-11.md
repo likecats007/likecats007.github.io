@@ -3,7 +3,7 @@ title: "X에 올라오는 최신 보안이슈 매일 스크랩하기 6일차"
 description: "X에서 확인한 Chrome 제로데이 CVE-2026-125350 패치 이슈를 한 줄로 요약한다."
 pubDate: 2026-11-11
 category: "블로그/기술문서"
-tags: ["보안", "Chrome", "CVE-2026-125350", "제로데이", "X스크랩"]
+tags: ["보안", "X스크랩"]
 draft: false
 ---
 

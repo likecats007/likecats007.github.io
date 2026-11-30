@@ -5,8 +5,6 @@ pubDate: 2026-11-29T15:32
 category: 블로그/기술문서
 tags:
   - 보안
-  - IDS
-  - IPS
   - 네트워크 보안
 draft: false
 ---
