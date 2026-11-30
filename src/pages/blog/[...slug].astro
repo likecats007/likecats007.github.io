@@ -13,45 +13,142 @@ export async function getStaticPaths() {
 }
 
 const post = Astro.props;
-const { Content } = await render(post);
+const { Content, headings } = await render(post);
+const tocHeadings = headings.filter((heading) => heading.depth === 2 || heading.depth === 3);
 const { title, description, pubDate, updatedDate, heroImage, tags, category  } = post.data;
 const date = pubDate.toISOString().slice(0, 10);
 const updated = updatedDate?.toISOString().slice(0, 10);
 ---
 
 <Layout title={title} description={description}>
-  <article>
-    <Frame title="ENTRY">
-      <h1 class="post-title">{title}</h1>
-      <p class="post-meta">
-        DATE: <time datetime={date}>{date}</time>
-        {updated && <> // UPDATED: <time datetime={updated}>{updated}</time></>}
-        {' // CATEGORY: '}
-        <a href="/categories/">[{category}]</a>
-        {tags.length > 0 && (
-          <>
-            {' // TAGS: '}
-            {tags.map((tag) => (
-              <a href={`/blog/tag/${tag}/`}>[{tag}]</a>
-            ))}
-          </>
-        )}
-      </p>
-      {
-        heroImage && (
-          <Image class="post-hero" src={heroImage} alt="" width={1280} loading="eager" />
-        )
-      }
-      <div class="prose">
-        <Content />
-      </div>
-    </Frame>
+  <div class:list={['post-layout', { 'post-layout--with-toc': tocHeadings.length >= 2 }]}>
+    {tocHeadings.length >= 2 && (
+      <nav class="post-toc" aria-label="이 글의 목차" data-post-toc>
+        <h2 class="post-toc__title">목차</h2>
+        <p class="post-toc__current">
+          <span class="post-toc__current-label">현재 위치</span>
+          <span data-toc-current>{tocHeadings[0]?.text ?? ''}</span>
+        </p>
+        <ol class="post-toc__list">
+          {tocHeadings.map((heading, index) => (
+            <li>
+              <a
+                class:list={[
+                  'post-toc__link',
+                  { 'post-toc__link--sub': heading.depth === 3 },
+                ]}
+                href={`#${heading.slug}`}
+                data-toc-link={heading.slug}
+                aria-current={index === 0 ? 'location' : undefined}
+              >
+                {heading.text}
+              </a>
+            </li>
+          ))}
+        </ol>
+      </nav>
+    )}
 
-    <nav class="post-nav">
-      <a class="menu-item" href="/blog/">
-        <span class="mi-marker" aria-hidden="true">▪ ‹</span>
-        <span class="mi-title">BACK TO ARCHIVE</span>
-      </a>
-    </nav>
-  </article>
+    <article>
+      <Frame title="ENTRY">
+        <h1 class="post-title">{title}</h1>
+        <p class="post-meta">
+          DATE: <time datetime={date}>{date}</time>
+          {updated && <> // UPDATED: <time datetime={updated}>{updated}</time></>}
+          {' // CATEGORY: '}
+          <a href="/categories/">[{category}]</a>
+          {tags.length > 0 && (
+            <>
+              {' // TAGS: '}
+              {tags.map((tag) => (
+                <a href={`/blog/tag/${tag}/`}>[{tag}]</a>
+              ))}
+            </>
+          )}
+        </p>
+        {
+          heroImage && (
+            <Image class="post-hero" src={heroImage} alt="" width={1280} loading="eager" />
+          )
+        }
+        <div class="prose">
+          <Content />
+        </div>
+      </Frame>
+
+      <nav class="post-nav">
+        <a class="menu-item" href="/blog/">
+          <span class="mi-marker" aria-hidden="true">▪ ‹</span>
+          <span class="mi-title">BACK TO ARCHIVE</span>
+        </a>
+      </nav>
+    </article>
+
+  </div>
 </Layout>
+
+<script>
+  const toc = document.querySelector<HTMLElement>('[data-post-toc]');
+
+  if (toc) {
+    const links = Array.from(toc.querySelectorAll<HTMLAnchorElement>('[data-toc-link]'));
+    const currentLabel = toc.querySelector<HTMLElement>('[data-toc-current]');
+    const targets = links
+      .map((link) => document.getElementById(link.dataset.tocLink ?? ''))
+      .filter((target): target is HTMLElement => target instanceof HTMLElement);
+
+    const setCurrent = (id: string) => {
+      const heading = targets.find((target) => target.id === id);
+      if (!heading) return;
+
+      links.forEach((link) => {
+        if (link.dataset.tocLink === id) {
+          link.setAttribute('aria-current', 'location');
+        } else {
+          link.removeAttribute('aria-current');
+        }
+      });
+
+      if (currentLabel) currentLabel.textContent = heading.textContent?.trim() ?? '';
+    };
+
+    const headingFromHash = () => {
+      const fragment = window.location.hash.slice(1);
+      if (!fragment) return undefined;
+      try {
+        const decoded = decodeURIComponent(fragment);
+        return targets.find((target) => target.id === decoded);
+      } catch {
+        return targets.find((target) => target.id === fragment);
+      }
+    };
+
+    if (targets.length > 0) {
+      setCurrent(headingFromHash()?.id ?? targets[0].id);
+
+      links.forEach((link) => {
+        link.addEventListener('click', () => {
+          if (link.dataset.tocLink) setCurrent(link.dataset.tocLink);
+        });
+      });
+
+      window.addEventListener('hashchange', () => {
+        const heading = headingFromHash();
+        if (heading) setCurrent(heading.id);
+      });
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          const visible = entries
+            .filter((entry) => entry.isIntersecting)
+            .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+          const heading = visible[0]?.target as HTMLElement | undefined;
+          if (heading) setCurrent(heading.id);
+        },
+        { rootMargin: '-14% 0px -72% 0px', threshold: 0 },
+      );
+
+      targets.forEach((heading) => observer.observe(heading));
+    }
+  }
+</script>

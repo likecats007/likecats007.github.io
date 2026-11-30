@@ -538,6 +538,120 @@ button {
   margin-top: 32px;
 }
 
+.post-layout--with-toc {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 224px;
+  grid-template-areas: 'article toc';
+  align-items: start;
+  gap: 24px;
+}
+
+.post-layout--with-toc > article {
+  grid-area: article;
+  min-width: 0;
+}
+
+.post-toc {
+  grid-area: toc;
+  position: sticky;
+  top: 24px;
+  max-height: calc(100vh - 48px);
+  overflow-y: auto;
+  align-self: start;
+  border: 1px solid var(--fg-dim);
+  padding: 12px;
+  background: var(--bg-deep);
+  scrollbar-color: var(--fg-dim) var(--bg-deep);
+  overscroll-behavior: contain;
+}
+
+.post-toc__title {
+  margin-bottom: 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--fg-dim);
+  color: var(--fg-bright);
+  font-size: 0.9em;
+  font-weight: normal;
+}
+
+.post-toc__current {
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px dashed var(--fg-dim);
+  overflow-wrap: anywhere;
+}
+
+.post-toc__current-label {
+  display: block;
+  color: var(--fg-dim);
+  font-size: 0.72em;
+}
+
+.post-toc__current [data-toc-current] {
+  display: block;
+  margin-top: 3px;
+  color: var(--fg-bright);
+  font-size: 0.82em;
+}
+
+.post-toc__list {
+  list-style: none;
+}
+
+.post-toc__link {
+  position: relative;
+  display: block;
+  min-height: 34px;
+  border-left: 2px solid transparent;
+  padding: 5px 6px 5px 18px;
+  color: var(--fg-dim);
+  font-size: 0.76em;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+  scroll-margin-top: 24px;
+}
+
+.post-toc__link--sub {
+  padding-left: 28px;
+}
+
+.post-toc__link[aria-current='location'] {
+  border-left-color: var(--fg);
+  background: color-mix(in srgb, var(--fg) 9%, transparent);
+  color: var(--fg-bright);
+}
+
+.post-toc__link[aria-current='location']::before {
+  position: absolute;
+  left: 6px;
+  content: '›';
+  color: var(--fg);
+}
+
+.post-toc__link--sub[aria-current='location']::before {
+  left: 16px;
+}
+
+@media (max-width: 900px) {
+  .post-layout--with-toc {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: 'toc' 'article';
+    gap: 0;
+  }
+
+  .post-toc {
+    position: static;
+    max-height: none;
+    margin-bottom: 20px;
+  }
+
+  .post-toc__list {
+    max-height: 12rem;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+}
+
 /* ---------- Prose (markdown content) ---------- */
 
 .prose > * + * {
