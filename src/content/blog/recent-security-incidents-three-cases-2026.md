@@ -1,8 +1,8 @@
 ---
-title: "최근 1년간 발생한 보안 사고 3건 분석 [임시]"
-description: "Vercel, 프랑스 DGFiP, 네덜란드 DIVD 사고를 따라가며 공격 경로와 대응 과정에서 무엇이 드러났는지 살펴본다."
+title: 최근 1년간 발생한 보안 사고 3건 분석 [임시]
+description: Vercel, 프랑스 DGFiP, 네덜란드 DIVD 사고를 따라가며 공격 경로와 대응 과정에서 무엇이 드러났는지 살펴본다.
 pubDate: 2026-11-29T12:00
-category: "블로그/기술문서"
+category: 블로그/기술문서
 tags:
   - 보안 사고
   - 침해사고 분석
@@ -17,7 +17,7 @@ draft: false
 
 ### 이 사건을 선택한 이유
 
-외부 AI 도구의 침해가 직원 계정을 거쳐 개발·배포 환경까지 이어졌다는 점이 궁금해 이 사건을 골랐다. AI 도구를 업무에 연결할 때 권한 관리를 어떻게 해야 할지도 살펴보고 싶었다.
+외부 AI 도구의 침해가 직원 계정을 거쳐 개발·배포 환경까지 이어졌다는 점이 흥미로워 이 사건을 골랐다. AI 도구를 업무에 연결할 때 권한 관리를 어떻게 해야 할지도 살펴보고 싶었다.
 
 ### 공격 경로
 
@@ -111,3 +111,4 @@ Vercel에서는 외부 도구와 기업 계정의 연결이, DGFiP에서는 정�
 - [DIVD 공식 사고 기록: Zammad 침해 사고](https://csirt.divd.nl/cases/DIVD-2026-00014/)
 - [DIVD·Merlon Security 포렌식 보고서](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf)
 - [DIVD 사고 및 데이터 영향 안내](https://www.divd.nl/hacked/)
+
