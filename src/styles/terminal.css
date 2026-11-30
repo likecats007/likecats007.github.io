@@ -539,7 +539,7 @@ button {
 }
 
 .post-layout--with-toc {
-  --post-toc-width: 224px;
+  --post-toc-width: 248px;
   --post-toc-gap: 24px;
   --post-content-max: 1040px;
 }
