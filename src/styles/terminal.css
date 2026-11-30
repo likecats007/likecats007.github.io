@@ -541,6 +541,7 @@ button {
 .post-layout--with-toc {
   --post-toc-width: 224px;
   --post-toc-gap: 24px;
+  --post-content-max: 1040px;
 }
 
 .post-layout--with-toc > article {
@@ -628,13 +629,20 @@ button {
   left: 16px;
 }
 
-@media (min-width: 1328px) {
+@media (min-width: 1180px) {
   .post-layout--with-toc {
     display: grid;
     grid-template-columns: minmax(0, 1fr) var(--post-toc-width);
+    width: min(
+      calc(var(--post-content-max) + var(--post-toc-width) + var(--post-toc-gap)),
+      calc(100vw - 40px - var(--post-toc-width) - var(--post-toc-gap))
+    );
+    margin-left: max(
+      0px,
+      calc(50% + 20px + var(--post-toc-gap) + var(--post-toc-width) - 50vw)
+    );
     align-items: start;
     gap: var(--post-toc-gap);
-    transform: translateX(calc((var(--post-toc-width) + var(--post-toc-gap)) / 2));
   }
 
   .post-layout--with-toc > article {
