@@ -539,25 +539,18 @@ button {
 }
 
 .post-layout--with-toc {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 224px;
-  grid-template-areas: 'article toc';
-  align-items: start;
-  gap: 24px;
+  --post-toc-width: 224px;
+  --post-toc-gap: 24px;
 }
 
 .post-layout--with-toc > article {
-  grid-area: article;
   min-width: 0;
 }
 
 .post-toc {
-  grid-area: toc;
-  position: sticky;
-  top: 24px;
-  max-height: calc(100vh - 48px);
-  overflow-y: auto;
-  align-self: start;
+  position: static;
+  max-height: none;
+  margin-bottom: 20px;
   border: 1px solid var(--fg-dim);
   padding: 12px;
   background: var(--bg-deep);
@@ -596,6 +589,9 @@ button {
 
 .post-toc__list {
   list-style: none;
+  max-height: 12rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
 }
 
 .post-toc__link {
@@ -632,23 +628,31 @@ button {
   left: 16px;
 }
 
-@media (max-width: 900px) {
+@media (min-width: 1328px) {
   .post-layout--with-toc {
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-areas: 'toc' 'article';
-    gap: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) var(--post-toc-width);
+    align-items: start;
+    gap: var(--post-toc-gap);
+    transform: translateX(calc((var(--post-toc-width) + var(--post-toc-gap)) / 2));
+  }
+
+  .post-layout--with-toc > article {
+    grid-column: 1;
   }
 
   .post-toc {
-    position: static;
-    max-height: none;
-    margin-bottom: 20px;
+    position: sticky;
+    top: 24px;
+    grid-column: 2;
+    max-height: calc(100vh - 48px);
+    margin-bottom: 0;
+    overflow-y: auto;
   }
 
   .post-toc__list {
-    max-height: 12rem;
-    overflow-y: auto;
-    overscroll-behavior: contain;
+    max-height: none;
+    overflow: visible;
   }
 }
 
