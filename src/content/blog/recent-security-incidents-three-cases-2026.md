@@ -1,5 +1,5 @@
 ---
-title: 최근 1년간 발생한 보안 사고 3건 분석 [임시]
+title: 최근 1년간 발생한 보안 사고 3건 분석
 description: Vercel, 프랑스 DGFiP, 네덜란드 DIVD의 보안 사고를 정리하고 공격 경로와 대응 과정을 살펴본다.
 pubDate: 2026-11-29T12:00
 category: 블로그/기술문서
