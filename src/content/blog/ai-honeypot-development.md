@@ -4,7 +4,7 @@ description: ARTEX를 격리된 테스트 환경에서 사용해 AI 에이전트
 pubDate: 2026-12-02T12:00
 category: 개발
 tags:
-  - 블로그/기술문서
+  - 기술문서
   - 리서치
   - 보안
   - AI 에이전트
