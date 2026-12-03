@@ -722,6 +722,22 @@ button {
   color: var(--fg-dim);
 }
 
+/* Keep long EIP glossaries readable without letting them dominate each post. */
+.prose h2#용어-정리 + ul {
+  max-height: min(42vh, 22rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--fg-dim);
+  padding: 10px 14px 12px 0;
+  background: var(--bg-deep);
+  scrollbar-color: var(--fg-dim) var(--bg-deep);
+  scrollbar-width: thin;
+}
+
+.prose h2#용어-정리 + ul li {
+  margin-top: 0.65em;
+}
+
 .prose ol {
   counter-reset: item;
 }
@@ -1288,8 +1304,13 @@ button {
 
 
 
-/* Keep the glossary table within the viewport on phones. */
+/* Keep glossary scroll areas within the viewport on phones. */
 @media (max-width: 640px) {
+  .prose h2#용어-정리 + ul {
+    max-height: min(48vh, 18rem);
+    padding-right: 10px;
+  }
+
   .prose h2#먼저-알아둘-용어 + p + table {
     width: 100%;
     min-width: 0;
