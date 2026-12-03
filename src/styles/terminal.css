@@ -722,22 +722,6 @@ button {
   color: var(--fg-dim);
 }
 
-/* Keep long EIP glossaries readable without letting them dominate each post. */
-.prose h2#용어-정리 + ul {
-  max-height: min(42vh, 22rem);
-  overflow-y: auto;
-  overscroll-behavior: contain;
-  border: 1px solid var(--fg-dim);
-  padding: 10px 14px 12px 0;
-  background: var(--bg-deep);
-  scrollbar-color: var(--fg-dim) var(--bg-deep);
-  scrollbar-width: thin;
-}
-
-.prose h2#용어-정리 + ul li {
-  margin-top: 0.65em;
-}
-
 .prose ol {
   counter-reset: item;
 }
@@ -844,6 +828,38 @@ button {
 .prose th {
   color: var(--fg-bright);
   text-transform: uppercase;
+}
+
+/* Keep each EIP glossary in a compact, scrollable two-column table. */
+.prose h2#용어-정리 + table {
+  display: block;
+  width: 100%;
+  table-layout: fixed;
+  max-height: min(42vh, 22rem);
+  overflow: auto;
+  border: 1px solid var(--fg-dim);
+  overscroll-behavior: contain;
+  scrollbar-color: var(--fg-dim) var(--bg-deep);
+  scrollbar-width: thin;
+  white-space: normal;
+}
+
+.prose h2#용어-정리 + table th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--bg-deep);
+}
+
+.prose h2#용어-정리 + table td {
+  vertical-align: top;
+  white-space: normal;
+}
+
+.prose h2#용어-정리 + table th:first-child,
+.prose h2#용어-정리 + table td:first-child {
+  width: 14rem;
+  min-width: 10rem;
 }
 
 .prose h2#먼저-알아둘-용어 + p + table {
@@ -1306,9 +1322,23 @@ button {
 
 /* Keep glossary scroll areas within the viewport on phones. */
 @media (max-width: 640px) {
-  .prose h2#용어-정리 + ul {
+  .prose h2#용어-정리 + table {
     max-height: min(48vh, 18rem);
-    padding-right: 10px;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .prose h2#용어-정리 + table th,
+  .prose h2#용어-정리 + table td {
+    padding: 6px 8px;
+    overflow-wrap: anywhere;
+  }
+
+  .prose h2#용어-정리 + table th:first-child,
+  .prose h2#용어-정리 + table td:first-child {
+    width: 8rem;
+    min-width: 6rem;
   }
 
   .prose h2#먼저-알아둘-용어 + p + table {
