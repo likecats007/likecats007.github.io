@@ -1,14 +1,18 @@
 ---
 title: "EIP-721(ERC-721): 고유한 자산의 소유권을 기록하는 NFT 표준"
-description: "ERC-20과 ERC-721의 차이, tokenId와 안전한 전송 방식, CryptoKitties 메인넷 사례 및 NFT 메타데이터의 한계를 살펴본다."
+description: >-
+  ERC-20과 ERC-721의 차이, tokenId와 안전한 전송 방식, CryptoKitties 메인넷 사례 및 NFT 메타데이터의 한계를
+  살펴본다.
 pubDate: 2026-12-03T13:08
 category: 블로그/기술문서
-tags: [Ethereum, EIP-721, ERC-721, NFT, 스마트컨트랙트]
+tags:
+  - Ethereum
+  - EIP-721
+  - ERC-721
+  - NFT
+  - 스마트컨트랙트
 draft: false
 ---
-
-## 들어가며
-
 NFT를 설명할 때 흔히 “대체 불가능한 토큰”이라고 한다. 여기서 중요한 점은 단지 이미지가 희귀하다는 것이 아니라, 컨트랙트가 각 자산의 식별자와 소유자를 개별적으로 추적한다는 점이다. EIP-721은 지갑과 마켓플레이스가 서로 다른 NFT 컨트랙트를 비슷한 방식으로 다룰 수 있게 인터페이스를 정리한다.
 
 ## 왜 EIP-721이 나왔나
