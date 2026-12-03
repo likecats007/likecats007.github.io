@@ -36,7 +36,7 @@ ERC-20 토큰을 디앱에 처음 사용할 때 approve 트랜잭션을 보내�
 
 기본 ERC-20의 approve는 거래를 제출한 주소가 자신의 승인량을 변경하는 기능이다. 사용자가 디앱과 상호작용하려면 승인 트랜잭션을 먼저 보내야 하고, 그 다음 실제 기능 실행 트랜잭션을 보내야 할 수 있다. 토큰 승인만 할 때에도 사용자는 가스용 ETH를 보유해야 한다.
 
-EIP-2612는 EIP-20에 permit 기능을 추가한다. 거래를 제출한 주소가 직접 승인하는 대신, 토큰 소유자가 만든 서명으로 특정 주소의 승인량을 설정한다. 서명 데이터는 EIP-712의 typed structured data 형식을 따른다. [EIP-2612 명세](https://eips.ethereum.org/EIPS/eip-2612), [EIP-712 명세](https://eips.ethereum.org/EIPS/eip-712)
+EIP-2612는 EIP-20에 permit 기능을 추가한다. 거래를 제출한 주소가 직접 승인하는 대신, 토큰 소유자가 만든 서명으로 특정 주소의 승인량을 설정한다. 서명 데이터는 EIP-712의 typed structured data 형식을 따른다.
 
 ## permit이 동작하는 방식
 
@@ -54,13 +54,13 @@ EIP-2612는 EIP-20에 permit 기능을 추가한다. 거래를 제출한 주소�
 
 ## 실제 사용 사례: Uniswap V2 LP 토큰
 
-Uniswap V2 Pair 컨트랙트의 LP 토큰에는 permit 구현이 있고, Router02에는 removeLiquidityWithPermit 함수가 있다. 이 함수는 서명을 통해 라우터에 LP 토큰 allowance를 설정한 뒤, 같은 호출 흐름에서 유동성을 제거한다. 따라서 사용자는 별도의 LP 토큰 승인 트랜잭션 없이 인출을 진행할 수 있다. Uniswap V2는 이더리움 메인넷에 배포되어 있으며, 공식 배포 문서와 소스 코드에서 해당 경로를 확인할 수 있다. [Uniswap V2 메인넷 배포 주소](https://developers.uniswap.org/docs/protocols/v2/deployments), [UniswapV2Pair permit 소스](https://github.com/Uniswap/v2-core/blob/master/contracts/UniswapV2Pair.sol), [Router02 removeLiquidityWithPermit 소스](https://github.com/Uniswap/v2-periphery/blob/master/contracts/UniswapV2Router02.sol)
+Uniswap V2 Pair 컨트랙트의 LP 토큰에는 permit 구현이 있고, Router02에는 removeLiquidityWithPermit 함수가 있다. 이 함수는 서명을 통해 라우터에 LP 토큰 allowance를 설정한 뒤, 같은 호출 흐름에서 유동성을 제거한다. 따라서 사용자는 별도의 LP 토큰 승인 트랜잭션 없이 인출을 진행할 수 있다. Uniswap V2는 이더리움 메인넷에 배포되어 있으며, 공식 배포 문서와 소스 코드에서 해당 경로를 확인할 수 있다.
 
 ## 적용 범위와 보안 주의점
 
 모든 ERC-20 토큰이 ERC-2612의 permit을 지원하는 것은 아니다. 지갑이나 디앱은 컨트랙트가 지원하는 인터페이스를 확인하고, 지원하지 않는 경우 기존 approve 흐름으로 전환할 수 있어야 한다. 이름이 “permit”인 다른 구현은 value, deadline 등 세부 규칙이 다를 수 있으므로, 함수 이름만 같다고 EIP-2612와 호환된다고 가정하면 안 된다.
 
-서명 요청은 승인 트랜잭션이 아니더라도 실제 토큰 사용 권한을 만들 수 있다. 서명 전에 도메인, 승인 대상, 허용량, 만료 시각을 확인해야 한다. 유효기간이 짧으면 오래된 서명이 뒤늦게 제출될 가능성을 줄일 수 있다. EIP-2612는 기존 ERC-20 승인 변경 경쟁 조건도 그대로 적용된다고 명시한다. [EIP-2612 보안 고려사항](https://eips.ethereum.org/EIPS/eip-2612#security-considerations)
+서명 요청은 승인 트랜잭션이 아니더라도 실제 토큰 사용 권한을 만들 수 있다. 서명 전에 도메인, 승인 대상, 허용량, 만료 시각을 확인해야 한다. 유효기간이 짧으면 오래된 서명이 뒤늦게 제출될 가능성을 줄일 수 있다. EIP-2612는 기존 ERC-20 승인 변경 경쟁 조건도 그대로 적용된다고 명시한다.
 
 ## 정리
 
