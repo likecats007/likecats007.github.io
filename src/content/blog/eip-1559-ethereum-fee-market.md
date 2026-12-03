@@ -39,16 +39,16 @@ EIP-1559는 블록별 기본 수수료(base fee)를 프로토콜이 정하고, �
 
 EIP-1559 트랜잭션은 일반적으로 타입 2라고 부르며, 사용자는 두 상한을 지정한다.
 
-- `maxFeePerGas`: 가스 한 단위당 지불할 최대 총액
-- `maxPriorityFeePerGas`: 블록에 포함되도록 블록 제안자에게 줄 우선 수수료의 최대치
+- maxFeePerGas: 가스 한 단위당 지불할 최대 총액
+- maxPriorityFeePerGas: 블록에 포함되도록 블록 제안자에게 줄 우선 수수료의 최대치
 
-실제 우선 수수료는 `min(maxPriorityFeePerGas, maxFeePerGas - baseFeePerGas)`로 제한된다. 실제 가스 단가는 해당 블록의 기본 수수료와 우선 수수료를 더한 값이며, 사용하지 않은 최대 수수료 여유분은 청구되지 않는다. `maxFeePerGas`가 블록의 기본 수수료보다 낮으면 거래가 당장 포함되지 않을 수 있다.
+실제 우선 수수료는 사용자가 정한 팁 상한과 최대 수수료에서 기본 수수료를 뺀 금액 중 더 낮은 값으로 정해진다. 실제 가스 단가는 해당 블록의 기본 수수료와 우선 수수료를 더한 값이며, 최대 수수료 가운데 사용하지 않은 부분은 청구되지 않는다. 최대 수수료가 블록의 기본 수수료보다 낮으면 거래가 당장 포함되지 않을 수 있다.
 
 기본 수수료는 소각되고, 우선 수수료는 블록 제안자에게 간다. 블록은 목표 사용량을 중심으로 탄력적으로 커지거나 작아질 수 있어 일시적인 수요 변동을 흡수한다. 그렇다고 EIP-1559가 혼잡 시 가스비를 낮게 고정하는 것은 아니다. 수요가 높으면 기본 수수료는 계속 상승할 수 있다.
 
 ## 메인넷 적용
 
-EIP-1559는 2021년 8월 5일, 블록 12,965,000에서 활성화된 London 업그레이드에 포함됐다. 이후 지갑에서 `max fee`와 `priority fee`를 보여 주고, Ethereum JSON-RPC가 블록의 `baseFeePerGas`를 제공하는 것이 사용자가 접하는 예다. [Ethereum.org: London 업그레이드](https://ethereum.org/ethereum-forks/#london), [Ethereum Foundation: London 메인넷 공지](https://blog.ethereum.org/en/2021/07/15/london-mainnet-announcement)
+EIP-1559는 2021년 8월 5일, 블록 12,965,000에서 활성화된 London 업그레이드에 포함됐다. 이후 지갑에서 max fee와 priority fee를 보여 주고, Ethereum JSON-RPC가 블록의 baseFeePerGas를 제공하는 것이 사용자가 접하는 예다. [Ethereum.org: London 업그레이드](https://ethereum.org/ethereum-forks/#london), [Ethereum Foundation: London 메인넷 공지](https://blog.ethereum.org/en/2021/07/15/london-mainnet-announcement)
 
 EIP 원문은 지분증명 전 시기에 작성되어 블록 생성자를 “miner”로 부르는 대목이 있다. 현재 메인넷은 지분증명으로 운영되므로, 우선 수수료를 받는 주체는 현재 용어로 블록 제안자 또는 validator라고 이해하면 된다.
 
