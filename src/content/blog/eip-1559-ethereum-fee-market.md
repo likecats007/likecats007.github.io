@@ -51,6 +51,8 @@ EIP-1559 형식의 거래는 타입 2라고 불린다. 사용자는 가스 한 �
 
 EIP-1559는 2021년 8월 5일 블록 12,965,000에서 적용된 London 업그레이드에 포함됐다. 지금 지갑에서 최대 수수료와 팁을 따로 설정할 수 있는 것이 그 변화를 보여 준다. 노드가 블록별 기본 수수료를 제공해 지갑이 다음 거래의 비용을 계산한다.
 
+실제 제품에서는 MetaMask 지갑이 이 규칙을 거래 화면에 반영한다. MetaMask는 이더리움 메인넷의 기본 수수료와 우선 수수료를 바탕으로 예상 비용과 최대 수수료를 보여 주며, 사용자는 필요하면 수수료 설정을 조정할 수 있다. 거래가 처리된 뒤에는 블록 탐색기에서 실제 가스 가격을 확인할 수 있다.
+
 원문은 지분증명 전 작성되어 블록 생성자를 채굴자라고 부르기도 한다. 현재 이더리움은 지분증명으로 운영되므로, 팁을 받는 주체는 블록 제안자, 즉 검증자다.
 
 ## 지갑에서 달라진 점
@@ -65,3 +67,4 @@ EIP-1559는 2021년 8월 5일 블록 12,965,000에서 적용된 London 업그레
 - [EIP-1559: Fee market change for ETH 1.0 chain](https://eips.ethereum.org/EIPS/eip-1559)
 - [Ethereum.org: London upgrade](https://ethereum.org/ethereum-forks/#london)
 - [Ethereum Foundation: London Mainnet Announcement](https://blog.ethereum.org/en/2021/07/15/london-mainnet-announcement)
+- [MetaMask: How gas fees, limits, and network fees work](https://support.metamask.io/transactions-and-gas/gas-fees/why-did-my-transaction-fail-with-an-out-of-gas-error-how-can-i-fix-it/)
