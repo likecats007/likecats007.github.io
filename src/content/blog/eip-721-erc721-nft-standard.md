@@ -13,6 +13,8 @@ tags:
 draft: false
 ---
 
+EIP는 Ethereum Improvement Proposal의 약자로, ‘이더리움 개선 제안’이라는 뜻이다. 이더리움의 기능이나 규칙, 표준을 바꾸자는 아이디어를 설명하고 여러 참여자의 의견을 모으는 문서다. 이 글에서는 EIP-721을 통해 NFT마다 소유권을 구분하는 방식을 살펴본다.
+
 ERC-721이 기록하는 것은 NFT마다 붙은 고유 번호와 그 번호의 소유자다. 이미지와 설명은 별도 저장소에 있을 수 있다. 따라서 NFT를 보유하는 것과 이미지 파일을 보유하는 것은 같은 일이 아니다.
 
 ## 용어 정리
@@ -67,5 +69,6 @@ setApprovalForAll은 NFT 하나가 아니라 컬렉션 전체의 이전 권한�
 
 ## 참고 자료
 
+- [EIP-1: EIP Purpose and Guidelines](https://eips.ethereum.org/EIPS/eip-1)
 - [EIP-721: Non-Fungible Token Standard](https://eips.ethereum.org/EIPS/eip-721)
 - [CryptoKitties contract on Etherscan](https://etherscan.io/address/0x06012c8cf97bead5deae237070f9587f8e7a266d)

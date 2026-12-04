@@ -7,6 +7,8 @@ tags: [Ethereum, EIP-1559, 가스비, 블록체인]
 draft: false
 ---
 
+EIP는 Ethereum Improvement Proposal의 약자로, ‘이더리움 개선 제안’이라는 뜻이다. 이더리움의 기능이나 규칙, 표준을 바꾸자는 아이디어를 설명하고 여러 참여자의 의견을 모으는 문서다. 이 글에서는 EIP-1559가 바꾼 수수료 규칙이 지갑 화면에 어떻게 드러나는지 살펴본다.
+
 이더리움 거래 화면에는 보통 예상 수수료와 최대 수수료가 함께 표시된다. 이 방식은 2021년 메인넷에 적용된 EIP-1559에서 시작됐다. EIP-1559는 앱 기능이 아니라, 거래를 블록에 포함하고 수수료를 계산하는 이더리움 자체의 규칙이다.
 
 ## 용어 정리
@@ -58,6 +60,7 @@ EIP-1559는 2021년 8월 5일 블록 12,965,000에서 적용된 London 업그레
 
 ## 참고 자료
 
+- [EIP-1: EIP Purpose and Guidelines](https://eips.ethereum.org/EIPS/eip-1)
 - [EIP-1559: Fee market change for ETH 1.0 chain](https://eips.ethereum.org/EIPS/eip-1559)
 - [Ethereum.org: London upgrade](https://ethereum.org/ethereum-forks/#london)
 - [Ethereum Foundation: London Mainnet Announcement](https://blog.ethereum.org/en/2021/07/15/london-mainnet-announcement)

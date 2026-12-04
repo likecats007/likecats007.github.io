@@ -7,6 +7,8 @@ tags: [Ethereum, EIP-20, ERC-20, 스마트컨트랙트]
 draft: false
 ---
 
+EIP는 Ethereum Improvement Proposal의 약자로, ‘이더리움 개선 제안’이라는 뜻이다. 이더리움의 기능이나 규칙, 표준을 바꾸자는 아이디어를 설명하고 여러 참여자의 의견을 모으는 문서다. 이 글에서는 EIP-20의 규칙이 지갑과 앱이 ERC-20 토큰을 함께 다루는 데 어떤 역할을 하는지 살펴본다.
+
 이더리움에는 USDC처럼 다양한 ERC-20 토큰이 있다. 지갑은 이 토큰들의 잔액을 비슷한 방식으로 보여 주고, 거래소도 공통 절차로 토큰을 주고받는다. EIP-20, 흔히 ERC-20이라고 부르는 표준이 그 규칙을 정한다. 다만 승인 기능을 쓰면 다른 컨트랙트가 사용자의 토큰을 대신 옮길 수 있다.
 
 ## 용어 정리
@@ -65,6 +67,7 @@ ERC-20은 지갑과 앱이 토큰을 읽고 옮기는 공통 방식을 정한다
 
 ## 참고 자료
 
+- [EIP-1: EIP Purpose and Guidelines](https://eips.ethereum.org/EIPS/eip-1)
 - [EIP-20: Token Standard](https://eips.ethereum.org/EIPS/eip-20)
 - [Circle: USDC on Ethereum](https://www.circle.com/multi-chain-usdc/ethereum)
 - [Uniswap V2 deployments](https://developers.uniswap.org/docs/protocols/v2/deployments)

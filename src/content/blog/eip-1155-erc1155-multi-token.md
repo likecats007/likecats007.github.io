@@ -7,6 +7,8 @@ tags: [Ethereum, EIP-1155, ERC-1155, 토큰표준, 스마트컨트랙트]
 draft: false
 ---
 
+EIP는 Ethereum Improvement Proposal의 약자로, ‘이더리움 개선 제안’이라는 뜻이다. 이더리움의 기능이나 규칙, 표준을 바꾸자는 아이디어를 설명하고 여러 참여자의 의견을 모으는 문서다. 이 글에서는 EIP-1155를 예로, 토큰 표준이 게임 아이템 관리에 어떤 차이를 만드는지 살펴본다.
+
 게임에는 골드처럼 수량으로 쌓이는 자산, 여러 개를 보관하는 포션, 하나씩 구별되는 희귀 장비가 있다. 이를 종류마다 별도 컨트랙트로 만들면 지갑과 게임이 관리할 대상이 늘어난다. ERC-1155는 한 컨트랙트에서 여러 토큰 종류를 번호로 구분하고, 여러 종류를 한 번에 옮길 수 있게 한다.
 
 ## 용어 정리
@@ -65,6 +67,7 @@ ENS Name Wrapper는 이름 자산과 권한을 한 컨트랙트에서 다루는 
 
 ## 참고 자료
 
+- [EIP-1: EIP Purpose and Guidelines](https://eips.ethereum.org/EIPS/eip-1)
 - [EIP-1155: Multi Token Standard](https://eips.ethereum.org/EIPS/eip-1155)
 - [ENS Name Wrapper Contract Details](https://docs.ens.domains/wrapper/contracts/)
 - [ENS contract deployments](https://docs.ens.domains/learn/deployments/)

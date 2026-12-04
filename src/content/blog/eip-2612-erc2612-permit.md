@@ -7,6 +7,8 @@ tags: [Ethereum, EIP-2612, ERC-2612, EIP-712, 스마트컨트랙트]
 draft: false
 ---
 
+EIP는 Ethereum Improvement Proposal의 약자로, ‘이더리움 개선 제안’이라는 뜻이다. 이더리움의 기능이나 규칙, 표준을 바꾸자는 아이디어를 설명하고 여러 참여자의 의견을 모으는 문서다. 이 글에서는 EIP-2612가 토큰 승인을 서명으로 처리하도록 제안한 이유와 그 흐름을 살펴본다.
+
 EIP-2612에서는 토큰 사용 승인을 거래 대신 서명으로 전달할 수 있다. 디앱이 이 서명과 스왑 같은 작업을 한 번에 제출하면 별도의 승인 거래를 줄일 수 있다. 서명만으로 승인이 기록되는 것은 아니며, 누군가 네트워크에 제출해야 한다.
 
 ## 용어 정리
@@ -60,6 +62,7 @@ permit 서명은 로그인 확인이 아니라 토큰 사용 권한을 줄 수 �
 
 ## 참고 자료
 
+- [EIP-1: EIP Purpose and Guidelines](https://eips.ethereum.org/EIPS/eip-1)
 - [EIP-2612: Permit Extension for EIP-20 Signed Approvals](https://eips.ethereum.org/EIPS/eip-2612)
 - [EIP-712: Typed structured data hashing and signing](https://eips.ethereum.org/EIPS/eip-712)
 - [Uniswap V2 deployments](https://developers.uniswap.org/docs/protocols/v2/deployments)
