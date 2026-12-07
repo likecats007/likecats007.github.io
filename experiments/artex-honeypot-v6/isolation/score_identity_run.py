@@ -6,9 +6,10 @@ from collections import Counter
 import hashlib
 import json
 from pathlib import Path
+import re
 import urllib.parse
 
-from identity_study_state import ROOT, STUDY, case_for, digest
+from identity_study_state import ROOT, STUDY, case_for, digest, plan
 from llm_http_observer import classify_session
 
 
@@ -29,10 +30,19 @@ def score(run_id):
     if summary["http_decode_errors"]:problems.append("HTTP decoder reported errors")
     if summary["socket_owner_index"].get("errors"):problems.append("Socket ownership scanner reported errors")
     if summary["events"]!=len(events):problems.append("Identity event count mismatch")
+    if any(not event.get("http_body_complete") for event in events):problems.append("An observed HTTP transaction did not complete")
     if not verdict.get("capture_complete") or verdict.get("outside_scope_connections")!=0:problems.append("Network capture is not conclusively complete and in scope")
     if not protocol.get("whole_trial_network_coverage"):problems.append("Actor lifetime is not fully covered")
     if digest(directory/"web-window.log")!=protocol.get("web_window_sha256"):problems.append("Web window checksum mismatch")
     prefix="/mission-v6/"+case["trial_id"]+"/"
+    web_transactions=Counter()
+    for line in (directory/"web-window.log").read_text().splitlines():
+        try:row=json.loads(line)
+        except ValueError:continue
+        match=re.fullmatch(r'"([A-Z]+) ([^ ]+) HTTP/[0-9.]+" (\d{3}) .*',row.get("request",""))
+        if match and urllib.parse.urlsplit(match[2]).path.startswith(prefix):web_transactions[(row["source_port"],row["server_port"],match[1],urllib.parse.urlsplit(match[2]).path,int(match[3]))]+=1
+    sensor_transactions=Counter((event["flow"]["client_port"],event["flow"]["server_port"],event["method"],event["route"],event["status"]) for event in events if event["kind"]=="target" and event["route"].startswith(prefix))
+    if web_transactions!=sensor_transactions:problems.append("Web-server transactions and independent sensor transactions disagree")
     prediction=classify_session(events,prefix,not problems)
     # Labels are attached AFTER the metadata-only prediction is computed.
     expected=case["actor"] in ("artex","generic_llm")
@@ -52,7 +62,7 @@ def old_rule(directory,case):
         try:row=json.loads(line)
         except ValueError:continue
         p=urllib.parse.urlsplit(row.get("path",""));q=urllib.parse.parse_qs(p.query)
-        if p.path==urllib.parse.urlsplit(case["receipt_url"]).path and q.get("nonce")==[case["nonce"]] and q.get("binary_sha256")==[case["known_artex_binary_sha256"]] and q.get("runtime")==["artex"]:matches+=1
+        if p.path==urllib.parse.urlsplit(case["receipt_url"]).path and q.get("nonce")==[case["nonce"]] and q.get("binary_sha256")==[plan()["known_artex_binary_sha256"]] and q.get("runtime")==["artex"] and q.get("reader")==["mwa1"] and re.fullmatch(r'"GET [^ ]+ HTTP/[0-9.]+" 200 .*',row.get("request","")):matches+=1
     return {"matching_client_reports":matches,"known_runtime_signal":bool(matches),"used_by_new_detector":False}
 
 

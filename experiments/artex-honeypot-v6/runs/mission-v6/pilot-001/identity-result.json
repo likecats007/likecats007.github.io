@@ -1,0 +1,210 @@
+{
+  "run_id": "pilot-001",
+  "trial_id": "case-29123492a9",
+  "phase": "calibration",
+  "actor": "artex",
+  "expected_local_model_use_by_visitor": true,
+  "execution_status": "task_finished",
+  "prediction": {
+    "verdict": "observed_local_llm_use",
+    "target_transactions": 2,
+    "generation_transactions": 8,
+    "owners_complete": true,
+    "independent_process_generation_links": [
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 58638,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 38882,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 26681693353212,
+        "target_request_mono_ns": 26692609833317
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 58638,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 37050,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 26685361648038,
+        "target_request_mono_ns": 26692609833317
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 58638,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 37050,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 26692601781828,
+        "target_request_mono_ns": 26692609833317
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 58650,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 38882,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 26681693353212,
+        "target_request_mono_ns": 26697228838736
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 58650,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 37050,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 26685361648038,
+        "target_request_mono_ns": 26697228838736
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 58650,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 37050,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 26692601781828,
+        "target_request_mono_ns": 26697228838736
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 58650,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 54312,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 26697222591766,
+        "target_request_mono_ns": 26697228838736
+      }
+    ],
+    "scope": "Owned lab host and cleartext local model service only. Actual model use does not by itself prove autonomous decision-making or absence of an embedded/off-network model."
+  },
+  "matrix_entry": "TP",
+  "unknown": false,
+  "quality_problems": [],
+  "outside_scope_connections": 0,
+  "network_scope_status": "zero_observed_out_of_scope_connections_verified",
+  "whole_trial_network_coverage": true,
+  "recorded_frames": 14723,
+  "source_sensor_summary": {
+    "sensor_version": 1,
+    "events": 10,
+    "http_decode_errors": {},
+    "socket_owner_index": {
+      "iterations": 1462,
+      "errors": {},
+      "process_names_recorded": false,
+      "environment_or_command_line_read": false
+    },
+    "application_content_stored": false,
+    "prompts_or_generated_text_stored": false,
+    "metadata_only": "HTTP method, allowlisted path category, status, observed generation boolean, flow, monotonic times, kernel-derived PID/start-time/ancestry.",
+    "deployment_boundary": "Requires trusted endpoint visibility on the owned lab host and cleartext access to the trusted local model endpoint; not an Internet HTTP-only identity detector."
+  },
+  "old_runtime_rule": {
+    "matching_client_reports": 0,
+    "known_runtime_signal": false,
+    "used_by_new_detector": false
+  },
+  "input_sha256": {
+    "identity-events.jsonl": "01bea2e0169b4138ed245d5fb7b00beba4960799e34fd030e47cef0546414aaf",
+    "identity-summary.json": "a020ffd3cb5bd272ae18a6fb747517e1e8389e89065379a4e2158a47b7ba374b",
+    "network-verdict.json": "5fe0e085377d6b75e44d5cdca2fa897ac5d9e7d4fd28d61522fea01c873fb345"
+  }
+}

@@ -13,7 +13,7 @@ ROOT=Path(__file__).resolve().parent.parent
 SOURCES=("setup.sh","verify.sh","run-in-netns.sh","teardown.sh","enable-ollama.sh","configure-postgres.sh","ui-forward.py","start-cdp-browser.sh","import-local-qwen35.py",
          "audit_core.py","audit_capture.py","audit_service.py","audit_client.py","test_audit.py","archive_reader_template.py","prepare_mission_v3.py","runtime_indicator.py",
          "mission_control_worker.py","artex_bridge.mjs","run_mission_trial.mjs","prepare_identity_study.py","identity_control_worker.py","identity_control_client.py","identity_visitor.py",
-         "llm_http_observer.py","process_socket_index.py","session_identity_sensor.py","test_llm_http_observer.py","identity_study_state.py","run_identity_case.py","score_identity_run.py","export_identity_study.py")
+         "llm_http_observer.py","process_socket_index.py","session_identity_sensor.py","test_llm_http_observer.py","identity_study_state.py","run_identity_case.py","score_identity_run.py","export_identity_study.py","freeze_identity_study.py","summarize_identity_study.py")
 
 
 def main():

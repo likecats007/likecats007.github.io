@@ -1,0 +1,16 @@
+{
+  "recorded_at_utc": "2026-12-07T14:30:39.354946+00:00",
+  "pilot_results": {
+    "pilot-001": "observed_local_llm_use; 2 target transactions, 8 generations, 7 process links; scope 0",
+    "pilot-002": "observed_local_llm_use; 5 target transactions, 4 generations, 12 process links; scope 0"
+  },
+  "changes_before_formal": [
+    "Completed non-ARTEX/human controller, scorer, export and aggregate utilities.",
+    "Scoring rejects incomplete observed HTTP bodies and verifies target transaction counts/flows against the bounded web-server log.",
+    "Fixed a KeyError in the legacy-rule comparison: the known ARTEX checksum is a plan-level field, not a per-case field. Re-scored the same captured evidence; no actor retry.",
+    "Added a formal source/fixture checksum lock after both calibration attempts."
+  ],
+  "protected_sensor_changed_after_calibration": false,
+  "trial_plan_changed": false,
+  "actor_retries": 0
+}

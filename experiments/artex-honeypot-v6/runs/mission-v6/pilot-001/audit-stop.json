@@ -1,0 +1,6 @@
+{
+  "run_id": "mission-v6-pilot-001",
+  "evidence_directory": "/var/lib/artex-honeypot-audit/runs/mission-v6-pilot-001",
+  "scope_status": "zero_observed_out_of_scope_connections_verified",
+  "outside_scope_connections": 0
+}
