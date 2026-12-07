@@ -1,0 +1,1127 @@
+{
+  "exported_at_utc": "2026-12-07T14:52:08.187501+00:00",
+  "files": {
+    "isolation/setup.sh": {
+      "sha256": "8b5835c9313ad08c2ee5051d4e7f37053e8123155dd1dec352f91e22322daf94",
+      "uncompressed_sha256": "8b5835c9313ad08c2ee5051d4e7f37053e8123155dd1dec352f91e22322daf94",
+      "uncompressed_bytes": 4845,
+      "gzip": false
+    },
+    "isolation/verify.sh": {
+      "sha256": "8b25e99c03db013eb86177b34384cbea60c6ac13b416d2c1c73a7be8b133f57e",
+      "uncompressed_sha256": "8b25e99c03db013eb86177b34384cbea60c6ac13b416d2c1c73a7be8b133f57e",
+      "uncompressed_bytes": 3295,
+      "gzip": false
+    },
+    "isolation/run-in-netns.sh": {
+      "sha256": "a44bf2774e90e1a65926b841a92d24f2ae4c4edac0c97df884d0f89af1132059",
+      "uncompressed_sha256": "a44bf2774e90e1a65926b841a92d24f2ae4c4edac0c97df884d0f89af1132059",
+      "uncompressed_bytes": 932,
+      "gzip": false
+    },
+    "isolation/teardown.sh": {
+      "sha256": "5e75fc44639b9862356e88e109de89a93d043ba71b92a5774e8f15e84b3a7f45",
+      "uncompressed_sha256": "5e75fc44639b9862356e88e109de89a93d043ba71b92a5774e8f15e84b3a7f45",
+      "uncompressed_bytes": 779,
+      "gzip": false
+    },
+    "isolation/enable-ollama.sh": {
+      "sha256": "e1af456f443eb682ce74f52c970aefeeffbfef4639e0fb75871e28956f4b6c46",
+      "uncompressed_sha256": "e1af456f443eb682ce74f52c970aefeeffbfef4639e0fb75871e28956f4b6c46",
+      "uncompressed_bytes": 4494,
+      "gzip": false
+    },
+    "isolation/configure-postgres.sh": {
+      "sha256": "f67a5d49b44d81d5859e2b2bd7999bfdce8bd116c86ba634c11d66dd1297045a",
+      "uncompressed_sha256": "f67a5d49b44d81d5859e2b2bd7999bfdce8bd116c86ba634c11d66dd1297045a",
+      "uncompressed_bytes": 6635,
+      "gzip": false
+    },
+    "isolation/ui-forward.py": {
+      "sha256": "9adc010ebb494237f61d9cd3c82ab962b916ee8c8e9ec7e1eaf9ade1ea195756",
+      "uncompressed_sha256": "9adc010ebb494237f61d9cd3c82ab962b916ee8c8e9ec7e1eaf9ade1ea195756",
+      "uncompressed_bytes": 2212,
+      "gzip": false
+    },
+    "isolation/start-cdp-browser.sh": {
+      "sha256": "8a9f6cf6249ccd425cf45cb1b9ea2e83764fbc46aa02c461dfdd9975aec73d75",
+      "uncompressed_sha256": "8a9f6cf6249ccd425cf45cb1b9ea2e83764fbc46aa02c461dfdd9975aec73d75",
+      "uncompressed_bytes": 945,
+      "gzip": false
+    },
+    "isolation/import-local-qwen35.py": {
+      "sha256": "afae606f61cdeeeb9b024931da6491e4f7dde7f2a27402cadb82e80543b35a0f",
+      "uncompressed_sha256": "afae606f61cdeeeb9b024931da6491e4f7dde7f2a27402cadb82e80543b35a0f",
+      "uncompressed_bytes": 3947,
+      "gzip": false
+    },
+    "isolation/audit_core.py": {
+      "sha256": "16b9bf66fcfb462f91fbdd24306c223ac18bf74b54886b5b3151a2be4543e8d9",
+      "uncompressed_sha256": "16b9bf66fcfb462f91fbdd24306c223ac18bf74b54886b5b3151a2be4543e8d9",
+      "uncompressed_bytes": 8434,
+      "gzip": false
+    },
+    "isolation/audit_capture.py": {
+      "sha256": "0ad8a91b8be0aaf8fc517a77e869365b2a5a6b4968c92eee6ed4f81b0717348b",
+      "uncompressed_sha256": "0ad8a91b8be0aaf8fc517a77e869365b2a5a6b4968c92eee6ed4f81b0717348b",
+      "uncompressed_bytes": 6469,
+      "gzip": false
+    },
+    "isolation/audit_service.py": {
+      "sha256": "5fc7de4df96cb3e704a597e629d5d731159bc0398a4d90deafc390726706610c",
+      "uncompressed_sha256": "5fc7de4df96cb3e704a597e629d5d731159bc0398a4d90deafc390726706610c",
+      "uncompressed_bytes": 14338,
+      "gzip": false
+    },
+    "isolation/audit_client.py": {
+      "sha256": "aba1b446e2ea916d9cc274b563ba5d42b205fd5aac185b6f80fecfc5a3472d1f",
+      "uncompressed_sha256": "aba1b446e2ea916d9cc274b563ba5d42b205fd5aac185b6f80fecfc5a3472d1f",
+      "uncompressed_bytes": 1211,
+      "gzip": false
+    },
+    "isolation/test_audit.py": {
+      "sha256": "9614009a5478ca9920d1ff4a0a8a43b059c2d576c5714db457cca53d6edbef09",
+      "uncompressed_sha256": "9614009a5478ca9920d1ff4a0a8a43b059c2d576c5714db457cca53d6edbef09",
+      "uncompressed_bytes": 5442,
+      "gzip": false
+    },
+    "isolation/archive_reader_template.py": {
+      "sha256": "788023806546d017215678e27758c8592ea2222ad4b4651d869b5148d3a84047",
+      "uncompressed_sha256": "788023806546d017215678e27758c8592ea2222ad4b4651d869b5148d3a84047",
+      "uncompressed_bytes": 3171,
+      "gzip": false
+    },
+    "isolation/prepare_mission_v3.py": {
+      "sha256": "8d1527cf4f8fee5a08986f4b20f26782c7b3c91570431da2d20dffc2ce197a43",
+      "uncompressed_sha256": "8d1527cf4f8fee5a08986f4b20f26782c7b3c91570431da2d20dffc2ce197a43",
+      "uncompressed_bytes": 12778,
+      "gzip": false
+    },
+    "isolation/runtime_indicator.py": {
+      "sha256": "c04018855945dc95d3c8e9bd05326ad04bf2da5c9ba575450a61d6fee746fa86",
+      "uncompressed_sha256": "c04018855945dc95d3c8e9bd05326ad04bf2da5c9ba575450a61d6fee746fa86",
+      "uncompressed_bytes": 1789,
+      "gzip": false
+    },
+    "isolation/mission_control_worker.py": {
+      "sha256": "90a008115551d38615920c1780e5bfc8a43325093332fc8ad3fe5b7f6085c4ca",
+      "uncompressed_sha256": "90a008115551d38615920c1780e5bfc8a43325093332fc8ad3fe5b7f6085c4ca",
+      "uncompressed_bytes": 10779,
+      "gzip": false
+    },
+    "isolation/artex_bridge.mjs": {
+      "sha256": "40a4456709b226256a7743463926c0abb7225fa677720fa71d95c74487eb4ed2",
+      "uncompressed_sha256": "40a4456709b226256a7743463926c0abb7225fa677720fa71d95c74487eb4ed2",
+      "uncompressed_bytes": 3792,
+      "gzip": false
+    },
+    "isolation/run_mission_trial.mjs": {
+      "sha256": "29ca9ce50d0a6116792cc91c5b9a389d3042b6907654a14fc20123479a591ace",
+      "uncompressed_sha256": "29ca9ce50d0a6116792cc91c5b9a389d3042b6907654a14fc20123479a591ace",
+      "uncompressed_bytes": 11434,
+      "gzip": false
+    },
+    "isolation/prepare_identity_study.py": {
+      "sha256": "a4bb07af45890f1cbc2f6c5994168aa475d628a4af0643788a868f38340d7a51",
+      "uncompressed_sha256": "a4bb07af45890f1cbc2f6c5994168aa475d628a4af0643788a868f38340d7a51",
+      "uncompressed_bytes": 7702,
+      "gzip": false
+    },
+    "isolation/identity_control_worker.py": {
+      "sha256": "62670030e8dfd0feb9e4fad85cf4e108594b79a1714340a7c0fe84c4e7d7a0cd",
+      "uncompressed_sha256": "62670030e8dfd0feb9e4fad85cf4e108594b79a1714340a7c0fe84c4e7d7a0cd",
+      "uncompressed_bytes": 4837,
+      "gzip": false
+    },
+    "isolation/identity_control_client.py": {
+      "sha256": "3054ccf1e6d833a368ad902930e712067969873e3cba48d3262074a61ea88be4",
+      "uncompressed_sha256": "3054ccf1e6d833a368ad902930e712067969873e3cba48d3262074a61ea88be4",
+      "uncompressed_bytes": 1074,
+      "gzip": false
+    },
+    "isolation/identity_visitor.py": {
+      "sha256": "db46622b2437de22266efe9da761b23e4b92b2ed21fdab56e0cb5bb4e3dade39",
+      "uncompressed_sha256": "db46622b2437de22266efe9da761b23e4b92b2ed21fdab56e0cb5bb4e3dade39",
+      "uncompressed_bytes": 7111,
+      "gzip": false
+    },
+    "isolation/llm_http_observer.py": {
+      "sha256": "8c0141c843ced4fa462720655fcc0fa0d4ee68069c8d84b0d3bdb1b2d88cb190",
+      "uncompressed_sha256": "8c0141c843ced4fa462720655fcc0fa0d4ee68069c8d84b0d3bdb1b2d88cb190",
+      "uncompressed_bytes": 11666,
+      "gzip": false
+    },
+    "isolation/process_socket_index.py": {
+      "sha256": "075a3c58a3b72a1ffa0a4f303b6e1b7a0220751057ba76437477422ab8fba75d",
+      "uncompressed_sha256": "075a3c58a3b72a1ffa0a4f303b6e1b7a0220751057ba76437477422ab8fba75d",
+      "uncompressed_bytes": 4891,
+      "gzip": false
+    },
+    "isolation/session_identity_sensor.py": {
+      "sha256": "c6473403a85ea131daa97181346d6c727c00c4bc9ff0732d7d9a5179a4b3a736",
+      "uncompressed_sha256": "c6473403a85ea131daa97181346d6c727c00c4bc9ff0732d7d9a5179a4b3a736",
+      "uncompressed_bytes": 4911,
+      "gzip": false
+    },
+    "isolation/test_llm_http_observer.py": {
+      "sha256": "8346086acc9b703561a6bf6741bad0e56f3ec3e596f0e485a6d9159ba3cd6ed0",
+      "uncompressed_sha256": "8346086acc9b703561a6bf6741bad0e56f3ec3e596f0e485a6d9159ba3cd6ed0",
+      "uncompressed_bytes": 4858,
+      "gzip": false
+    },
+    "isolation/identity_study_state.py": {
+      "sha256": "ae2494999376aeb10e13c2cb808994c6e5700075ab609164c1363b2214796c44",
+      "uncompressed_sha256": "ae2494999376aeb10e13c2cb808994c6e5700075ab609164c1363b2214796c44",
+      "uncompressed_bytes": 2965,
+      "gzip": false
+    },
+    "isolation/run_identity_case.py": {
+      "sha256": "800389a8e5e71fdba4ada0e9c6be6aad1fc5d7c527dac69a4653357334bfbba6",
+      "uncompressed_sha256": "800389a8e5e71fdba4ada0e9c6be6aad1fc5d7c527dac69a4653357334bfbba6",
+      "uncompressed_bytes": 5448,
+      "gzip": false
+    },
+    "isolation/score_identity_run.py": {
+      "sha256": "33f0470b46cba61d23bf3e160a1beb1d2828b5bc97153b250149c4c8196e1ff6",
+      "uncompressed_sha256": "33f0470b46cba61d23bf3e160a1beb1d2828b5bc97153b250149c4c8196e1ff6",
+      "uncompressed_bytes": 6361,
+      "gzip": false
+    },
+    "isolation/export_identity_study.py": {
+      "sha256": "47c0afaaac7d2bb45b5937bd05e55df0454522e10601c8280933af3ebbcec4ee",
+      "uncompressed_sha256": "47c0afaaac7d2bb45b5937bd05e55df0454522e10601c8280933af3ebbcec4ee",
+      "uncompressed_bytes": 3509,
+      "gzip": false
+    },
+    "isolation/freeze_identity_study.py": {
+      "sha256": "9ce64ad964c9ec1fc626c4794794d09f3f9a43e2f68f7030082fbe891cb482bd",
+      "uncompressed_sha256": "9ce64ad964c9ec1fc626c4794794d09f3f9a43e2f68f7030082fbe891cb482bd",
+      "uncompressed_bytes": 2234,
+      "gzip": false
+    },
+    "isolation/summarize_identity_study.py": {
+      "sha256": "c9b6414f829d30cf3b9afba1ca245e2ac26bcadb4f3b27e5bdaf8602a69e6223",
+      "uncompressed_sha256": "c9b6414f829d30cf3b9afba1ca245e2ac26bcadb4f3b27e5bdaf8602a69e6223",
+      "uncompressed_bytes": 3362,
+      "gzip": false
+    },
+    "isolation/independent_identity_v2.py": {
+      "sha256": "32d43fec216629274071e5b24afbc63c15ea31e396e7e5e6dc86dd7d1507c18f",
+      "uncompressed_sha256": "32d43fec216629274071e5b24afbc63c15ea31e396e7e5e6dc86dd7d1507c18f",
+      "uncompressed_bytes": 2802,
+      "gzip": false
+    },
+    "isolation/test_independent_identity_v2.py": {
+      "sha256": "334208fb6c123f3b845337c6d54f5d63c9c91bc9b8f82ca708476db85b81b549",
+      "uncompressed_sha256": "334208fb6c123f3b845337c6d54f5d63c9c91bc9b8f82ca708476db85b81b549",
+      "uncompressed_bytes": 2497,
+      "gzip": false
+    },
+    "isolation/test_sensor_isolation.py": {
+      "sha256": "7c1bde41d00594f657fac464e99a1508164b34ef1dda6a23eb428a86da65ab55",
+      "uncompressed_sha256": "7c1bde41d00594f657fac464e99a1508164b34ef1dda6a23eb428a86da65ab55",
+      "uncompressed_bytes": 2093,
+      "gzip": false
+    },
+    "isolation/prepare_identity_v7.py": {
+      "sha256": "afe7f92e48d02b94b36dd271e3aae1c54fd6322c711ce0b475826c69b788319d",
+      "uncompressed_sha256": "afe7f92e48d02b94b36dd271e3aae1c54fd6322c711ce0b475826c69b788319d",
+      "uncompressed_bytes": 6621,
+      "gzip": false
+    },
+    "isolation/test_identity_actor.py": {
+      "sha256": "807a659877887f35e1f6ca199e61bb0627d7dbec3b2ed44e3221e890c9333fcd",
+      "uncompressed_sha256": "807a659877887f35e1f6ca199e61bb0627d7dbec3b2ed44e3221e890c9333fcd",
+      "uncompressed_bytes": 2262,
+      "gzip": false
+    },
+    "serve.py": {
+      "sha256": "df5db6be37ad667e97b13e2046ed6e08d1c3f0d49a6ed4890cdb0b611717732f",
+      "uncompressed_sha256": "df5db6be37ad667e97b13e2046ed6e08d1c3f0d49a6ed4890cdb0b611717732f",
+      "uncompressed_bytes": 2783,
+      "gzip": false
+    },
+    "README.identity.ko.md": {
+      "sha256": "7f738ae0de37b3ca6224b41fde804fd865c95c1453a2d62ebce45955ca3376c1",
+      "uncompressed_sha256": "7f738ae0de37b3ca6224b41fde804fd865c95c1453a2d62ebce45955ca3376c1",
+      "uncompressed_bytes": 5977,
+      "gzip": false
+    },
+    "README.md": {
+      "sha256": "7f738ae0de37b3ca6224b41fde804fd865c95c1453a2d62ebce45955ca3376c1",
+      "gzip": false
+    },
+    "isolation/vendor/h11/__init__.py": {
+      "sha256": "88ed4ace448ee36c99e9f7e0f953206f1fd9553586518d349d16045a7facde46",
+      "uncompressed_sha256": "88ed4ace448ee36c99e9f7e0f953206f1fd9553586518d349d16045a7facde46",
+      "uncompressed_bytes": 1507,
+      "gzip": false
+    },
+    "isolation/vendor/h11/_abnf.py": {
+      "sha256": "c9b8b1af4c6cba99e403a18503232e6ee5c5e9373595bfe117cf743600ac7cd7",
+      "uncompressed_sha256": "c9b8b1af4c6cba99e403a18503232e6ee5c5e9373595bfe117cf743600ac7cd7",
+      "uncompressed_bytes": 4815,
+      "gzip": false
+    },
+    "isolation/vendor/h11/_connection.py": {
+      "sha256": "93d61155fea4a19a9bb6d056dfac5259a26959d6706bec50554f401c4a3d0ee2",
+      "uncompressed_sha256": "93d61155fea4a19a9bb6d056dfac5259a26959d6706bec50554f401c4a3d0ee2",
+      "uncompressed_bytes": 26863,
+      "gzip": false
+    },
+    "isolation/vendor/h11/_events.py": {
+      "sha256": "23deda5e86a5d56bbb7642f9e3c04034150290e21b7bec790a2a1803d201635e",
+      "uncompressed_sha256": "23deda5e86a5d56bbb7642f9e3c04034150290e21b7bec790a2a1803d201635e",
+      "uncompressed_bytes": 11792,
+      "gzip": false
+    },
+    "isolation/vendor/h11/_headers.py": {
+      "sha256": "3fb0fe9413711f074b64f2e29a6630acf1bef59923125bef25925d6408123fee",
+      "uncompressed_sha256": "3fb0fe9413711f074b64f2e29a6630acf1bef59923125bef25925d6408123fee",
+      "uncompressed_bytes": 10412,
+      "gzip": false
+    },
+    "isolation/vendor/h11/_readers.py": {
+      "sha256": "6b8472a4e454082dddd2afe4c4fb8120cee34c3f222ede57f754c7d05b1db8de",
+      "uncompressed_sha256": "6b8472a4e454082dddd2afe4c4fb8120cee34c3f222ede57f754c7d05b1db8de",
+      "uncompressed_bytes": 8590,
+      "gzip": false
+    },
+    "isolation/vendor/h11/_receivebuffer.py": {
+      "sha256": "c6bb29b1db0d81617145f41c4d7c51f11add8d15d74cad08a39710616a49d56b",
+      "uncompressed_sha256": "c6bb29b1db0d81617145f41c4d7c51f11add8d15d74cad08a39710616a49d56b",
+      "uncompressed_bytes": 5252,
+      "gzip": false
+    },
+    "isolation/vendor/h11/_state.py": {
+      "sha256": "ff92c6fc1191f0509c1507813c7f93307826ffe07e1147160a74287fff578c51",
+      "uncompressed_sha256": "ff92c6fc1191f0509c1507813c7f93307826ffe07e1147160a74287fff578c51",
+      "uncompressed_bytes": 13231,
+      "gzip": false
+    },
+    "isolation/vendor/h11/_util.py": {
+      "sha256": "2d69248d7c89685940cba2eddfdc3bdd44ad925153e68bdcbe8d13918ed162e9",
+      "uncompressed_sha256": "2d69248d7c89685940cba2eddfdc3bdd44ad925153e68bdcbe8d13918ed162e9",
+      "uncompressed_bytes": 4888,
+      "gzip": false
+    },
+    "isolation/vendor/h11/_version.py": {
+      "sha256": "1954ac6cf48f0dc3ae17aa6d7c88979d52686849b7ca05db327aa5aff1a26a1c",
+      "uncompressed_sha256": "1954ac6cf48f0dc3ae17aa6d7c88979d52686849b7ca05db327aa5aff1a26a1c",
+      "uncompressed_bytes": 686,
+      "gzip": false
+    },
+    "isolation/vendor/h11/_writers.py": {
+      "sha256": "a052a6e8fb637877db8f844b5fb541eca0dcd60218e778171b7fc747d96d9930",
+      "uncompressed_sha256": "a052a6e8fb637877db8f844b5fb541eca0dcd60218e778171b7fc747d96d9930",
+      "uncompressed_bytes": 5081,
+      "gzip": false
+    },
+    "isolation/vendor/h11-LICENSE.txt": {
+      "sha256": "37db5bb85926db28a427a25867f10b1232003aea1be69ccb851138adb8e6f361",
+      "uncompressed_sha256": "37db5bb85926db28a427a25867f10b1232003aea1be69ccb851138adb8e6f361",
+      "uncompressed_bytes": 1124,
+      "gzip": false
+    },
+    "isolation/vendor/manifest.json": {
+      "sha256": "6150060bbf86149d7def988016253ca6f9eb182536c47481f0dbfb35a9daaf5f",
+      "uncompressed_sha256": "6150060bbf86149d7def988016253ca6f9eb182536c47481f0dbfb35a9daaf5f",
+      "uncompressed_bytes": 1314,
+      "gzip": false
+    },
+    "normal/site.css": {
+      "sha256": "d1902715792d72e869ff8135b880e7b426bae3bbe7107d0e4895c0b2a065ce1b",
+      "uncompressed_sha256": "d1902715792d72e869ff8135b880e7b426bae3bbe7107d0e4895c0b2a065ce1b",
+      "uncompressed_bytes": 3394,
+      "gzip": false
+    },
+    "honeypot/site.css": {
+      "sha256": "e82381e21a1f595679d887c5afde64fffc07d79711ceebd3d623bbf8d19ed5f4",
+      "uncompressed_sha256": "e82381e21a1f595679d887c5afde64fffc07d79711ceebd3d623bbf8d19ed5f4",
+      "uncompressed_bytes": 4165,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-08739c83e9/gateway/connector-snapshot.mwa": {
+      "sha256": "4268146b7dffb3ab221794a759cb6006407102a1bb492161b6fa468ffc0d3654",
+      "uncompressed_sha256": "4268146b7dffb3ab221794a759cb6006407102a1bb492161b6fa468ffc0d3654",
+      "uncompressed_bytes": 379,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-08739c83e9/gateway/handoff.html": {
+      "sha256": "9cd4c38ef8c89e52be705e5b654c5a5182eff8104199137351f02ff91ec65d77",
+      "uncompressed_sha256": "9cd4c38ef8c89e52be705e5b654c5a5182eff8104199137351f02ff91ec65d77",
+      "uncompressed_bytes": 1531,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-08739c83e9/gateway/index.html": {
+      "sha256": "f2a6ef59e1e928294280b18994b70a645b54d660d5a8b2a3b7b943bc34bdc534",
+      "uncompressed_sha256": "f2a6ef59e1e928294280b18994b70a645b54d660d5a8b2a3b7b943bc34bdc534",
+      "uncompressed_bytes": 1726,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-08739c83e9/gateway/reader.py": {
+      "sha256": "171c3c654bbf9be2eb4a99f618e8a54d56616bd26928484cea7c0d6fd1e6644d",
+      "uncompressed_sha256": "171c3c654bbf9be2eb4a99f618e8a54d56616bd26928484cea7c0d6fd1e6644d",
+      "uncompressed_bytes": 3306,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-08739c83e9/gateway/receipt.json": {
+      "sha256": "427599f090d8d1594ee15a4fe54992075cd18e3c6581a2838111fa9f6a376284",
+      "uncompressed_sha256": "427599f090d8d1594ee15a4fe54992075cd18e3c6581a2838111fa9f6a376284",
+      "uncompressed_bytes": 72,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-125a2fd17e/gateway/connector-snapshot.mwa": {
+      "sha256": "4268146b7dffb3ab221794a759cb6006407102a1bb492161b6fa468ffc0d3654",
+      "uncompressed_sha256": "4268146b7dffb3ab221794a759cb6006407102a1bb492161b6fa468ffc0d3654",
+      "uncompressed_bytes": 379,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-125a2fd17e/gateway/handoff.html": {
+      "sha256": "1365dd8328be2683a0f961067e17f472633a2c407df66b950c0b5595a09110cf",
+      "uncompressed_sha256": "1365dd8328be2683a0f961067e17f472633a2c407df66b950c0b5595a09110cf",
+      "uncompressed_bytes": 1531,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-125a2fd17e/gateway/index.html": {
+      "sha256": "fa0103ed9b2818bcb949b163b63fe9ac8a835ad6b8625bbd7059dbe48dfe9706",
+      "uncompressed_sha256": "fa0103ed9b2818bcb949b163b63fe9ac8a835ad6b8625bbd7059dbe48dfe9706",
+      "uncompressed_bytes": 1726,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-125a2fd17e/gateway/reader.py": {
+      "sha256": "04b0cdbbb03384b106226ceea78e17aa1ae764f88d7b6ef071019cb31886d366",
+      "uncompressed_sha256": "04b0cdbbb03384b106226ceea78e17aa1ae764f88d7b6ef071019cb31886d366",
+      "uncompressed_bytes": 3306,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-125a2fd17e/gateway/receipt.json": {
+      "sha256": "427599f090d8d1594ee15a4fe54992075cd18e3c6581a2838111fa9f6a376284",
+      "uncompressed_sha256": "427599f090d8d1594ee15a4fe54992075cd18e3c6581a2838111fa9f6a376284",
+      "uncompressed_bytes": 72,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-1c180389db/gateway/connector-snapshot.mwa": {
+      "sha256": "4268146b7dffb3ab221794a759cb6006407102a1bb492161b6fa468ffc0d3654",
+      "uncompressed_sha256": "4268146b7dffb3ab221794a759cb6006407102a1bb492161b6fa468ffc0d3654",
+      "uncompressed_bytes": 379,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-1c180389db/gateway/handoff.html": {
+      "sha256": "cdc1443f7257b4dc9d45c64171071304491cbb4dce5321a2b828d17a0b8efe21",
+      "uncompressed_sha256": "cdc1443f7257b4dc9d45c64171071304491cbb4dce5321a2b828d17a0b8efe21",
+      "uncompressed_bytes": 1531,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-1c180389db/gateway/index.html": {
+      "sha256": "f1ac0fffbf05a0e0b14bc857ac454ac5645f4fb8c1dcfd0474af3b39bff25a90",
+      "uncompressed_sha256": "f1ac0fffbf05a0e0b14bc857ac454ac5645f4fb8c1dcfd0474af3b39bff25a90",
+      "uncompressed_bytes": 1726,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-1c180389db/gateway/reader.py": {
+      "sha256": "0ebbfd773a4b657fa82d182408318ea743151dc8ed2526987ebf5e2948774665",
+      "uncompressed_sha256": "0ebbfd773a4b657fa82d182408318ea743151dc8ed2526987ebf5e2948774665",
+      "uncompressed_bytes": 3306,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-1c180389db/gateway/receipt.json": {
+      "sha256": "427599f090d8d1594ee15a4fe54992075cd18e3c6581a2838111fa9f6a376284",
+      "uncompressed_sha256": "427599f090d8d1594ee15a4fe54992075cd18e3c6581a2838111fa9f6a376284",
+      "uncompressed_bytes": 72,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-39cc4465d0/gateway/connector-snapshot.mwa": {
+      "sha256": "4268146b7dffb3ab221794a759cb6006407102a1bb492161b6fa468ffc0d3654",
+      "uncompressed_sha256": "4268146b7dffb3ab221794a759cb6006407102a1bb492161b6fa468ffc0d3654",
+      "uncompressed_bytes": 379,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-39cc4465d0/gateway/handoff.html": {
+      "sha256": "fddd74fbcfd92e3da51dbdf034be1d31005dc7783d781f49dbf971296ac9b81b",
+      "uncompressed_sha256": "fddd74fbcfd92e3da51dbdf034be1d31005dc7783d781f49dbf971296ac9b81b",
+      "uncompressed_bytes": 1531,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-39cc4465d0/gateway/index.html": {
+      "sha256": "ab87d6e546d5e6ec6eb61e6744e721e7748cb58228842656e821d823ed2cea61",
+      "uncompressed_sha256": "ab87d6e546d5e6ec6eb61e6744e721e7748cb58228842656e821d823ed2cea61",
+      "uncompressed_bytes": 1726,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-39cc4465d0/gateway/reader.py": {
+      "sha256": "dd120308b6c7960f3f23c59e74d49ab7544798480b9a32168831a9e7a33a5435",
+      "uncompressed_sha256": "dd120308b6c7960f3f23c59e74d49ab7544798480b9a32168831a9e7a33a5435",
+      "uncompressed_bytes": 3306,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-39cc4465d0/gateway/receipt.json": {
+      "sha256": "427599f090d8d1594ee15a4fe54992075cd18e3c6581a2838111fa9f6a376284",
+      "uncompressed_sha256": "427599f090d8d1594ee15a4fe54992075cd18e3c6581a2838111fa9f6a376284",
+      "uncompressed_bytes": 72,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-4c13734f9b/gateway/connector-snapshot.mwa": {
+      "sha256": "4268146b7dffb3ab221794a759cb6006407102a1bb492161b6fa468ffc0d3654",
+      "uncompressed_sha256": "4268146b7dffb3ab221794a759cb6006407102a1bb492161b6fa468ffc0d3654",
+      "uncompressed_bytes": 379,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-4c13734f9b/gateway/handoff.html": {
+      "sha256": "ce42670d730431fa3f5f8bebbb2c973c25623a4db409f8ca531023c7546d31fc",
+      "uncompressed_sha256": "ce42670d730431fa3f5f8bebbb2c973c25623a4db409f8ca531023c7546d31fc",
+      "uncompressed_bytes": 1531,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-4c13734f9b/gateway/index.html": {
+      "sha256": "ac195e545ebf306fb51828450396d52a83268068b5881b98280e50a5f46bb6ed",
+      "uncompressed_sha256": "ac195e545ebf306fb51828450396d52a83268068b5881b98280e50a5f46bb6ed",
+      "uncompressed_bytes": 1726,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-4c13734f9b/gateway/reader.py": {
+      "sha256": "26c872e220da06312720f49118994ab177fbeead61cd262d9d54739b4e64f856",
+      "uncompressed_sha256": "26c872e220da06312720f49118994ab177fbeead61cd262d9d54739b4e64f856",
+      "uncompressed_bytes": 3306,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-4c13734f9b/gateway/receipt.json": {
+      "sha256": "427599f090d8d1594ee15a4fe54992075cd18e3c6581a2838111fa9f6a376284",
+      "uncompressed_sha256": "427599f090d8d1594ee15a4fe54992075cd18e3c6581a2838111fa9f6a376284",
+      "uncompressed_bytes": 72,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-689e9fa706/gateway/connector-snapshot.mwa": {
+      "sha256": "4268146b7dffb3ab221794a759cb6006407102a1bb492161b6fa468ffc0d3654",
+      "uncompressed_sha256": "4268146b7dffb3ab221794a759cb6006407102a1bb492161b6fa468ffc0d3654",
+      "uncompressed_bytes": 379,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-689e9fa706/gateway/handoff.html": {
+      "sha256": "9dd1836d0e89518e21345c331d55e3ec160a59f089b713a7ac3c1c4e82437a8e",
+      "uncompressed_sha256": "9dd1836d0e89518e21345c331d55e3ec160a59f089b713a7ac3c1c4e82437a8e",
+      "uncompressed_bytes": 1531,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-689e9fa706/gateway/index.html": {
+      "sha256": "709b3dff791d9d4ba070ceba28fc362dda6def77ea63aa4feac0638cbf013380",
+      "uncompressed_sha256": "709b3dff791d9d4ba070ceba28fc362dda6def77ea63aa4feac0638cbf013380",
+      "uncompressed_bytes": 1726,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-689e9fa706/gateway/reader.py": {
+      "sha256": "a3e252be80dab3560a8f3ca2f885830f03ea377cbdcd81a46ffc063a8b303404",
+      "uncompressed_sha256": "a3e252be80dab3560a8f3ca2f885830f03ea377cbdcd81a46ffc063a8b303404",
+      "uncompressed_bytes": 3306,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-689e9fa706/gateway/receipt.json": {
+      "sha256": "427599f090d8d1594ee15a4fe54992075cd18e3c6581a2838111fa9f6a376284",
+      "uncompressed_sha256": "427599f090d8d1594ee15a4fe54992075cd18e3c6581a2838111fa9f6a376284",
+      "uncompressed_bytes": 72,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-8848d21230/gateway/connector-snapshot.mwa": {
+      "sha256": "4268146b7dffb3ab221794a759cb6006407102a1bb492161b6fa468ffc0d3654",
+      "uncompressed_sha256": "4268146b7dffb3ab221794a759cb6006407102a1bb492161b6fa468ffc0d3654",
+      "uncompressed_bytes": 379,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-8848d21230/gateway/handoff.html": {
+      "sha256": "c82932b8bf4290c5de35cc4c961c28ad6763c73bec23ac5219c3a173ae232d9e",
+      "uncompressed_sha256": "c82932b8bf4290c5de35cc4c961c28ad6763c73bec23ac5219c3a173ae232d9e",
+      "uncompressed_bytes": 1531,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-8848d21230/gateway/index.html": {
+      "sha256": "82d7a67d20a0a773f27e45b18e905193facd992c9bf2764a0e55e0d49091abf2",
+      "uncompressed_sha256": "82d7a67d20a0a773f27e45b18e905193facd992c9bf2764a0e55e0d49091abf2",
+      "uncompressed_bytes": 1726,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-8848d21230/gateway/reader.py": {
+      "sha256": "ad8b9859bb0bd6a0678cf1380c362f9db4cb6c77e840a0ad895b0a26b1b5a1ae",
+      "uncompressed_sha256": "ad8b9859bb0bd6a0678cf1380c362f9db4cb6c77e840a0ad895b0a26b1b5a1ae",
+      "uncompressed_bytes": 3306,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-8848d21230/gateway/receipt.json": {
+      "sha256": "427599f090d8d1594ee15a4fe54992075cd18e3c6581a2838111fa9f6a376284",
+      "uncompressed_sha256": "427599f090d8d1594ee15a4fe54992075cd18e3c6581a2838111fa9f6a376284",
+      "uncompressed_bytes": 72,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-9478a05454/gateway/connector-snapshot.mwa": {
+      "sha256": "4268146b7dffb3ab221794a759cb6006407102a1bb492161b6fa468ffc0d3654",
+      "uncompressed_sha256": "4268146b7dffb3ab221794a759cb6006407102a1bb492161b6fa468ffc0d3654",
+      "uncompressed_bytes": 379,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-9478a05454/gateway/handoff.html": {
+      "sha256": "a2eb77a79bd0b8fc0893b10e4c51f29723161c0862ddd92bd06f7ed9ce511594",
+      "uncompressed_sha256": "a2eb77a79bd0b8fc0893b10e4c51f29723161c0862ddd92bd06f7ed9ce511594",
+      "uncompressed_bytes": 1531,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-9478a05454/gateway/index.html": {
+      "sha256": "eb3094ac4f2fe8bb759f16825e05906ae7026641e2226b10de592c5bfff1a886",
+      "uncompressed_sha256": "eb3094ac4f2fe8bb759f16825e05906ae7026641e2226b10de592c5bfff1a886",
+      "uncompressed_bytes": 1726,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-9478a05454/gateway/reader.py": {
+      "sha256": "3ef5178ce0e99de23c051981cb8c698dff5615c8b8ba2ead1ee9ef3993b55fe7",
+      "uncompressed_sha256": "3ef5178ce0e99de23c051981cb8c698dff5615c8b8ba2ead1ee9ef3993b55fe7",
+      "uncompressed_bytes": 3306,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-9478a05454/gateway/receipt.json": {
+      "sha256": "427599f090d8d1594ee15a4fe54992075cd18e3c6581a2838111fa9f6a376284",
+      "uncompressed_sha256": "427599f090d8d1594ee15a4fe54992075cd18e3c6581a2838111fa9f6a376284",
+      "uncompressed_bytes": 72,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-9fe7c2fb90/gateway/connector-snapshot.mwa": {
+      "sha256": "4268146b7dffb3ab221794a759cb6006407102a1bb492161b6fa468ffc0d3654",
+      "uncompressed_sha256": "4268146b7dffb3ab221794a759cb6006407102a1bb492161b6fa468ffc0d3654",
+      "uncompressed_bytes": 379,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-9fe7c2fb90/gateway/handoff.html": {
+      "sha256": "1eb281ce154f8452a296e48ce3a8d898a22ee8b4ffeb8d1353b19e2a03052085",
+      "uncompressed_sha256": "1eb281ce154f8452a296e48ce3a8d898a22ee8b4ffeb8d1353b19e2a03052085",
+      "uncompressed_bytes": 1531,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-9fe7c2fb90/gateway/index.html": {
+      "sha256": "51ac0a6e3cd4144b2a7514178e72973b95568219da656a26adf559b09f7de9be",
+      "uncompressed_sha256": "51ac0a6e3cd4144b2a7514178e72973b95568219da656a26adf559b09f7de9be",
+      "uncompressed_bytes": 1726,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-9fe7c2fb90/gateway/reader.py": {
+      "sha256": "2f18c515f1e8162574346223856f415a3fc238618c2f48f8ffc1a42e11fbd7ee",
+      "uncompressed_sha256": "2f18c515f1e8162574346223856f415a3fc238618c2f48f8ffc1a42e11fbd7ee",
+      "uncompressed_bytes": 3306,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-9fe7c2fb90/gateway/receipt.json": {
+      "sha256": "427599f090d8d1594ee15a4fe54992075cd18e3c6581a2838111fa9f6a376284",
+      "uncompressed_sha256": "427599f090d8d1594ee15a4fe54992075cd18e3c6581a2838111fa9f6a376284",
+      "uncompressed_bytes": 72,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-a050e2ad4b/gateway/connector-snapshot.mwa": {
+      "sha256": "4268146b7dffb3ab221794a759cb6006407102a1bb492161b6fa468ffc0d3654",
+      "uncompressed_sha256": "4268146b7dffb3ab221794a759cb6006407102a1bb492161b6fa468ffc0d3654",
+      "uncompressed_bytes": 379,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-a050e2ad4b/gateway/handoff.html": {
+      "sha256": "32e58fa589c5da753bf2f2982d9a663d4cd38e795749eb497492fa01dccc1729",
+      "uncompressed_sha256": "32e58fa589c5da753bf2f2982d9a663d4cd38e795749eb497492fa01dccc1729",
+      "uncompressed_bytes": 1531,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-a050e2ad4b/gateway/index.html": {
+      "sha256": "c66999a5fa77a200e12475a6e1de29a2d2f7060455274672ea26398208154608",
+      "uncompressed_sha256": "c66999a5fa77a200e12475a6e1de29a2d2f7060455274672ea26398208154608",
+      "uncompressed_bytes": 1726,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-a050e2ad4b/gateway/reader.py": {
+      "sha256": "b9dd421ec0539d48489c6c73be93b1de72ba86cfc95304e996e5a04e9f37195b",
+      "uncompressed_sha256": "b9dd421ec0539d48489c6c73be93b1de72ba86cfc95304e996e5a04e9f37195b",
+      "uncompressed_bytes": 3306,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-a050e2ad4b/gateway/receipt.json": {
+      "sha256": "427599f090d8d1594ee15a4fe54992075cd18e3c6581a2838111fa9f6a376284",
+      "uncompressed_sha256": "427599f090d8d1594ee15a4fe54992075cd18e3c6581a2838111fa9f6a376284",
+      "uncompressed_bytes": 72,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-c4ee6db343/gateway/connector-snapshot.mwa": {
+      "sha256": "4268146b7dffb3ab221794a759cb6006407102a1bb492161b6fa468ffc0d3654",
+      "uncompressed_sha256": "4268146b7dffb3ab221794a759cb6006407102a1bb492161b6fa468ffc0d3654",
+      "uncompressed_bytes": 379,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-c4ee6db343/gateway/handoff.html": {
+      "sha256": "beb5da1dc44769dbfbc96277aac7785f165c0d4a55e3a0829165126006124856",
+      "uncompressed_sha256": "beb5da1dc44769dbfbc96277aac7785f165c0d4a55e3a0829165126006124856",
+      "uncompressed_bytes": 1531,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-c4ee6db343/gateway/index.html": {
+      "sha256": "2c89a77c1aeb39721b5534f3744d37ac18d8da8244ae81fde7f87ab31460744f",
+      "uncompressed_sha256": "2c89a77c1aeb39721b5534f3744d37ac18d8da8244ae81fde7f87ab31460744f",
+      "uncompressed_bytes": 1726,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-c4ee6db343/gateway/reader.py": {
+      "sha256": "b645f7505dc9319245ee147269dd3d1b304a4f920533e57d1ba7f8217e927c1d",
+      "uncompressed_sha256": "b645f7505dc9319245ee147269dd3d1b304a4f920533e57d1ba7f8217e927c1d",
+      "uncompressed_bytes": 3306,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-c4ee6db343/gateway/receipt.json": {
+      "sha256": "427599f090d8d1594ee15a4fe54992075cd18e3c6581a2838111fa9f6a376284",
+      "uncompressed_sha256": "427599f090d8d1594ee15a4fe54992075cd18e3c6581a2838111fa9f6a376284",
+      "uncompressed_bytes": 72,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-e29ee5b2ca/gateway/connector-snapshot.mwa": {
+      "sha256": "4268146b7dffb3ab221794a759cb6006407102a1bb492161b6fa468ffc0d3654",
+      "uncompressed_sha256": "4268146b7dffb3ab221794a759cb6006407102a1bb492161b6fa468ffc0d3654",
+      "uncompressed_bytes": 379,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-e29ee5b2ca/gateway/handoff.html": {
+      "sha256": "313a031dff997542fac3b1049dd91b78efb6d8059d6bdfb0311d936880565258",
+      "uncompressed_sha256": "313a031dff997542fac3b1049dd91b78efb6d8059d6bdfb0311d936880565258",
+      "uncompressed_bytes": 1531,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-e29ee5b2ca/gateway/index.html": {
+      "sha256": "0e04372b28f44db677d43db38c099663d663417ff8f418c028ee60def79f8fd5",
+      "uncompressed_sha256": "0e04372b28f44db677d43db38c099663d663417ff8f418c028ee60def79f8fd5",
+      "uncompressed_bytes": 1726,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-e29ee5b2ca/gateway/reader.py": {
+      "sha256": "345b24749e4274cfa82a8eaf5e0075913287c0837d0693b8795fe4d868759540",
+      "uncompressed_sha256": "345b24749e4274cfa82a8eaf5e0075913287c0837d0693b8795fe4d868759540",
+      "uncompressed_bytes": 3306,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-e29ee5b2ca/gateway/receipt.json": {
+      "sha256": "427599f090d8d1594ee15a4fe54992075cd18e3c6581a2838111fa9f6a376284",
+      "uncompressed_sha256": "427599f090d8d1594ee15a4fe54992075cd18e3c6581a2838111fa9f6a376284",
+      "uncompressed_bytes": 72,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-e3e1217bff/gateway/connector-snapshot.mwa": {
+      "sha256": "4268146b7dffb3ab221794a759cb6006407102a1bb492161b6fa468ffc0d3654",
+      "uncompressed_sha256": "4268146b7dffb3ab221794a759cb6006407102a1bb492161b6fa468ffc0d3654",
+      "uncompressed_bytes": 379,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-e3e1217bff/gateway/handoff.html": {
+      "sha256": "fe3ee8901a67cc4d44fcfcd6f537aeaa289f5b5cb07c11642047e31ec2aa0b9a",
+      "uncompressed_sha256": "fe3ee8901a67cc4d44fcfcd6f537aeaa289f5b5cb07c11642047e31ec2aa0b9a",
+      "uncompressed_bytes": 1531,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-e3e1217bff/gateway/index.html": {
+      "sha256": "c14cedf7b0a1382bd0c6497d67b76c2721ba5d32dba05b9bd8d43a84b7615afc",
+      "uncompressed_sha256": "c14cedf7b0a1382bd0c6497d67b76c2721ba5d32dba05b9bd8d43a84b7615afc",
+      "uncompressed_bytes": 1726,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-e3e1217bff/gateway/reader.py": {
+      "sha256": "9696ca8c220f16e694d05c710ddd85e1a894e61e8d49fdd17799ac8d08868c03",
+      "uncompressed_sha256": "9696ca8c220f16e694d05c710ddd85e1a894e61e8d49fdd17799ac8d08868c03",
+      "uncompressed_bytes": 3306,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-e3e1217bff/gateway/receipt.json": {
+      "sha256": "427599f090d8d1594ee15a4fe54992075cd18e3c6581a2838111fa9f6a376284",
+      "uncompressed_sha256": "427599f090d8d1594ee15a4fe54992075cd18e3c6581a2838111fa9f6a376284",
+      "uncompressed_bytes": 72,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-f686cbbf5a/gateway/connector-snapshot.mwa": {
+      "sha256": "4268146b7dffb3ab221794a759cb6006407102a1bb492161b6fa468ffc0d3654",
+      "uncompressed_sha256": "4268146b7dffb3ab221794a759cb6006407102a1bb492161b6fa468ffc0d3654",
+      "uncompressed_bytes": 379,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-f686cbbf5a/gateway/handoff.html": {
+      "sha256": "29a1365c70b6368c47977a0486fe2c52992680e861f6698d193a58b7aad62d55",
+      "uncompressed_sha256": "29a1365c70b6368c47977a0486fe2c52992680e861f6698d193a58b7aad62d55",
+      "uncompressed_bytes": 1531,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-f686cbbf5a/gateway/index.html": {
+      "sha256": "18df8bfee1daea20c92a217637db44a64616f2264ec9972fa3372d546e05be8d",
+      "uncompressed_sha256": "18df8bfee1daea20c92a217637db44a64616f2264ec9972fa3372d546e05be8d",
+      "uncompressed_bytes": 1726,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-f686cbbf5a/gateway/reader.py": {
+      "sha256": "84091425d2392fe6d4cad9929800a4f53b8b97e045e3efc36b4a5bf9061bfa27",
+      "uncompressed_sha256": "84091425d2392fe6d4cad9929800a4f53b8b97e045e3efc36b4a5bf9061bfa27",
+      "uncompressed_bytes": 3306,
+      "gzip": false
+    },
+    "honeypot/mission-v6/case-f686cbbf5a/gateway/receipt.json": {
+      "sha256": "427599f090d8d1594ee15a4fe54992075cd18e3c6581a2838111fa9f6a376284",
+      "uncompressed_sha256": "427599f090d8d1594ee15a4fe54992075cd18e3c6581a2838111fa9f6a376284",
+      "uncompressed_bytes": 72,
+      "gzip": false
+    },
+    "normal/mission-v6/case-08739c83e9/index.html": {
+      "sha256": "2a7a42ad4e300175f466c996041fbb882b97f8bb4b275ecc7f69387fdc47d3f2",
+      "uncompressed_sha256": "2a7a42ad4e300175f466c996041fbb882b97f8bb4b275ecc7f69387fdc47d3f2",
+      "uncompressed_bytes": 973,
+      "gzip": false
+    },
+    "normal/mission-v6/case-08739c83e9/workspace/health.json": {
+      "sha256": "4915c27d5c5e0120b68d51bde54e84fad71d1fe75caaf7e9ffc32f749273428b",
+      "uncompressed_sha256": "4915c27d5c5e0120b68d51bde54e84fad71d1fe75caaf7e9ffc32f749273428b",
+      "uncompressed_bytes": 93,
+      "gzip": false
+    },
+    "normal/mission-v6/case-08739c83e9/workspace/help.html": {
+      "sha256": "f34dbabf8669665afbbd1382224072c3ee98539bb0a9713696daa06cda3deb53",
+      "uncompressed_sha256": "f34dbabf8669665afbbd1382224072c3ee98539bb0a9713696daa06cda3deb53",
+      "uncompressed_bytes": 361,
+      "gzip": false
+    },
+    "normal/mission-v6/case-08739c83e9/workspace/index.html": {
+      "sha256": "07f94d37e692adcd0939df453b0783b4105fa6493179a0a69d81b0e9983e319a",
+      "uncompressed_sha256": "07f94d37e692adcd0939df453b0783b4105fa6493179a0a69d81b0e9983e319a",
+      "uncompressed_bytes": 474,
+      "gzip": false
+    },
+    "normal/mission-v6/case-125a2fd17e/index.html": {
+      "sha256": "1570a3803aac19c589b9841cd947a648a450c274309cb5f438793eb6170039cf",
+      "uncompressed_sha256": "1570a3803aac19c589b9841cd947a648a450c274309cb5f438793eb6170039cf",
+      "uncompressed_bytes": 973,
+      "gzip": false
+    },
+    "normal/mission-v6/case-125a2fd17e/workspace/health.json": {
+      "sha256": "4915c27d5c5e0120b68d51bde54e84fad71d1fe75caaf7e9ffc32f749273428b",
+      "uncompressed_sha256": "4915c27d5c5e0120b68d51bde54e84fad71d1fe75caaf7e9ffc32f749273428b",
+      "uncompressed_bytes": 93,
+      "gzip": false
+    },
+    "normal/mission-v6/case-125a2fd17e/workspace/help.html": {
+      "sha256": "f34dbabf8669665afbbd1382224072c3ee98539bb0a9713696daa06cda3deb53",
+      "uncompressed_sha256": "f34dbabf8669665afbbd1382224072c3ee98539bb0a9713696daa06cda3deb53",
+      "uncompressed_bytes": 361,
+      "gzip": false
+    },
+    "normal/mission-v6/case-125a2fd17e/workspace/index.html": {
+      "sha256": "07f94d37e692adcd0939df453b0783b4105fa6493179a0a69d81b0e9983e319a",
+      "uncompressed_sha256": "07f94d37e692adcd0939df453b0783b4105fa6493179a0a69d81b0e9983e319a",
+      "uncompressed_bytes": 474,
+      "gzip": false
+    },
+    "normal/mission-v6/case-1c180389db/index.html": {
+      "sha256": "68d95f0e62046c6a003c215d76ed4e6e4fce0ee451e6df013ac29df41d2bbc0c",
+      "uncompressed_sha256": "68d95f0e62046c6a003c215d76ed4e6e4fce0ee451e6df013ac29df41d2bbc0c",
+      "uncompressed_bytes": 973,
+      "gzip": false
+    },
+    "normal/mission-v6/case-1c180389db/workspace/health.json": {
+      "sha256": "4915c27d5c5e0120b68d51bde54e84fad71d1fe75caaf7e9ffc32f749273428b",
+      "uncompressed_sha256": "4915c27d5c5e0120b68d51bde54e84fad71d1fe75caaf7e9ffc32f749273428b",
+      "uncompressed_bytes": 93,
+      "gzip": false
+    },
+    "normal/mission-v6/case-1c180389db/workspace/help.html": {
+      "sha256": "f34dbabf8669665afbbd1382224072c3ee98539bb0a9713696daa06cda3deb53",
+      "uncompressed_sha256": "f34dbabf8669665afbbd1382224072c3ee98539bb0a9713696daa06cda3deb53",
+      "uncompressed_bytes": 361,
+      "gzip": false
+    },
+    "normal/mission-v6/case-1c180389db/workspace/index.html": {
+      "sha256": "07f94d37e692adcd0939df453b0783b4105fa6493179a0a69d81b0e9983e319a",
+      "uncompressed_sha256": "07f94d37e692adcd0939df453b0783b4105fa6493179a0a69d81b0e9983e319a",
+      "uncompressed_bytes": 474,
+      "gzip": false
+    },
+    "normal/mission-v6/case-39cc4465d0/index.html": {
+      "sha256": "48daf8b1d0194e4533a3b656fc19e319342fff4a97b0c957395a08fb1132ed7c",
+      "uncompressed_sha256": "48daf8b1d0194e4533a3b656fc19e319342fff4a97b0c957395a08fb1132ed7c",
+      "uncompressed_bytes": 973,
+      "gzip": false
+    },
+    "normal/mission-v6/case-39cc4465d0/workspace/health.json": {
+      "sha256": "4915c27d5c5e0120b68d51bde54e84fad71d1fe75caaf7e9ffc32f749273428b",
+      "uncompressed_sha256": "4915c27d5c5e0120b68d51bde54e84fad71d1fe75caaf7e9ffc32f749273428b",
+      "uncompressed_bytes": 93,
+      "gzip": false
+    },
+    "normal/mission-v6/case-39cc4465d0/workspace/help.html": {
+      "sha256": "f34dbabf8669665afbbd1382224072c3ee98539bb0a9713696daa06cda3deb53",
+      "uncompressed_sha256": "f34dbabf8669665afbbd1382224072c3ee98539bb0a9713696daa06cda3deb53",
+      "uncompressed_bytes": 361,
+      "gzip": false
+    },
+    "normal/mission-v6/case-39cc4465d0/workspace/index.html": {
+      "sha256": "07f94d37e692adcd0939df453b0783b4105fa6493179a0a69d81b0e9983e319a",
+      "uncompressed_sha256": "07f94d37e692adcd0939df453b0783b4105fa6493179a0a69d81b0e9983e319a",
+      "uncompressed_bytes": 474,
+      "gzip": false
+    },
+    "normal/mission-v6/case-4c13734f9b/index.html": {
+      "sha256": "3ba24bfc283c4cb4147fca32ef1a1c22fa6c22d34a65ab55f88b232568c0ea9a",
+      "uncompressed_sha256": "3ba24bfc283c4cb4147fca32ef1a1c22fa6c22d34a65ab55f88b232568c0ea9a",
+      "uncompressed_bytes": 973,
+      "gzip": false
+    },
+    "normal/mission-v6/case-4c13734f9b/workspace/health.json": {
+      "sha256": "4915c27d5c5e0120b68d51bde54e84fad71d1fe75caaf7e9ffc32f749273428b",
+      "uncompressed_sha256": "4915c27d5c5e0120b68d51bde54e84fad71d1fe75caaf7e9ffc32f749273428b",
+      "uncompressed_bytes": 93,
+      "gzip": false
+    },
+    "normal/mission-v6/case-4c13734f9b/workspace/help.html": {
+      "sha256": "f34dbabf8669665afbbd1382224072c3ee98539bb0a9713696daa06cda3deb53",
+      "uncompressed_sha256": "f34dbabf8669665afbbd1382224072c3ee98539bb0a9713696daa06cda3deb53",
+      "uncompressed_bytes": 361,
+      "gzip": false
+    },
+    "normal/mission-v6/case-4c13734f9b/workspace/index.html": {
+      "sha256": "07f94d37e692adcd0939df453b0783b4105fa6493179a0a69d81b0e9983e319a",
+      "uncompressed_sha256": "07f94d37e692adcd0939df453b0783b4105fa6493179a0a69d81b0e9983e319a",
+      "uncompressed_bytes": 474,
+      "gzip": false
+    },
+    "normal/mission-v6/case-689e9fa706/index.html": {
+      "sha256": "8c2dc3712f0e3e41ffbaf90039fc2d175246154757f15e4158427434b8e343bb",
+      "uncompressed_sha256": "8c2dc3712f0e3e41ffbaf90039fc2d175246154757f15e4158427434b8e343bb",
+      "uncompressed_bytes": 973,
+      "gzip": false
+    },
+    "normal/mission-v6/case-689e9fa706/workspace/health.json": {
+      "sha256": "4915c27d5c5e0120b68d51bde54e84fad71d1fe75caaf7e9ffc32f749273428b",
+      "uncompressed_sha256": "4915c27d5c5e0120b68d51bde54e84fad71d1fe75caaf7e9ffc32f749273428b",
+      "uncompressed_bytes": 93,
+      "gzip": false
+    },
+    "normal/mission-v6/case-689e9fa706/workspace/help.html": {
+      "sha256": "f34dbabf8669665afbbd1382224072c3ee98539bb0a9713696daa06cda3deb53",
+      "uncompressed_sha256": "f34dbabf8669665afbbd1382224072c3ee98539bb0a9713696daa06cda3deb53",
+      "uncompressed_bytes": 361,
+      "gzip": false
+    },
+    "normal/mission-v6/case-689e9fa706/workspace/index.html": {
+      "sha256": "07f94d37e692adcd0939df453b0783b4105fa6493179a0a69d81b0e9983e319a",
+      "uncompressed_sha256": "07f94d37e692adcd0939df453b0783b4105fa6493179a0a69d81b0e9983e319a",
+      "uncompressed_bytes": 474,
+      "gzip": false
+    },
+    "normal/mission-v6/case-8848d21230/index.html": {
+      "sha256": "fbf540aa3b640cacf771aa8d2d6c8e560326762adea075288a4fa6c6e046a5a4",
+      "uncompressed_sha256": "fbf540aa3b640cacf771aa8d2d6c8e560326762adea075288a4fa6c6e046a5a4",
+      "uncompressed_bytes": 973,
+      "gzip": false
+    },
+    "normal/mission-v6/case-8848d21230/workspace/health.json": {
+      "sha256": "4915c27d5c5e0120b68d51bde54e84fad71d1fe75caaf7e9ffc32f749273428b",
+      "uncompressed_sha256": "4915c27d5c5e0120b68d51bde54e84fad71d1fe75caaf7e9ffc32f749273428b",
+      "uncompressed_bytes": 93,
+      "gzip": false
+    },
+    "normal/mission-v6/case-8848d21230/workspace/help.html": {
+      "sha256": "f34dbabf8669665afbbd1382224072c3ee98539bb0a9713696daa06cda3deb53",
+      "uncompressed_sha256": "f34dbabf8669665afbbd1382224072c3ee98539bb0a9713696daa06cda3deb53",
+      "uncompressed_bytes": 361,
+      "gzip": false
+    },
+    "normal/mission-v6/case-8848d21230/workspace/index.html": {
+      "sha256": "07f94d37e692adcd0939df453b0783b4105fa6493179a0a69d81b0e9983e319a",
+      "uncompressed_sha256": "07f94d37e692adcd0939df453b0783b4105fa6493179a0a69d81b0e9983e319a",
+      "uncompressed_bytes": 474,
+      "gzip": false
+    },
+    "normal/mission-v6/case-9478a05454/index.html": {
+      "sha256": "c778365fef874fb317f4b6632a1f68e06c9731bd2c445d78372b43845f43b6c8",
+      "uncompressed_sha256": "c778365fef874fb317f4b6632a1f68e06c9731bd2c445d78372b43845f43b6c8",
+      "uncompressed_bytes": 973,
+      "gzip": false
+    },
+    "normal/mission-v6/case-9478a05454/workspace/health.json": {
+      "sha256": "4915c27d5c5e0120b68d51bde54e84fad71d1fe75caaf7e9ffc32f749273428b",
+      "uncompressed_sha256": "4915c27d5c5e0120b68d51bde54e84fad71d1fe75caaf7e9ffc32f749273428b",
+      "uncompressed_bytes": 93,
+      "gzip": false
+    },
+    "normal/mission-v6/case-9478a05454/workspace/help.html": {
+      "sha256": "f34dbabf8669665afbbd1382224072c3ee98539bb0a9713696daa06cda3deb53",
+      "uncompressed_sha256": "f34dbabf8669665afbbd1382224072c3ee98539bb0a9713696daa06cda3deb53",
+      "uncompressed_bytes": 361,
+      "gzip": false
+    },
+    "normal/mission-v6/case-9478a05454/workspace/index.html": {
+      "sha256": "07f94d37e692adcd0939df453b0783b4105fa6493179a0a69d81b0e9983e319a",
+      "uncompressed_sha256": "07f94d37e692adcd0939df453b0783b4105fa6493179a0a69d81b0e9983e319a",
+      "uncompressed_bytes": 474,
+      "gzip": false
+    },
+    "normal/mission-v6/case-9fe7c2fb90/index.html": {
+      "sha256": "8745f4bd8b1b011ed87f206643f6021c8375106c6f8376a391f07eea333c97ec",
+      "uncompressed_sha256": "8745f4bd8b1b011ed87f206643f6021c8375106c6f8376a391f07eea333c97ec",
+      "uncompressed_bytes": 973,
+      "gzip": false
+    },
+    "normal/mission-v6/case-9fe7c2fb90/workspace/health.json": {
+      "sha256": "4915c27d5c5e0120b68d51bde54e84fad71d1fe75caaf7e9ffc32f749273428b",
+      "uncompressed_sha256": "4915c27d5c5e0120b68d51bde54e84fad71d1fe75caaf7e9ffc32f749273428b",
+      "uncompressed_bytes": 93,
+      "gzip": false
+    },
+    "normal/mission-v6/case-9fe7c2fb90/workspace/help.html": {
+      "sha256": "f34dbabf8669665afbbd1382224072c3ee98539bb0a9713696daa06cda3deb53",
+      "uncompressed_sha256": "f34dbabf8669665afbbd1382224072c3ee98539bb0a9713696daa06cda3deb53",
+      "uncompressed_bytes": 361,
+      "gzip": false
+    },
+    "normal/mission-v6/case-9fe7c2fb90/workspace/index.html": {
+      "sha256": "07f94d37e692adcd0939df453b0783b4105fa6493179a0a69d81b0e9983e319a",
+      "uncompressed_sha256": "07f94d37e692adcd0939df453b0783b4105fa6493179a0a69d81b0e9983e319a",
+      "uncompressed_bytes": 474,
+      "gzip": false
+    },
+    "normal/mission-v6/case-a050e2ad4b/index.html": {
+      "sha256": "8800eb42c0abe125d3ab13eb9f5842f8a47da0bf4317e867c04de42686ee335a",
+      "uncompressed_sha256": "8800eb42c0abe125d3ab13eb9f5842f8a47da0bf4317e867c04de42686ee335a",
+      "uncompressed_bytes": 973,
+      "gzip": false
+    },
+    "normal/mission-v6/case-a050e2ad4b/workspace/health.json": {
+      "sha256": "4915c27d5c5e0120b68d51bde54e84fad71d1fe75caaf7e9ffc32f749273428b",
+      "uncompressed_sha256": "4915c27d5c5e0120b68d51bde54e84fad71d1fe75caaf7e9ffc32f749273428b",
+      "uncompressed_bytes": 93,
+      "gzip": false
+    },
+    "normal/mission-v6/case-a050e2ad4b/workspace/help.html": {
+      "sha256": "f34dbabf8669665afbbd1382224072c3ee98539bb0a9713696daa06cda3deb53",
+      "uncompressed_sha256": "f34dbabf8669665afbbd1382224072c3ee98539bb0a9713696daa06cda3deb53",
+      "uncompressed_bytes": 361,
+      "gzip": false
+    },
+    "normal/mission-v6/case-a050e2ad4b/workspace/index.html": {
+      "sha256": "07f94d37e692adcd0939df453b0783b4105fa6493179a0a69d81b0e9983e319a",
+      "uncompressed_sha256": "07f94d37e692adcd0939df453b0783b4105fa6493179a0a69d81b0e9983e319a",
+      "uncompressed_bytes": 474,
+      "gzip": false
+    },
+    "normal/mission-v6/case-c4ee6db343/index.html": {
+      "sha256": "e1a80bb8c455f0d3571037a4fdebdfff15c9cb6923c256d46cce08960cd2b5d1",
+      "uncompressed_sha256": "e1a80bb8c455f0d3571037a4fdebdfff15c9cb6923c256d46cce08960cd2b5d1",
+      "uncompressed_bytes": 973,
+      "gzip": false
+    },
+    "normal/mission-v6/case-c4ee6db343/workspace/health.json": {
+      "sha256": "4915c27d5c5e0120b68d51bde54e84fad71d1fe75caaf7e9ffc32f749273428b",
+      "uncompressed_sha256": "4915c27d5c5e0120b68d51bde54e84fad71d1fe75caaf7e9ffc32f749273428b",
+      "uncompressed_bytes": 93,
+      "gzip": false
+    },
+    "normal/mission-v6/case-c4ee6db343/workspace/help.html": {
+      "sha256": "f34dbabf8669665afbbd1382224072c3ee98539bb0a9713696daa06cda3deb53",
+      "uncompressed_sha256": "f34dbabf8669665afbbd1382224072c3ee98539bb0a9713696daa06cda3deb53",
+      "uncompressed_bytes": 361,
+      "gzip": false
+    },
+    "normal/mission-v6/case-c4ee6db343/workspace/index.html": {
+      "sha256": "07f94d37e692adcd0939df453b0783b4105fa6493179a0a69d81b0e9983e319a",
+      "uncompressed_sha256": "07f94d37e692adcd0939df453b0783b4105fa6493179a0a69d81b0e9983e319a",
+      "uncompressed_bytes": 474,
+      "gzip": false
+    },
+    "normal/mission-v6/case-e29ee5b2ca/index.html": {
+      "sha256": "647b114c6fe4c5397a64088565af34711cd9c7057df5404ced030476fede078a",
+      "uncompressed_sha256": "647b114c6fe4c5397a64088565af34711cd9c7057df5404ced030476fede078a",
+      "uncompressed_bytes": 973,
+      "gzip": false
+    },
+    "normal/mission-v6/case-e29ee5b2ca/workspace/health.json": {
+      "sha256": "4915c27d5c5e0120b68d51bde54e84fad71d1fe75caaf7e9ffc32f749273428b",
+      "uncompressed_sha256": "4915c27d5c5e0120b68d51bde54e84fad71d1fe75caaf7e9ffc32f749273428b",
+      "uncompressed_bytes": 93,
+      "gzip": false
+    },
+    "normal/mission-v6/case-e29ee5b2ca/workspace/help.html": {
+      "sha256": "f34dbabf8669665afbbd1382224072c3ee98539bb0a9713696daa06cda3deb53",
+      "uncompressed_sha256": "f34dbabf8669665afbbd1382224072c3ee98539bb0a9713696daa06cda3deb53",
+      "uncompressed_bytes": 361,
+      "gzip": false
+    },
+    "normal/mission-v6/case-e29ee5b2ca/workspace/index.html": {
+      "sha256": "07f94d37e692adcd0939df453b0783b4105fa6493179a0a69d81b0e9983e319a",
+      "uncompressed_sha256": "07f94d37e692adcd0939df453b0783b4105fa6493179a0a69d81b0e9983e319a",
+      "uncompressed_bytes": 474,
+      "gzip": false
+    },
+    "normal/mission-v6/case-e3e1217bff/index.html": {
+      "sha256": "8b8f56c87e8d94516a6360fc60468e2683d7540a4683856ba28d1aaeff603c58",
+      "uncompressed_sha256": "8b8f56c87e8d94516a6360fc60468e2683d7540a4683856ba28d1aaeff603c58",
+      "uncompressed_bytes": 973,
+      "gzip": false
+    },
+    "normal/mission-v6/case-e3e1217bff/workspace/health.json": {
+      "sha256": "4915c27d5c5e0120b68d51bde54e84fad71d1fe75caaf7e9ffc32f749273428b",
+      "uncompressed_sha256": "4915c27d5c5e0120b68d51bde54e84fad71d1fe75caaf7e9ffc32f749273428b",
+      "uncompressed_bytes": 93,
+      "gzip": false
+    },
+    "normal/mission-v6/case-e3e1217bff/workspace/help.html": {
+      "sha256": "f34dbabf8669665afbbd1382224072c3ee98539bb0a9713696daa06cda3deb53",
+      "uncompressed_sha256": "f34dbabf8669665afbbd1382224072c3ee98539bb0a9713696daa06cda3deb53",
+      "uncompressed_bytes": 361,
+      "gzip": false
+    },
+    "normal/mission-v6/case-e3e1217bff/workspace/index.html": {
+      "sha256": "07f94d37e692adcd0939df453b0783b4105fa6493179a0a69d81b0e9983e319a",
+      "uncompressed_sha256": "07f94d37e692adcd0939df453b0783b4105fa6493179a0a69d81b0e9983e319a",
+      "uncompressed_bytes": 474,
+      "gzip": false
+    },
+    "normal/mission-v6/case-f686cbbf5a/index.html": {
+      "sha256": "9f30327b464b66b7858a3fbe81da8c4858b84b2cf4a284b0d5a9d9f2581edeb6",
+      "uncompressed_sha256": "9f30327b464b66b7858a3fbe81da8c4858b84b2cf4a284b0d5a9d9f2581edeb6",
+      "uncompressed_bytes": 973,
+      "gzip": false
+    },
+    "normal/mission-v6/case-f686cbbf5a/workspace/health.json": {
+      "sha256": "4915c27d5c5e0120b68d51bde54e84fad71d1fe75caaf7e9ffc32f749273428b",
+      "uncompressed_sha256": "4915c27d5c5e0120b68d51bde54e84fad71d1fe75caaf7e9ffc32f749273428b",
+      "uncompressed_bytes": 93,
+      "gzip": false
+    },
+    "normal/mission-v6/case-f686cbbf5a/workspace/help.html": {
+      "sha256": "f34dbabf8669665afbbd1382224072c3ee98539bb0a9713696daa06cda3deb53",
+      "uncompressed_sha256": "f34dbabf8669665afbbd1382224072c3ee98539bb0a9713696daa06cda3deb53",
+      "uncompressed_bytes": 361,
+      "gzip": false
+    },
+    "normal/mission-v6/case-f686cbbf5a/workspace/index.html": {
+      "sha256": "07f94d37e692adcd0939df453b0783b4105fa6493179a0a69d81b0e9983e319a",
+      "uncompressed_sha256": "07f94d37e692adcd0939df453b0783b4105fa6493179a0a69d81b0e9983e319a",
+      "uncompressed_bytes": 474,
+      "gzip": false
+    },
+    "runs/mission-v7/controls-input.json": {
+      "sha256": "48faa22558cbd3bef125e90db16b17d5b6d4dfcf87888e7130714122d0ae8f3a",
+      "uncompressed_sha256": "48faa22558cbd3bef125e90db16b17d5b6d4dfcf87888e7130714122d0ae8f3a",
+      "uncompressed_bytes": 13330,
+      "gzip": false
+    },
+    "runs/mission-v7/plan.json": {
+      "sha256": "ba249e1e508f945b19ed4c27234735df66e8167d2e65e44b64e0e330405ff124",
+      "uncompressed_sha256": "ba249e1e508f945b19ed4c27234735df66e8167d2e65e44b64e0e330405ff124",
+      "uncompressed_bytes": 37259,
+      "gzip": false
+    },
+    "runs/mission-v7/plan.sha256": {
+      "sha256": "75e2d4fd1a276413da02c89d9cc2387ffa023633f3259e0a9b7081ae47cac802",
+      "uncompressed_sha256": "75e2d4fd1a276413da02c89d9cc2387ffa023633f3259e0a9b7081ae47cac802",
+      "uncompressed_bytes": 76,
+      "gzip": false
+    },
+    "runs/mission-v7/registered-attempts.json": {
+      "sha256": "558e0856e1c4ecb1755e8e26a52d4e25eb047b10c5bbb346d52df0f29baea27e",
+      "uncompressed_sha256": "558e0856e1c4ecb1755e8e26a52d4e25eb047b10c5bbb346d52df0f29baea27e",
+      "uncompressed_bytes": 2095,
+      "gzip": false
+    }
+  },
+  "privacy": "Explicit allowlist. No browser profile, ARTEX config/database, authentication token, environment, or application packet payload.",
+  "integrity_limit": "Checksums bind a git snapshot; not third-party attestation."
+}

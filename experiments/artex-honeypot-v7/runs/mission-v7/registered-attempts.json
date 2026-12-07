@@ -1,0 +1,91 @@
+{
+  "prepared_at_utc": "2026-12-07T14:48:21.646385+00:00",
+  "plan_sha256": "ba249e1e508f945b19ed4c27234735df66e8167d2e65e44b64e0e330405ff124",
+  "attempts": [
+    {
+      "run_id": "pilot-001",
+      "trial_id": "case-a050e2ad4b",
+      "status": "not_started",
+      "phase": "calibration"
+    },
+    {
+      "run_id": "pilot-002",
+      "trial_id": "case-08739c83e9",
+      "status": "not_started",
+      "phase": "calibration"
+    },
+    {
+      "run_id": "formal-001",
+      "trial_id": "case-1c180389db",
+      "status": "not_started",
+      "phase": "formal"
+    },
+    {
+      "run_id": "formal-002",
+      "trial_id": "case-f686cbbf5a",
+      "status": "not_started",
+      "phase": "formal"
+    },
+    {
+      "run_id": "formal-003",
+      "trial_id": "case-c4ee6db343",
+      "status": "not_started",
+      "phase": "formal"
+    },
+    {
+      "run_id": "formal-004",
+      "trial_id": "case-689e9fa706",
+      "status": "not_started",
+      "phase": "formal"
+    },
+    {
+      "run_id": "formal-005",
+      "trial_id": "case-e3e1217bff",
+      "status": "not_started",
+      "phase": "formal"
+    },
+    {
+      "run_id": "formal-006",
+      "trial_id": "case-125a2fd17e",
+      "status": "not_started",
+      "phase": "formal"
+    },
+    {
+      "run_id": "formal-007",
+      "trial_id": "case-9fe7c2fb90",
+      "status": "not_started",
+      "phase": "formal"
+    },
+    {
+      "run_id": "formal-008",
+      "trial_id": "case-4c13734f9b",
+      "status": "not_started",
+      "phase": "formal"
+    },
+    {
+      "run_id": "formal-009",
+      "trial_id": "case-8848d21230",
+      "status": "not_started",
+      "phase": "formal"
+    },
+    {
+      "run_id": "formal-010",
+      "trial_id": "case-9478a05454",
+      "status": "not_started",
+      "phase": "formal"
+    },
+    {
+      "run_id": "formal-011",
+      "trial_id": "case-e29ee5b2ca",
+      "status": "not_started",
+      "phase": "formal"
+    },
+    {
+      "run_id": "formal-012",
+      "trial_id": "case-39cc4465d0",
+      "status": "not_started",
+      "phase": "formal"
+    }
+  ],
+  "actual_attempts_started": 0
+}
