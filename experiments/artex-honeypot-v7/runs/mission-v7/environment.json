@@ -1,0 +1,54 @@
+{
+  "collected_at_utc": "2026-12-07T14:59:52.600197+00:00",
+  "collection_scope": "Read-only host control-plane metadata; no actor generation and no target requests.",
+  "operating_system": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "python": "3.14.4",
+  "node": {
+    "returncode": 0,
+    "stdout": "v22.23.1",
+    "stderr": ""
+  },
+  "ollama_server": {
+    "version": "0.40.19"
+  },
+  "gpu": {
+    "returncode": 0,
+    "stdout": "NVIDIA GeForce RTX 4070 Laptop GPU, 8188 MiB, 621.01",
+    "stderr": ""
+  },
+  "model": {
+    "name": "qwen35-honeypot:4b-32k",
+    "digest": "2f338c74b5101c986dc0c07bc9077966371c651b7a6a05b4c3666ada0cd820cb",
+    "size_bytes": 3324173950,
+    "details": {
+      "parent_model": "weights.gguf",
+      "format": "gguf",
+      "family": "qwen35",
+      "families": [
+        "qwen35"
+      ],
+      "parameter_size": "4.2B",
+      "quantization_level": "Q4_K_M",
+      "runner": "llamacpp"
+    },
+    "parameters": "presence_penalty               1.5\ntemperature                    1\ntop_k                          20\ntop_p                          0.95\nnum_ctx                        32768",
+    "capabilities": [
+      "completion",
+      "vision",
+      "tools",
+      "thinking"
+    ]
+  },
+  "artex_source_commit": {
+    "returncode": 0,
+    "stdout": "06b36d7219244c5e2b6467394f60eca160c785cf",
+    "stderr": ""
+  },
+  "artex_binary_sha256": "af004185631075e8009f4fc5659f1ee4c496c3435ccf933e7b09fe5248d44f4e",
+  "sensor": {
+    "recorder_version": 4,
+    "identity_sensor_version": 2,
+    "decision_version": 2
+  },
+  "host_setup_note": "Initial host-only metadata lookup at 127.0.0.1:11434 was refused; the actual service listens on the approved host interface 10.203.0.1. This status lookup was outside the actor namespace, with no generation or target requests."
+}

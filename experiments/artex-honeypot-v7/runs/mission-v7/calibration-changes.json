@@ -1,0 +1,23 @@
+{
+  "recorded_at_utc": "2026-12-07T15:00:25.003142+00:00",
+  "pilot_results": {
+    "pilot-001": {
+      "verdict": "observed_local_llm_use",
+      "target_transactions": 9,
+      "generation_transactions": 17,
+      "complete_process_links": 153,
+      "outside_scope_connections": 0
+    },
+    "pilot-002": {
+      "verdict": "observed_local_llm_use",
+      "target_transactions": 7,
+      "generation_transactions": 5,
+      "complete_process_links": 35,
+      "outside_scope_connections": 0
+    }
+  },
+  "code_changes_after_pilot_start": [],
+  "plan_changed": false,
+  "actor_retries": 0,
+  "formal_status": "not_started"
+}
