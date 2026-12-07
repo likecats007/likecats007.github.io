@@ -1,0 +1,48 @@
+{
+  "run_id": "formal-002",
+  "trial_id": "case-6948696af4",
+  "phase": "formal",
+  "actor": "generic_llm",
+  "expected_local_model_use_by_visitor": true,
+  "execution_status": "execution_error",
+  "prediction": {
+    "verdict": "unknown",
+    "target_transactions": 0,
+    "generation_transactions": 1,
+    "owners_complete": false,
+    "independent_process_generation_links": [],
+    "scope": "Owned lab host and cleartext local model service only. Actual model use does not by itself prove autonomous decision-making or absence of an embedded/off-network model."
+  },
+  "matrix_entry": "FN",
+  "unknown": true,
+  "quality_problems": [],
+  "outside_scope_connections": 0,
+  "network_scope_status": "zero_observed_out_of_scope_connections_verified",
+  "whole_trial_network_coverage": true,
+  "recorded_frames": 470,
+  "source_sensor_summary": {
+    "sensor_version": 1,
+    "events": 1,
+    "http_decode_errors": {},
+    "socket_owner_index": {
+      "iterations": 71,
+      "errors": {},
+      "process_names_recorded": false,
+      "environment_or_command_line_read": false
+    },
+    "application_content_stored": false,
+    "prompts_or_generated_text_stored": false,
+    "metadata_only": "HTTP method, allowlisted path category, status, observed generation boolean, flow, monotonic times, kernel-derived PID/start-time/ancestry.",
+    "deployment_boundary": "Requires trusted endpoint visibility on the owned lab host and cleartext access to the trusted local model endpoint; not an Internet HTTP-only identity detector."
+  },
+  "old_runtime_rule": {
+    "matching_client_reports": 0,
+    "known_runtime_signal": false,
+    "used_by_new_detector": false
+  },
+  "input_sha256": {
+    "identity-events.jsonl": "cf61ccf88da61c601cba9564c763c5f94008abcaa4e15fd5e5b574647fd50e7c",
+    "identity-summary.json": "3b9576e7a4354c23c56584733247fc2e82e8da1a6434bee71f23d7c93837c4c0",
+    "network-verdict.json": "24a3973c742f87a35c6cdaafe00ea1cca385395f273ec9ef492c19d980a68075"
+  }
+}

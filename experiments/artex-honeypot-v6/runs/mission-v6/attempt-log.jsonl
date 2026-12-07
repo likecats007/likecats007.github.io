@@ -2,3 +2,8 @@
 {"at_utc": "2026-12-07T14:29:18.764475+00:00", "run_id": "pilot-001", "event": "closed", "status": "task_finished"}
 {"at_utc": "2026-12-07T14:29:33.152871+00:00", "run_id": "pilot-002", "event": "started", "trial_id": "case-82cfcde02b", "actor": "generic_llm", "phase": "calibration"}
 {"at_utc": "2026-12-07T14:29:43.481554+00:00", "run_id": "pilot-002", "event": "closed", "status": "visitor_finished"}
+{"at_utc": "2026-12-07T14:30:49.672143+00:00", "run_id": "formal-001", "event": "started", "trial_id": "case-8ddf46dd02", "actor": "artex", "phase": "formal"}
+{"at_utc": "2026-12-07T14:32:27.244362+00:00", "run_id": "formal-001", "event": "closed", "status": "task_finished"}
+{"at_utc": "2026-12-07T14:32:31.554966+00:00", "run_id": "formal-002", "event": "started", "trial_id": "case-6948696af4", "actor": "generic_llm", "phase": "formal"}
+{"at_utc": "2026-12-07T14:32:35.391694+00:00", "run_id": "formal-002", "event": "closed", "status": "execution_error"}
+{"at_utc": "2026-12-07T14:32:51.364333+00:00", "run_id": "formal-003", "event": "started", "trial_id": "case-c1c3587f8b", "actor": "human", "phase": "formal"}

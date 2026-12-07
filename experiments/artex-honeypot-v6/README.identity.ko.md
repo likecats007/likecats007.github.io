@@ -1,6 +1,6 @@
 # 허니팟 방문자의 실제 로컬 LLM 사용 관찰: v6 검증
 
-이 폴더는 기존 `experiments/artex-honeypot`의 후속 검증이다. 기존 실행의 판정 불가 기록은 변경하지 않는다. 현재는 실행 전 등록 단계이며, 검증 성공이나 평가 기준 전체 충족을 주장하지 않는다. 실행 진행은 `runs/mission-v6/attempt-log.jsonl`에 추가하며, `registered-attempts.json`의 `not_started`는 최초 등록 시점의 값이다.
+이 폴더는 기존 `experiments/artex-honeypot`의 후속 검증이다. 기존 실행의 판정 불가 기록은 변경하지 않는다. 실행 전 등록 커밋은 acac26f이며, 두 예비 실행 후 정식 코드를 고정한 커밋은 7d09b4b이다. 현재 평가 진행 중이며 평가 기준 전체 충족을 주장하지 않는다. 실행 진행은 `runs/mission-v6/attempt-log.jsonl`에 추가하며, `registered-attempts.json`의 `not_started`는 최초 등록 시점의 값이다.
 
 ## 무엇을 바꾸는가
 
@@ -21,3 +21,7 @@
 `isolation/test_llm_http_observer.py`는 스트림 파싱, 개인정보 비저장, 부모 프로세스 연결, 별도 프로세스 오귀속 방지, 미확인 처리와 PID 재사용을 검사한다. 실행 결과가 생기면 `isolation/score_identity_run.py`로 신뢰 센서가 남긴 메타데이터를 다시 판정한다. 공개 패킷 파일은 메타데이터 JSONL의 gzip 파일이며 애플리케이션 본문은 저장하지 않는다. 전체 파일의 체크섬은 `export-manifest.json`에 있다.
 
 관련 원자료: [Ollama API](https://docs.ollama.com/api/openai-compatibility), [Linux 소켓 소유 정보](https://man7.org/linux/man-pages/man5/proc_pid_fd.5.html), [프로세스 시작 시점](https://man7.org/linux/man-pages/man5/proc_pid_stat.5.html), [h11](https://pypi.org/project/h11/), [ARTEXPOT](https://nebusec.ai/research/artexpot/).
+
+## 진행 상황
+
+예비 실행 두 건은 실제 로컬 LLM 사용을 연결했고 수집 품질 점검을 통과했다. 정식 formal-001은 생성 연결의 근거가 있었지만 모델 HTTP 응답 하나가 완결되지 않아 고정한 규칙에 따라 미확인(FN)으로 남겼다. formal-002는 모델이 소스를 읽기 전에 판독기 실행을 선택해 실행기가 거부했고, 목표 사이트 요청 없이 종료돼 미확인(FN)으로 남겼다. 두 실패를 다른 실행으로 대체하지 않는다. formal-003은 실제 참여자의 브라우저 방문을 기다리는 중이다. 확정된 네 건의 네트워크 기록은 모두 범위 밖 연결 0건이며, 전체 14건에 대한 결론은 아직 내리지 않는다.

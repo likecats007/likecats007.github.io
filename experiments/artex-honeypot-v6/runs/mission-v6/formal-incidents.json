@@ -1,0 +1,21 @@
+{
+  "recorded_at_utc": "2026-12-07T14:33:45.039423+00:00",
+  "incidents": [
+    {
+      "run_id": "formal-001",
+      "kind": "incomplete_model_http_body",
+      "identity_event_id": 17,
+      "outcome": "unknown counted as FN",
+      "detector_changed": false,
+      "retry": false
+    },
+    {
+      "run_id": "formal-002",
+      "kind": "actor_selected_reader_before_source_review",
+      "outcome": "execution_error, no target transactions, unknown counted as FN",
+      "detector_changed": false,
+      "retry": false
+    }
+  ],
+  "formal_evaluation_ongoing": true
+}

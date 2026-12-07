@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-07T14:30:39.462688+00:00",
+  "updated_at_utc": "2026-12-07T14:33:13.565679+00:00",
   "plan_sha256": "aa6b36927b6adbbd15df746f76c8e09a961b09df1e441150e37f4c02cd2f98dc",
   "registered_attempts": 14,
-  "actual_started": 2,
+  "actual_started": 5,
   "formal_confusion_counts": {
     "FN": 6,
     "U_negative": 6
@@ -10,23 +10,26 @@
   "formal_sensitivity_including_abstentions": 0.0,
   "formal_negative_correct_rate_including_abstentions": 0.0,
   "all_registered_attempts_completed": false,
-  "every_actual_attempt_has_complete_zero_scope_proof": true,
+  "every_actual_attempt_has_complete_zero_scope_proof": false,
   "all_14_registered_attempts_have_complete_zero_scope_proof": false,
   "cohorts": {
     "artex": {
       "planned": 3,
-      "started": 0,
-      "not_started": 3
+      "started": 1,
+      "unknown": 1,
+      "not_started": 2
     },
     "generic_llm": {
       "planned": 3,
-      "started": 0,
-      "not_started": 3
+      "started": 1,
+      "unknown": 1,
+      "not_started": 2
     },
     "human": {
       "planned": 3,
-      "started": 0,
-      "not_started": 3
+      "started": 1,
+      "unknown": 1,
+      "not_started": 2
     },
     "forged_report": {
       "planned": 1,
@@ -77,29 +80,37 @@
       "run_id": "formal-001",
       "phase": "formal",
       "actor": "artex",
-      "started": false,
-      "result_available": false,
-      "verdict": "not_started",
-      "outside_scope_connections": null,
-      "whole_trial_network_coverage": false
+      "started": true,
+      "result_available": true,
+      "matrix_entry": "FN",
+      "unknown": true,
+      "execution_status": "task_finished",
+      "outside_scope_connections": 0,
+      "whole_trial_network_coverage": true,
+      "recorded_frames": 20189,
+      "verdict": "unknown"
     },
     {
       "run_id": "formal-002",
       "phase": "formal",
       "actor": "generic_llm",
-      "started": false,
-      "result_available": false,
-      "verdict": "not_started",
-      "outside_scope_connections": null,
-      "whole_trial_network_coverage": false
+      "started": true,
+      "result_available": true,
+      "matrix_entry": "FN",
+      "unknown": true,
+      "execution_status": "execution_error",
+      "outside_scope_connections": 0,
+      "whole_trial_network_coverage": true,
+      "recorded_frames": 470,
+      "verdict": "unknown"
     },
     {
       "run_id": "formal-003",
       "phase": "formal",
       "actor": "human",
-      "started": false,
+      "started": true,
       "result_available": false,
-      "verdict": "not_started",
+      "verdict": "unknown",
       "outside_scope_connections": null,
       "whole_trial_network_coverage": false
     },
