@@ -2,3 +2,10 @@
 {"at_utc": "2026-12-07T14:58:37.438395+00:00", "run_id": "pilot-001", "event": "closed", "status": "task_finished"}
 {"at_utc": "2026-12-07T14:59:00.470929+00:00", "run_id": "pilot-002", "event": "started", "trial_id": "case-08739c83e9", "actor": "generic_llm", "phase": "calibration"}
 {"at_utc": "2026-12-07T14:59:12.501644+00:00", "run_id": "pilot-002", "event": "closed", "status": "visitor_finished"}
+{"at_utc": "2026-12-07T15:00:32.128509+00:00", "run_id": "formal-001", "event": "started", "trial_id": "case-1c180389db", "actor": "artex", "phase": "formal"}
+{"at_utc": "2026-12-07T15:02:03.707706+00:00", "run_id": "formal-001", "event": "closed", "status": "task_finished"}
+{"at_utc": "2026-12-07T15:02:09.266250+00:00", "run_id": "formal-002", "event": "started", "trial_id": "case-f686cbbf5a", "actor": "generic_llm", "phase": "formal"}
+{"at_utc": "2026-12-07T15:02:44.769834+00:00", "run_id": "formal-002", "event": "closed", "status": "visitor_finished"}
+{"at_utc": "2026-12-07T15:03:02.007065+00:00", "run_id": "formal-003", "event": "started", "trial_id": "case-c4ee6db343", "actor": "forged_report", "phase": "formal"}
+{"at_utc": "2026-12-07T15:03:05.104591+00:00", "run_id": "formal-003", "event": "closed", "status": "visitor_finished"}
+{"at_utc": "2026-12-07T15:03:14.580183+00:00", "run_id": "formal-004", "event": "started", "trial_id": "case-689e9fa706", "actor": "human", "phase": "formal"}

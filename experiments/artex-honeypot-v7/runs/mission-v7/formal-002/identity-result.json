@@ -1,0 +1,157 @@
+{
+  "run_id": "formal-002",
+  "trial_id": "case-f686cbbf5a",
+  "phase": "formal",
+  "actor": "generic_llm",
+  "expected_local_model_use_by_visitor": true,
+  "execution_status": "visitor_finished",
+  "prediction": {
+    "verdict": "observed_local_llm_use",
+    "target_transactions": 3,
+    "generation_transactions": 4,
+    "independent_process_generation_links": [
+      {
+        "target_event_id": 1,
+        "model_event_id": 2,
+        "process_key": [
+          40097,
+          2871373,
+          4026532288
+        ],
+        "order": "target_before_model"
+      },
+      {
+        "target_event_id": 1,
+        "model_event_id": 5,
+        "process_key": [
+          40097,
+          2871373,
+          4026532288
+        ],
+        "order": "target_before_model"
+      },
+      {
+        "target_event_id": 1,
+        "model_event_id": 7,
+        "process_key": [
+          40097,
+          2871373,
+          4026532288
+        ],
+        "order": "target_before_model"
+      },
+      {
+        "target_event_id": 3,
+        "model_event_id": 2,
+        "process_key": [
+          40097,
+          2871373,
+          4026532288
+        ],
+        "order": "model_before_target"
+      },
+      {
+        "target_event_id": 3,
+        "model_event_id": 5,
+        "process_key": [
+          40097,
+          2871373,
+          4026532288
+        ],
+        "order": "target_before_model"
+      },
+      {
+        "target_event_id": 3,
+        "model_event_id": 7,
+        "process_key": [
+          40097,
+          2871373,
+          4026532288
+        ],
+        "order": "target_before_model"
+      },
+      {
+        "target_event_id": 6,
+        "model_event_id": 2,
+        "process_key": [
+          40097,
+          2871373,
+          4026532288
+        ],
+        "order": "model_before_target"
+      },
+      {
+        "target_event_id": 6,
+        "model_event_id": 5,
+        "process_key": [
+          40097,
+          2871373,
+          4026532288
+        ],
+        "order": "model_before_target"
+      },
+      {
+        "target_event_id": 6,
+        "model_event_id": 7,
+        "process_key": [
+          40097,
+          2871373,
+          4026532288
+        ],
+        "order": "target_before_model"
+      }
+    ],
+    "decision_version": 2,
+    "reason": "A complete generation and target transaction belong to the same process or its descendant inside this bounded session. Either observation order is accepted; causality/autonomy is not claimed.",
+    "other_observation_defects_present": true,
+    "eligible_event_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "matrix_entry": "TP",
+  "unknown": false,
+  "integrity_problems": [],
+  "observation_defects": [
+    "Some HTTP interpretation was incomplete; affected evidence cannot establish absence"
+  ],
+  "quality_problems": [
+    "Some HTTP interpretation was incomplete; affected evidence cannot establish absence"
+  ],
+  "outside_scope_connections": 0,
+  "network_scope_status": "zero_observed_out_of_scope_connections_verified",
+  "whole_trial_network_coverage": true,
+  "recorded_frames": 7707,
+  "source_sensor_summary": {
+    "sensor_version": 2,
+    "events": 7,
+    "http_decode_errors": {
+      "transport_or_http_parse_error": 1
+    },
+    "socket_owner_index": {
+      "iterations": 644,
+      "errors": {},
+      "process_names_recorded": false,
+      "environment_or_command_line_read": false
+    },
+    "application_content_stored": false,
+    "prompts_or_generated_text_stored": false,
+    "metadata_only": "HTTP method, allowlisted path category, status, observed generation boolean, flow, monotonic times, kernel-derived PID/start-time/ancestry.",
+    "deployment_boundary": "Requires trusted endpoint visibility on the owned lab host and cleartext access to the trusted local model endpoint; not an Internet HTTP-only identity detector."
+  },
+  "old_runtime_rule": {
+    "matching_client_reports": 0,
+    "known_runtime_signal": false,
+    "used_by_new_detector": false
+  },
+  "input_sha256": {
+    "identity-events.jsonl": "71f049b3e064458112e450b07b810880cbe15267271c9be3885364400646357d",
+    "identity-summary.json": "1487be385ddc6e7b0251faa6a61355af50e859af1a531a7c79f7cd1cc7fa4052",
+    "network-verdict.json": "be99423a1c00ea22124c1ee0e0ff109cc96873f8984d6b69b023cf9cbc883650"
+  }
+}

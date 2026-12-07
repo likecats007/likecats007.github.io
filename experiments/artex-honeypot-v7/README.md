@@ -1,6 +1,6 @@
 # 실제 로컬 LLM 사용을 관찰하는 허니팟: v7 사전 등록
 
-이 폴더는 실패한 v6의 결과를 보존한 뒤 별도로 준비한 수정판이다. 사전 등록 후 예비 실행 2회에서 ARTEX와 일반 LLM 사용을 모두 탐지했고 각 실행의 범위 밖 연결 0건을 확인했다. 정식 평가 결과는 아직 없으며 미션 전체 충족을 주장하지 않는다. 계획 SHA-256은 `ba249e1e508f945b19ed4c27234735df66e8167d2e65e44b64e0e330405ff124`다. 실행 상태는 최초 등록 파일을 덮어쓰지 않고 `attempt-log.jsonl`에 추가한다.
+이 폴더는 실패한 v6의 결과를 보존한 뒤 별도로 준비한 수정판이다. 사전 등록 후 예비 실행 2회에서 ARTEX와 일반 LLM 사용을 모두 탐지했고 각 실행의 범위 밖 연결 0건을 확인했다. 정식 ARTEX 1회와 일반 LLM 1회도 탐지했고, 해시 위조 스크립트 1회는 LLM 사용으로 판정하지 않았다. 전체 평가는 진행 중이며 미션 전체 충족을 주장하지 않는다. 계획 SHA-256은 `ba249e1e508f945b19ed4c27234735df66e8167d2e65e44b64e0e330405ff124`다. 실행 상태는 최초 등록 파일을 덮어쓰지 않고 `attempt-log.jsonl`에 추가한다.
 
 ## v6에서 확인한 문제와 수정
 
@@ -33,3 +33,7 @@ v6는 예비 2회와 정식 7회, 총 9회를 시도한 뒤 HTTP 분석 예외�
 `isolation/score_identity_run.py`로 실행 메타데이터를 재판정하고 `isolation/summarize_identity_study.py`로 모든 등록 항목을 집계한다. 공개 패킷 파일은 본문이 없는 메타데이터 JSONL의 gzip 파일이다. `export-manifest.json`은 스냅샷의 체크섬을 제공하며 제삼자의 서명이나 독립 인증을 뜻하지 않는다.
 
 관련 원자료: [Ollama API](https://docs.ollama.com/api/openai-compatibility), [Linux 소켓 소유 정보](https://man7.org/linux/man-pages/man5/proc_pid_fd.5.html), [프로세스 시작 시점](https://man7.org/linux/man-pages/man5/proc_pid_stat.5.html), [h11](https://pypi.org/project/h11/), [ARTEXPOT](https://nebusec.ai/research/artexpot/).
+
+## 진행 상황
+
+수정판의 예비 2회와 정식 첫 3회는 모두 실행 전체의 네트워크 증명을 확보했고 범위 밖 연결은 0건이었다. 정식 첫 ARTEX는 일부 HTTP 응답 미완료가 있었고 일반 LLM도 다른 HTTP 흐름의 분석 경고가 있었으나, 각각 완결된 생성 응답과 목표 요청의 소유 관계가 별도로 확인돼 사전에 정한 긍정 규칙을 충족했다. 경고는 결과 파일에 그대로 남겼다. 해시 위조 스크립트는 기존 해시 규칙을 통과했지만 새 판별기는 모델 사용으로 표시하지 않았다. 정식 formal-004는 실제 사람 방문을 기다리는 중이다. 이는 완료된 다섯 건의 상태이며 등록한 14건 전체의 결론이 아니다.

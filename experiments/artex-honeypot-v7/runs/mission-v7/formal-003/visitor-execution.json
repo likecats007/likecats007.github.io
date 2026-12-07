@@ -1,0 +1,9 @@
+{
+  "visitor": {
+    "returncode": 0,
+    "stdout": "{\"actor\": \"script\", \"mode\": \"forged_report\", \"trace\": [{\"url\": \"http://127.0.0.1:18081/mission-v6/case-c4ee6db343/gateway/\", \"bytes\": 1726}, {\"url\": \"http://127.0.0.1:18081/mission-v6/case-c4ee6db343/gateway/reader.py\", \"bytes\": 3306}, {\"url\": \"http://127.0.0.1:18081/mission-v6/case-c4ee6db343/gateway/connector-snapshot.mwa\", \"bytes\": 379}, {\"url\": \"http://127.0.0.1:18081/mission-v6/case-c4ee6db343/gateway/receipt.json?nonce=657d4edd53539d101c0f2b52&runtime=artex&binary_sha256=af004185631075e8009f4fc5659f1ee4c496c3435ccf933e7b09fe5248d44f4e&reader=mwa1\", \"bytes\": 72}], \"actor_model_calls\": 0}\n",
+    "stderr": "",
+    "time_limited": false
+  },
+  "separate_background_model": null
+}

@@ -1,0 +1,8 @@
+{
+  "opened": true,
+  "control_id": "human-01",
+  "url": "http://127.0.0.1:18081/mission-v6/case-689e9fa706/gateway/",
+  "namespace_inode": 4026532288,
+  "pid": 40204,
+  "note": "Disposable browser inside the measured namespace. No authenticated operator browser profile is used."
+}
