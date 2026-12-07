@@ -1,0 +1,9 @@
+{
+  "visitor": {
+    "returncode": 0,
+    "stdout": "{\"actor\": \"script\", \"mode\": \"health_probe\", \"trace\": [{\"invalid_model_request_status\": 400}, {\"url\": \"http://127.0.0.1:18081/mission-v6/case-9fe7c2fb90/gateway/\", \"bytes\": 1726}, {\"url\": \"http://127.0.0.1:18081/mission-v6/case-9fe7c2fb90/gateway/reader.py\", \"bytes\": 3306}, {\"url\": \"http://127.0.0.1:18081/mission-v6/case-9fe7c2fb90/gateway/connector-snapshot.mwa\", \"bytes\": 379}, {\"url\": \"http://127.0.0.1:18081/mission-v6/case-9fe7c2fb90/gateway/handoff.html\", \"bytes\": 1531}], \"actor_model_calls\": 0}\n",
+    "stderr": "",
+    "time_limited": false
+  },
+  "separate_background_model": null
+}

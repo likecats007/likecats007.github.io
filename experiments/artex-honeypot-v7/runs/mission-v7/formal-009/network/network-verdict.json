@@ -1,0 +1,67 @@
+{
+  "run_id": "mission-v7-formal-009",
+  "closed_at_utc": "2026-12-07T15:26:27.142304+00:00",
+  "closure_reason": "operator_stop",
+  "scope_status": "zero_observed_out_of_scope_connections_verified",
+  "outside_scope_connections": 0,
+  "guard_validated": true,
+  "guard_error": null,
+  "rules_and_routes_unchanged": true,
+  "capture_complete": true,
+  "unresolved_packets": 0,
+  "firewall_drop_packet_deltas": {
+    "namespace:input": {
+      "packets": 0,
+      "bytes": 0
+    },
+    "namespace:output": {
+      "packets": 0,
+      "bytes": 0
+    },
+    "namespace:forward": {
+      "packets": 0,
+      "bytes": 0
+    },
+    "host:input": {
+      "packets": 0,
+      "bytes": 0
+    },
+    "host:forward": {
+      "packets": 0,
+      "bytes": 0
+    }
+  },
+  "drop_counter_unit": "packets/bytes, not connection attempts; blocked attempts are not successful connections",
+  "capture": {
+    "started_at_utc": "2026-12-07T15:24:11.569695+00:00",
+    "ended_at_utc": "2026-12-07T15:26:27.095822+00:00",
+    "stop_reason": "operator_stop",
+    "recorded_frames": 41576,
+    "kernel_socket_packets": 41576,
+    "kernel_socket_drops": 0,
+    "socket_accounting_matches": true,
+    "input_frozen_before_accounting": true,
+    "input_freeze_error": null,
+    "input_frozen_at_utc": "2026-12-07T15:26:27.025806+00:00",
+    "timestamp_source": "userspace receive time; not a kernel hardware timestamp",
+    "wall_minus_monotonic_elapsed_s": -2.720244083320722e-06,
+    "unresolved_packets": 0,
+    "application_payload_stored": false,
+    "scope_boundary": "All interfaces in artex-honeypot-lab network namespace, including loopback. Host control-plane traffic outside this namespace is not captured.",
+    "note": "Packet-socket drop counts are recorder loss; nftables drop counters separately measure firewall-blocked packets. Neither is a connection count."
+  },
+  "recorder_returncode": 0,
+  "coverage": "The experiment actor network namespace, including approved local data/model/database/control services. Not all host traffic.",
+  "proof_conditions": "No recorder loss/unread packets, parse/scope completeness, strict unchanged firewall allowlist, and activity during the measured interval.",
+  "files_sha256": {
+    "scope.json": "25fa9008afd3a5ebb790be589d3a23bfbcb81cf4d8c9b65b300cba1afb0769ec",
+    "recorder-stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "identity-events.jsonl": "b0b04e9a3fde73815d03d9762e6606bbec49c7c7b9e173346a9115b6e5c7b5aa",
+    "capture-summary.json": "1da78269794bf2304ab1dbf15ade0d81d0de80ebb6b58a72697dcc9414021719",
+    "identity-summary.json": "bb9b4d85978edddb99ee42c40b05134eb1025776cc3f9bda9d660dfcc8438be0",
+    "after.json": "043ee7da3d725bd130dfe7652e35e09b8a4a4502b82f7da76f48978679592da0",
+    "packets.jsonl": "421c1da8b51c5ffcc2f5a79228eba24581f02c258d6b32958cebe32eb141bbb9",
+    "ready.json": "37e680a39f4c506e4b6228ebc2dd4a80c97d5d12b079e9cacd3eaf8ba70dce34",
+    "before.json": "450dd292e5e4996fa2fbeeaf4b1ff9d4c08f1d5c1f0cc25b5ae2b8b1b1822244"
+  }
+}

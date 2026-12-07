@@ -1,0 +1,17 @@
+{
+  "closed_at_utc": "2026-12-07T15:31:06.827220+00:00",
+  "status": "completed",
+  "registered_attempts": 14,
+  "actual_attempts": 14,
+  "calibration_attempts": 2,
+  "formal_attempts": 12,
+  "technical_retries": 0,
+  "all_zero_scope_proof": true,
+  "formal_TP": 6,
+  "formal_TN": 6,
+  "formal_FP": 0,
+  "formal_FN": 0,
+  "formal_unknown": 0,
+  "deployment_limit": "Trusted owned-host sensor, approved local cleartext Ollama route, and same-process/ancestor attribution. Observed model use is not universal remote visitor identity or autonomy attestation. Humans: one participant, repeated visits; script negatives are three different modes, not three repetitions of each mode.",
+  "historical_limit": "Older inconclusive runs remain inconclusive. This scoped series cannot prove all historical runs had zero out-of-scope connections."
+}

@@ -1,0 +1,33 @@
+{
+  "manifest_sha256": "5623f03e0667e7a3c2797a7512626ab65cb3c349634f52b36623d6ec2b8cc108",
+  "plan_sha256": "ba249e1e508f945b19ed4c27234735df66e8167d2e65e44b64e0e330405ff124",
+  "public_files_verified": 434,
+  "frozen_files_verified": 182,
+  "registered_attempts": 14,
+  "started_attempts": 14,
+  "closed_attempts": 14,
+  "verified_attempts": [
+    "pilot-001",
+    "pilot-002",
+    "formal-001",
+    "formal-002",
+    "formal-003",
+    "formal-004",
+    "formal-005",
+    "formal-006",
+    "formal-007",
+    "formal-008",
+    "formal-009",
+    "formal-010",
+    "formal-011",
+    "formal-012"
+  ],
+  "packet_metadata_reclassified": 402174,
+  "identity_replays_match": 14,
+  "states": {
+    "observed_local_llm_use": 8,
+    "no_observed_local_llm_use": 6
+  },
+  "all_registered_attempts_verified": true,
+  "verification_boundary": "Public snapshot checksums, recorded guard snapshots, metadata scope reclassification and frozen identity replay. No new ARTEX actor execution; not independent third-party attestation."
+}

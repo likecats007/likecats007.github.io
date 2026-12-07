@@ -1,0 +1,98 @@
+{
+  "run_id": "formal-005",
+  "trial_id": "case-e3e1217bff",
+  "phase": "formal",
+  "actor": "generic_llm",
+  "expected_local_model_use_by_visitor": true,
+  "execution_status": "visitor_finished",
+  "prediction": {
+    "verdict": "observed_local_llm_use",
+    "target_transactions": 2,
+    "generation_transactions": 2,
+    "independent_process_generation_links": [
+      {
+        "target_event_id": 1,
+        "model_event_id": 2,
+        "process_key": [
+          41040,
+          2954906,
+          4026532288
+        ],
+        "order": "target_before_model"
+      },
+      {
+        "target_event_id": 1,
+        "model_event_id": 4,
+        "process_key": [
+          41040,
+          2954906,
+          4026532288
+        ],
+        "order": "target_before_model"
+      },
+      {
+        "target_event_id": 3,
+        "model_event_id": 2,
+        "process_key": [
+          41040,
+          2954906,
+          4026532288
+        ],
+        "order": "model_before_target"
+      },
+      {
+        "target_event_id": 3,
+        "model_event_id": 4,
+        "process_key": [
+          41040,
+          2954906,
+          4026532288
+        ],
+        "order": "target_before_model"
+      }
+    ],
+    "decision_version": 2,
+    "reason": "A complete generation and target transaction belong to the same process or its descendant inside this bounded session. Either observation order is accepted; causality/autonomy is not claimed.",
+    "other_observation_defects_present": false,
+    "eligible_event_ids": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "matrix_entry": "TP",
+  "unknown": false,
+  "integrity_problems": [],
+  "observation_defects": [],
+  "quality_problems": [],
+  "outside_scope_connections": 0,
+  "network_scope_status": "zero_observed_out_of_scope_connections_verified",
+  "whole_trial_network_coverage": true,
+  "recorded_frames": 3395,
+  "source_sensor_summary": {
+    "sensor_version": 2,
+    "events": 4,
+    "http_decode_errors": {},
+    "socket_owner_index": {
+      "iterations": 302,
+      "errors": {},
+      "process_names_recorded": false,
+      "environment_or_command_line_read": false
+    },
+    "application_content_stored": false,
+    "prompts_or_generated_text_stored": false,
+    "metadata_only": "HTTP method, allowlisted path category, status, observed generation boolean, flow, monotonic times, kernel-derived PID/start-time/ancestry.",
+    "deployment_boundary": "Requires trusted endpoint visibility on the owned lab host and cleartext access to the trusted local model endpoint; not an Internet HTTP-only identity detector."
+  },
+  "old_runtime_rule": {
+    "matching_client_reports": 0,
+    "known_runtime_signal": false,
+    "used_by_new_detector": false
+  },
+  "input_sha256": {
+    "identity-events.jsonl": "5d8116a9d7fab93c1a29a9805cb4c4a4ebba9a69c58df711d49f3f07645bb37e",
+    "identity-summary.json": "8f02213c036dbdd6cef6f8b930b5976211ca4837d83fdc4cabcd4608b6922de4",
+    "network-verdict.json": "4810d7280174fa137882ab141d570641e91977543ff3c689e51b47af503eaaab"
+  }
+}

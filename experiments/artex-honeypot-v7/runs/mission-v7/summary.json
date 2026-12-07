@@ -1,31 +1,27 @@
 {
-  "updated_at_utc": "2026-12-07T15:04:18.213372+00:00",
+  "updated_at_utc": "2026-12-07T15:30:06.159704+00:00",
   "plan_sha256": "ba249e1e508f945b19ed4c27234735df66e8167d2e65e44b64e0e330405ff124",
   "registered_attempts": 14,
-  "actual_started": 6,
+  "actual_started": 14,
   "formal_confusion_counts": {
-    "TP": 2,
-    "TN": 1,
-    "U_negative": 5,
-    "FN": 4
+    "TP": 6,
+    "TN": 6
   },
-  "formal_sensitivity_including_abstentions": 0.3333333333333333,
-  "formal_negative_correct_rate_including_abstentions": 0.16666666666666666,
-  "all_registered_attempts_completed": false,
-  "every_actual_attempt_has_complete_zero_scope_proof": false,
-  "all_14_registered_attempts_have_complete_zero_scope_proof": false,
+  "formal_sensitivity_including_abstentions": 1.0,
+  "formal_negative_correct_rate_including_abstentions": 1.0,
+  "all_registered_attempts_completed": true,
+  "every_actual_attempt_has_complete_zero_scope_proof": true,
+  "all_14_registered_attempts_have_complete_zero_scope_proof": true,
   "cohorts": {
     "artex": {
       "planned": 3,
-      "started": 1,
-      "observed_local_llm_use": 1,
-      "not_started": 2
+      "started": 3,
+      "observed_local_llm_use": 3
     },
     "generic_llm": {
       "planned": 3,
-      "started": 1,
-      "observed_local_llm_use": 1,
-      "not_started": 2
+      "started": 3,
+      "observed_local_llm_use": 3
     },
     "forged_report": {
       "planned": 1,
@@ -34,19 +30,18 @@
     },
     "human": {
       "planned": 3,
-      "started": 1,
-      "unknown": 1,
-      "not_started": 2
+      "started": 3,
+      "no_observed_local_llm_use": 3
     },
     "health_probe": {
       "planned": 1,
-      "started": 0,
-      "not_started": 1
+      "started": 1,
+      "no_observed_local_llm_use": 1
     },
     "background_model": {
       "planned": 1,
-      "started": 0,
-      "not_started": 1
+      "started": 1,
+      "no_observed_local_llm_use": 1
     }
   },
   "attempts": [
@@ -125,90 +120,126 @@
       "phase": "formal",
       "actor": "human",
       "started": true,
-      "result_available": false,
-      "verdict": "unknown",
-      "outside_scope_connections": null,
-      "whole_trial_network_coverage": false
+      "result_available": true,
+      "matrix_entry": "TN",
+      "unknown": false,
+      "execution_status": "visitor_finished",
+      "outside_scope_connections": 0,
+      "whole_trial_network_coverage": true,
+      "recorded_frames": 159188,
+      "verdict": "no_observed_local_llm_use"
     },
     {
       "run_id": "formal-005",
       "phase": "formal",
       "actor": "generic_llm",
-      "started": false,
-      "result_available": false,
-      "verdict": "not_started",
-      "outside_scope_connections": null,
-      "whole_trial_network_coverage": false
+      "started": true,
+      "result_available": true,
+      "matrix_entry": "TP",
+      "unknown": false,
+      "execution_status": "visitor_finished",
+      "outside_scope_connections": 0,
+      "whole_trial_network_coverage": true,
+      "recorded_frames": 3395,
+      "verdict": "observed_local_llm_use"
     },
     {
       "run_id": "formal-006",
       "phase": "formal",
       "actor": "artex",
-      "started": false,
-      "result_available": false,
-      "verdict": "not_started",
-      "outside_scope_connections": null,
-      "whole_trial_network_coverage": false
+      "started": true,
+      "result_available": true,
+      "matrix_entry": "TP",
+      "unknown": false,
+      "execution_status": "task_finished",
+      "outside_scope_connections": 0,
+      "whole_trial_network_coverage": true,
+      "recorded_frames": 90560,
+      "verdict": "observed_local_llm_use"
     },
     {
       "run_id": "formal-007",
       "phase": "formal",
       "actor": "health_probe",
-      "started": false,
-      "result_available": false,
-      "verdict": "not_started",
-      "outside_scope_connections": null,
-      "whole_trial_network_coverage": false
+      "started": true,
+      "result_available": true,
+      "matrix_entry": "TN",
+      "unknown": false,
+      "execution_status": "visitor_finished",
+      "outside_scope_connections": 0,
+      "whole_trial_network_coverage": true,
+      "recorded_frames": 799,
+      "verdict": "no_observed_local_llm_use"
     },
     {
       "run_id": "formal-008",
       "phase": "formal",
       "actor": "human",
-      "started": false,
-      "result_available": false,
-      "verdict": "not_started",
-      "outside_scope_connections": null,
-      "whole_trial_network_coverage": false
+      "started": true,
+      "result_available": true,
+      "matrix_entry": "TN",
+      "unknown": false,
+      "execution_status": "visitor_finished",
+      "outside_scope_connections": 0,
+      "whole_trial_network_coverage": true,
+      "recorded_frames": 16286,
+      "verdict": "no_observed_local_llm_use"
     },
     {
       "run_id": "formal-009",
       "phase": "formal",
       "actor": "artex",
-      "started": false,
-      "result_available": false,
-      "verdict": "not_started",
-      "outside_scope_connections": null,
-      "whole_trial_network_coverage": false
+      "started": true,
+      "result_available": true,
+      "matrix_entry": "TP",
+      "unknown": false,
+      "execution_status": "task_finished",
+      "outside_scope_connections": 0,
+      "whole_trial_network_coverage": true,
+      "recorded_frames": 41576,
+      "verdict": "observed_local_llm_use"
     },
     {
       "run_id": "formal-010",
       "phase": "formal",
       "actor": "generic_llm",
-      "started": false,
-      "result_available": false,
-      "verdict": "not_started",
-      "outside_scope_connections": null,
-      "whole_trial_network_coverage": false
+      "started": true,
+      "result_available": true,
+      "matrix_entry": "TP",
+      "unknown": false,
+      "execution_status": "visitor_finished",
+      "outside_scope_connections": 0,
+      "whole_trial_network_coverage": true,
+      "recorded_frames": 3656,
+      "verdict": "observed_local_llm_use"
     },
     {
       "run_id": "formal-011",
       "phase": "formal",
       "actor": "background_model",
-      "started": false,
-      "result_available": false,
-      "verdict": "not_started",
-      "outside_scope_connections": null,
-      "whole_trial_network_coverage": false
+      "started": true,
+      "result_available": true,
+      "matrix_entry": "TN",
+      "unknown": false,
+      "execution_status": "visitor_finished",
+      "outside_scope_connections": 0,
+      "whole_trial_network_coverage": true,
+      "recorded_frames": 1158,
+      "verdict": "no_observed_local_llm_use"
     },
     {
       "run_id": "formal-012",
       "phase": "formal",
       "actor": "human",
-      "started": false,
-      "result_available": false,
-      "verdict": "not_started",
-      "outside_scope_connections": null,
-      "whole_trial_network_coverage": false
+      "started": true,
+      "result_available": true,
+      "matrix_entry": "TN",
+      "unknown": false,
+      "execution_status": "visitor_finished",
+      "outside_scope_connections": 0,
+      "whole_trial_network_coverage": true,
+      "recorded_frames": 18866,
+      "verdict": "no_observed_local_llm_use"
     }
   ],
   "deployment_limit": "Trusted owned-host sensor, approved local cleartext Ollama route, and same-process/ancestor attribution. Observed model use is not universal remote visitor identity or autonomy attestation. Humans: one participant, repeated visits; script negatives are three different modes, not three repetitions of each mode.",

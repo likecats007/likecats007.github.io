@@ -1,0 +1,12 @@
+{
+  "registered": 14,
+  "started": 14,
+  "completed": 14,
+  "open": 0,
+  "unstarted": 0,
+  "completed_formal_positive": 6,
+  "completed_formal_negative": 6,
+  "completed_formal_unknown": 0,
+  "completed_zero_scope_proofs": 14,
+  "not_a_final_scope_claim": false
+}

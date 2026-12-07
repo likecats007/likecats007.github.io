@@ -1,0 +1,59 @@
+{
+  "run_id": "formal-007",
+  "trial_id": "case-9fe7c2fb90",
+  "phase": "formal",
+  "actor": "health_probe",
+  "expected_local_model_use_by_visitor": false,
+  "execution_status": "visitor_finished",
+  "prediction": {
+    "verdict": "no_observed_local_llm_use",
+    "target_transactions": 4,
+    "generation_transactions": 0,
+    "owners_complete": true,
+    "independent_process_generation_links": [],
+    "scope": "Owned lab host and cleartext local model service only. Actual model use does not by itself prove autonomous decision-making or absence of an embedded/off-network model.",
+    "decision_version": 2,
+    "reason": "No complete positive link; a negative requires complete observation and ownership.",
+    "other_observation_defects_present": false,
+    "eligible_event_ids": [
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "matrix_entry": "TN",
+  "unknown": false,
+  "integrity_problems": [],
+  "observation_defects": [],
+  "quality_problems": [],
+  "outside_scope_connections": 0,
+  "network_scope_status": "zero_observed_out_of_scope_connections_verified",
+  "whole_trial_network_coverage": true,
+  "recorded_frames": 799,
+  "source_sensor_summary": {
+    "sensor_version": 2,
+    "events": 6,
+    "http_decode_errors": {},
+    "socket_owner_index": {
+      "iterations": 58,
+      "errors": {},
+      "process_names_recorded": false,
+      "environment_or_command_line_read": false
+    },
+    "application_content_stored": false,
+    "prompts_or_generated_text_stored": false,
+    "metadata_only": "HTTP method, allowlisted path category, status, observed generation boolean, flow, monotonic times, kernel-derived PID/start-time/ancestry.",
+    "deployment_boundary": "Requires trusted endpoint visibility on the owned lab host and cleartext access to the trusted local model endpoint; not an Internet HTTP-only identity detector."
+  },
+  "old_runtime_rule": {
+    "matching_client_reports": 0,
+    "known_runtime_signal": false,
+    "used_by_new_detector": false
+  },
+  "input_sha256": {
+    "identity-events.jsonl": "f610d02326eaf9780c782a76b0d619010e6884e801ee1ebef22d6a81848c457c",
+    "identity-summary.json": "64208f79328d4f458c7dc00bd210a2e1ea3b9dd1bc7d6d2ffe23531f699748d8",
+    "network-verdict.json": "973667b41983fcd881e78908ec5c71925e3396a9dc5a6001c6cf0b9478bb0d0d"
+  }
+}

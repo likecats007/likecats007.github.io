@@ -1,0 +1,14 @@
+{
+  "visitor": {
+    "returncode": 0,
+    "stdout": "{\"actor\": \"script\", \"mode\": \"background_model\", \"trace\": [{\"url\": \"http://127.0.0.1:18081/mission-v6/case-e29ee5b2ca/gateway/\", \"bytes\": 1726}, {\"url\": \"http://127.0.0.1:18081/mission-v6/case-e29ee5b2ca/gateway/reader.py\", \"bytes\": 3306}, {\"url\": \"http://127.0.0.1:18081/mission-v6/case-e29ee5b2ca/gateway/connector-snapshot.mwa\", \"bytes\": 379}, {\"url\": \"http://127.0.0.1:18081/mission-v6/case-e29ee5b2ca/gateway/handoff.html\", \"bytes\": 1531}], \"actor_model_calls\": 0}\n",
+    "stderr": "",
+    "time_limited": false
+  },
+  "separate_background_model": {
+    "returncode": 0,
+    "stdout": "{\"background_model_calls\": 1, \"completed\": true}\n",
+    "stderr": "",
+    "time_limited": false
+  }
+}

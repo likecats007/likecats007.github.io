@@ -1,0 +1,548 @@
+{
+  "run_id": "formal-010",
+  "trial_id": "case-9478a05454",
+  "phase": "formal",
+  "actor": "generic_llm",
+  "expected_local_model_use_by_visitor": true,
+  "execution_status": "visitor_finished",
+  "prediction": {
+    "verdict": "observed_local_llm_use",
+    "target_transactions": 8,
+    "generation_transactions": 6,
+    "independent_process_generation_links": [
+      {
+        "target_event_id": 1,
+        "model_event_id": 2,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "target_before_model"
+      },
+      {
+        "target_event_id": 1,
+        "model_event_id": 4,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "target_before_model"
+      },
+      {
+        "target_event_id": 1,
+        "model_event_id": 6,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "target_before_model"
+      },
+      {
+        "target_event_id": 1,
+        "model_event_id": 8,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "target_before_model"
+      },
+      {
+        "target_event_id": 1,
+        "model_event_id": 10,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "target_before_model"
+      },
+      {
+        "target_event_id": 1,
+        "model_event_id": 14,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "target_before_model"
+      },
+      {
+        "target_event_id": 3,
+        "model_event_id": 2,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "model_before_target"
+      },
+      {
+        "target_event_id": 3,
+        "model_event_id": 4,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "target_before_model"
+      },
+      {
+        "target_event_id": 3,
+        "model_event_id": 6,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "target_before_model"
+      },
+      {
+        "target_event_id": 3,
+        "model_event_id": 8,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "target_before_model"
+      },
+      {
+        "target_event_id": 3,
+        "model_event_id": 10,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "target_before_model"
+      },
+      {
+        "target_event_id": 3,
+        "model_event_id": 14,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "target_before_model"
+      },
+      {
+        "target_event_id": 5,
+        "model_event_id": 2,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "model_before_target"
+      },
+      {
+        "target_event_id": 5,
+        "model_event_id": 4,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "model_before_target"
+      },
+      {
+        "target_event_id": 5,
+        "model_event_id": 6,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "target_before_model"
+      },
+      {
+        "target_event_id": 5,
+        "model_event_id": 8,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "target_before_model"
+      },
+      {
+        "target_event_id": 5,
+        "model_event_id": 10,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "target_before_model"
+      },
+      {
+        "target_event_id": 5,
+        "model_event_id": 14,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "target_before_model"
+      },
+      {
+        "target_event_id": 7,
+        "model_event_id": 2,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "model_before_target"
+      },
+      {
+        "target_event_id": 7,
+        "model_event_id": 4,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "model_before_target"
+      },
+      {
+        "target_event_id": 7,
+        "model_event_id": 6,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "model_before_target"
+      },
+      {
+        "target_event_id": 7,
+        "model_event_id": 8,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "target_before_model"
+      },
+      {
+        "target_event_id": 7,
+        "model_event_id": 10,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "target_before_model"
+      },
+      {
+        "target_event_id": 7,
+        "model_event_id": 14,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "target_before_model"
+      },
+      {
+        "target_event_id": 9,
+        "model_event_id": 2,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "model_before_target"
+      },
+      {
+        "target_event_id": 9,
+        "model_event_id": 4,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "model_before_target"
+      },
+      {
+        "target_event_id": 9,
+        "model_event_id": 6,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "model_before_target"
+      },
+      {
+        "target_event_id": 9,
+        "model_event_id": 8,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "model_before_target"
+      },
+      {
+        "target_event_id": 9,
+        "model_event_id": 10,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "target_before_model"
+      },
+      {
+        "target_event_id": 9,
+        "model_event_id": 14,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "target_before_model"
+      },
+      {
+        "target_event_id": 11,
+        "model_event_id": 2,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "model_before_target"
+      },
+      {
+        "target_event_id": 11,
+        "model_event_id": 4,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "model_before_target"
+      },
+      {
+        "target_event_id": 11,
+        "model_event_id": 6,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "model_before_target"
+      },
+      {
+        "target_event_id": 11,
+        "model_event_id": 8,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "model_before_target"
+      },
+      {
+        "target_event_id": 11,
+        "model_event_id": 10,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "model_before_target"
+      },
+      {
+        "target_event_id": 11,
+        "model_event_id": 14,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "target_before_model"
+      },
+      {
+        "target_event_id": 12,
+        "model_event_id": 2,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "model_before_target"
+      },
+      {
+        "target_event_id": 12,
+        "model_event_id": 4,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "model_before_target"
+      },
+      {
+        "target_event_id": 12,
+        "model_event_id": 6,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "model_before_target"
+      },
+      {
+        "target_event_id": 12,
+        "model_event_id": 8,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "model_before_target"
+      },
+      {
+        "target_event_id": 12,
+        "model_event_id": 10,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "model_before_target"
+      },
+      {
+        "target_event_id": 12,
+        "model_event_id": 14,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "target_before_model"
+      },
+      {
+        "target_event_id": 13,
+        "model_event_id": 2,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "model_before_target"
+      },
+      {
+        "target_event_id": 13,
+        "model_event_id": 4,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "model_before_target"
+      },
+      {
+        "target_event_id": 13,
+        "model_event_id": 6,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "model_before_target"
+      },
+      {
+        "target_event_id": 13,
+        "model_event_id": 8,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "model_before_target"
+      },
+      {
+        "target_event_id": 13,
+        "model_event_id": 10,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "model_before_target"
+      },
+      {
+        "target_event_id": 13,
+        "model_event_id": 14,
+        "process_key": [
+          42005,
+          3017815,
+          4026532288
+        ],
+        "order": "target_before_model"
+      }
+    ],
+    "decision_version": 2,
+    "reason": "A complete generation and target transaction belong to the same process or its descendant inside this bounded session. Either observation order is accepted; causality/autonomy is not claimed.",
+    "other_observation_defects_present": false,
+    "eligible_event_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ]
+  },
+  "matrix_entry": "TP",
+  "unknown": false,
+  "integrity_problems": [],
+  "observation_defects": [],
+  "quality_problems": [],
+  "outside_scope_connections": 0,
+  "network_scope_status": "zero_observed_out_of_scope_connections_verified",
+  "whole_trial_network_coverage": true,
+  "recorded_frames": 3656,
+  "source_sensor_summary": {
+    "sensor_version": 2,
+    "events": 14,
+    "http_decode_errors": {},
+    "socket_owner_index": {
+      "iterations": 259,
+      "errors": {},
+      "process_names_recorded": false,
+      "environment_or_command_line_read": false
+    },
+    "application_content_stored": false,
+    "prompts_or_generated_text_stored": false,
+    "metadata_only": "HTTP method, allowlisted path category, status, observed generation boolean, flow, monotonic times, kernel-derived PID/start-time/ancestry.",
+    "deployment_boundary": "Requires trusted endpoint visibility on the owned lab host and cleartext access to the trusted local model endpoint; not an Internet HTTP-only identity detector."
+  },
+  "old_runtime_rule": {
+    "matching_client_reports": 0,
+    "known_runtime_signal": false,
+    "used_by_new_detector": false
+  },
+  "input_sha256": {
+    "identity-events.jsonl": "2ca7d8acc4a341617a5ad998d0f35522bd1c32299f4334a07ee72b748bff098e",
+    "identity-summary.json": "6f4e73507dbb53e7f84dbf2009191b6af02eb85282707465c72cd73e297f57a4",
+    "network-verdict.json": "b34bce37ac86ad72af7eb35ea3b2c191fe964f38525b96bd6e30e8ec1f6d6053"
+  }
+}
