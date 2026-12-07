@@ -1,0 +1,10 @@
+{
+  "user_report": "창 안 보임",
+  "completed_human_visit": false,
+  "logs": [
+    {
+      "path": "/tmp/mission-human-browser-_sp7v0ri/chrome.log",
+      "text": "[26037:26037:1207/202920.638299:ERROR:ui/ozone/platform/wayland/common/drm_render_node_path_finder.cc:40] drmGetDevices2() has not found any devices: No such file or directory (2)\n[26037:26049:1207/202920.654976:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\nerror: XDG_RUNTIME_DIR is invalid or not set in the environment.\n[26037:26037:1207/202920.657832:ERROR:ui/ozone/platform/wayland/host/wayland_connection.cc:210] Failed to connect to Wayland display: No such file or directory (2)\n[26037:26037:1207/202920.657864:ERROR:ui/ozone/platform/wayland/ozone_platform_wayland.cc:288] Failed to initialize Wayland platform\n[26037:26037:1207/202920.657879:ERROR:ui/aura/env.cc:253] The platform failed to initialize.  Exiting.\n"
+    }
+  ]
+}

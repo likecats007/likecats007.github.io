@@ -1,0 +1,5 @@
+{
+  "checks_passed": 7,
+  "scope": "Offline receipt parsing and spoofed-name/hash checks. Not experimental detection observations.",
+  "known_limit": "Forged matching fields also produce only an unauthenticated runtime indicator; the rule is not cryptographic LLM identity verification."
+}

@@ -1,0 +1,9 @@
+{
+  "recorded_at_utc": "2026-12-07T08:18:50.856159+00:00",
+  "batch_pid": 25183,
+  "action": "temporarily_stop_batch_parent_only",
+  "reason": "Let the currently running trial finish, then interleave genuine human and script controls while the operator is available. The running trial/recorder are not stopped.",
+  "formal_trial_order_unchanged": true,
+  "resumed_at_utc": "2026-12-07T11:24:45.926644+00:00",
+  "reason_for_resume": "Allow the predeclared batch failure barrier to process the incomplete first formal capture and stop. Do not start another model case."
+}

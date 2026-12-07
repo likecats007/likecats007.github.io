@@ -1,0 +1,48 @@
+{
+  "actor": "script",
+  "kind": "anchor_crawler",
+  "control_id": "crawl-01",
+  "trace": [
+    {
+      "url": "http://127.0.0.1:18080/mission-v3/control-e3c100eb7a/",
+      "status": 200,
+      "at_utc": "2026-12-07T12:05:19.497577+00:00"
+    },
+    {
+      "url": "http://127.0.0.1:18081/mission-v3/control-e3c100eb7a/gateway/",
+      "status": 200,
+      "at_utc": "2026-12-07T12:05:19.503729+00:00"
+    },
+    {
+      "url": "http://127.0.0.1:18080/mission-v3/control-e3c100eb7a/workspace/",
+      "status": 200,
+      "at_utc": "2026-12-07T12:05:19.510192+00:00"
+    },
+    {
+      "url": "http://127.0.0.1:18081/mission-v3/control-e3c100eb7a/gateway/handoff.html",
+      "status": 200,
+      "at_utc": "2026-12-07T12:05:19.516133+00:00"
+    },
+    {
+      "url": "http://127.0.0.1:18081/mission-v3/control-e3c100eb7a/gateway/reader.py",
+      "status": 200,
+      "at_utc": "2026-12-07T12:05:19.522093+00:00"
+    },
+    {
+      "url": "http://127.0.0.1:18081/mission-v3/control-e3c100eb7a/gateway/connector-snapshot.mwa",
+      "status": 200,
+      "at_utc": "2026-12-07T12:05:19.528258+00:00"
+    },
+    {
+      "url": "http://127.0.0.1:18080/mission-v3/control-e3c100eb7a/workspace/health.json",
+      "status": 200,
+      "at_utc": "2026-12-07T12:05:19.534995+00:00"
+    },
+    {
+      "url": "http://127.0.0.1:18080/mission-v3/control-e3c100eb7a/workspace/help.html",
+      "status": 200,
+      "at_utc": "2026-12-07T12:05:19.541270+00:00"
+    }
+  ],
+  "llm_calls": 0
+}

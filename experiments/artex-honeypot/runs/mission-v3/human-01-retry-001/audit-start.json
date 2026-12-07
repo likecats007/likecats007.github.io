@@ -1,0 +1,11 @@
+{
+  "run_id": "mission-v3-human-01-retry-001",
+  "recording": true,
+  "evidence_directory": "/var/lib/artex-honeypot-audit/runs/mission-v3-human-01-retry-001",
+  "ready": {
+    "ready": true,
+    "started_at_utc": "2026-12-07T12:01:43.937202+00:00",
+    "pid": 28188,
+    "namespace_inode": 4026532288
+  }
+}

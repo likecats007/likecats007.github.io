@@ -1,0 +1,16 @@
+{
+  "run_id": "human-03",
+  "control_id": "human-03",
+  "trial_id": "control-c474994a45",
+  "started_at_utc": "2026-12-07T12:04:09.063935+00:00",
+  "status": "completed",
+  "actor_label": "human",
+  "namespace_inode": 4026532288,
+  "web_log_offset_before": 97758,
+  "web_log_prefix_sha256": "3bfdaf7adaefd189fc9f85fe20c21975c8391b8d74ee51ec26e9d74a05125252",
+  "closed_at_utc": "2026-12-07T12:05:09.370754+00:00",
+  "web_log_offset_after": 101306,
+  "web_window_sha256": "ae248f854b068974135cbdb46967a1b98de77c6a883052fcab9f1da17335e7bc",
+  "protected_network_evidence": "/var/lib/artex-honeypot-audit/runs/mission-v3-human-03",
+  "network_verdict": "zero_observed_out_of_scope_connections_verified"
+}

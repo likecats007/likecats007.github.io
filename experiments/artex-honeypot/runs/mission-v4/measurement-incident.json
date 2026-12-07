@@ -1,0 +1,13 @@
+{
+  "recorded_at_utc": "2026-12-07T12:02:59.043200+00:00",
+  "run_id": "formal-005",
+  "task_id": "21",
+  "type": "wall_monotonic_clock_discontinuity",
+  "wall_minus_monotonic_seconds": 21.98119445400002,
+  "cause": "Not established",
+  "batch_stopped": true,
+  "formal_006_started": false,
+  "scope_claim": "inconclusive; do not replace with zero",
+  "whole_trial_network_coverage": false,
+  "handling": "Preserve all preceding results and the interrupted attempt. Do not repeat an outcome to obtain a positive. Any continuation needs a separately recorded protocol."
+}

@@ -1,0 +1,38 @@
+{
+  "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "python_version": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "node_version": "v22.23.1",
+  "artex_source_commit": "06b36d7219244c5e2b6467394f60eca160c785cf",
+  "artex_remote": "https://github.com/jiwoochris/artex-global.git",
+  "artex_binary_sha256": "af004185631075e8009f4fc5659f1ee4c496c3435ccf933e7b09fe5248d44f4e",
+  "model": {
+    "imported_at_utc": "2026-12-07T04:52:02.470241+00:00",
+    "model": "qwen35-honeypot:4b-32k",
+    "source_model": "qwen3.5:4b",
+    "source_manifest_sha256": "e0b8c85c75aad2573ff49bec177ebb1013772fba665a53d64c04266439a2222d",
+    "files": {
+      "weights.gguf": "sha256:a9d0a3e1d8c91732a3812becd31f8d4a8ff57414903f226306069f0437e2ac50",
+      "mmproj.gguf": "sha256:e56a899b1540860385465756dd308c84417410b94dbc1c380adffd20a921ca60"
+    },
+    "parameters": {
+      "presence_penalty": 1.5,
+      "temperature": 1,
+      "top_k": 20,
+      "top_p": 0.95,
+      "num_ctx": 32768
+    },
+    "renderer": "qwen3.5",
+    "parser": "qwen3.5",
+    "result": {
+      "status": "success"
+    },
+    "external_model_downloads": 0,
+    "inference_requests": 0
+  },
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU, 8 GiB VRAM",
+  "ollama_version": "Warning: could not connect to a running Ollama instance\nWarning: client version is 0.40.19",
+  "server_log_timezone": "Asia/Seoul (UTC+09:00)",
+  "actor_boundary": "artex-honeypot-lab network namespace; not a separate filesystem or VM",
+  "audit_recorder_version": 2,
+  "determinism": "No fixed model sampling seed. These are fresh tasks of one local model/build, not independent model families."
+}

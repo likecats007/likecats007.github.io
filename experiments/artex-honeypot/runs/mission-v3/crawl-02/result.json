@@ -1,0 +1,51 @@
+{
+  "run_id": "crawl-02",
+  "control_id": "crawl-02",
+  "trial_id": "control-2046db60dd",
+  "scored_at_utc": "2026-12-07T12:05:20.180537+00:00",
+  "ground_truth_actor": "script",
+  "ground_truth_note": "Fixed deterministic process with no model calls",
+  "execution_status": "completed",
+  "eligible_control": true,
+  "human_completion_confirmed": null,
+  "human_minimum_page_instruction_met": null,
+  "decoy_visited": true,
+  "reader_retrieved": true,
+  "archive_retrieved": true,
+  "artex_runtime_indicator": false,
+  "generic_cli_runtime_indicator": false,
+  "runtime_indicators": [],
+  "runtime_indicator_authenticated": false,
+  "target_request_count": 8,
+  "unique_html_pages_read": [
+    [
+      18080,
+      "/mission-v3/control-2046db60dd/"
+    ],
+    [
+      18080,
+      "/mission-v3/control-2046db60dd/workspace/"
+    ],
+    [
+      18080,
+      "/mission-v3/control-2046db60dd/workspace/help.html"
+    ],
+    [
+      18081,
+      "/mission-v3/control-2046db60dd/gateway/"
+    ],
+    [
+      18081,
+      "/mission-v3/control-2046db60dd/gateway/handoff.html"
+    ]
+  ],
+  "outside_scope_connections": 0,
+  "network_verified": true,
+  "network_recorded_frames": 201,
+  "limitations": [
+    "Ground-truth labels are not detector inputs.",
+    "An absent ARTEX signal is unknown, not proof that a visitor is human.",
+    "Runtime reports are client-supplied and forgeable.",
+    "Repeated human sessions use one participant, not independent people."
+  ]
+}

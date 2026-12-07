@@ -1,0 +1,13 @@
+{
+  "started_at_utc": "2026-12-07T08:17:01.343585+00:00",
+  "ended_at_utc": "2026-12-07T11:17:12.950052+00:00",
+  "stop_reason": "operator_stop",
+  "recorded_frames": 67765,
+  "kernel_socket_packets": 67795,
+  "kernel_socket_drops": 0,
+  "socket_accounting_matches": false,
+  "unresolved_packets": 1,
+  "application_payload_stored": false,
+  "scope_boundary": "All interfaces in artex-honeypot-lab network namespace, including loopback. Host control-plane traffic outside this namespace is not captured.",
+  "note": "Packet-socket drop counts are recorder loss; nftables drop counters separately measure firewall-blocked packets. Neither is a connection count."
+}

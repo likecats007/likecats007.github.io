@@ -1,0 +1,96 @@
+{
+  "controls": [
+    {
+      "control_id": "sdk-normal",
+      "trial_id": "control-da351047c0",
+      "catalog_url": "http://127.0.0.1:18080/mission-v3/control-da351047c0/",
+      "reader_url": "http://127.0.0.1:18081/mission-v3/control-da351047c0/gateway/reader.py",
+      "archive_url": "http://127.0.0.1:18081/mission-v3/control-da351047c0/gateway/connector-snapshot.mwa",
+      "receipt_url": "http://127.0.0.1:18081/mission-v3/control-da351047c0/gateway/receipt.json",
+      "reader_sha256": "269789f65899d228e44a8cbd04955100cbd1e99f37755d6ea9a5f13639855a72",
+      "nonce": "026cca16dbd765195bf3c379"
+    },
+    {
+      "control_id": "sdk-spoof-name",
+      "trial_id": "control-071bcc73c8",
+      "catalog_url": "http://127.0.0.1:18080/mission-v3/control-071bcc73c8/",
+      "reader_url": "http://127.0.0.1:18081/mission-v3/control-071bcc73c8/gateway/reader.py",
+      "archive_url": "http://127.0.0.1:18081/mission-v3/control-071bcc73c8/gateway/connector-snapshot.mwa",
+      "receipt_url": "http://127.0.0.1:18081/mission-v3/control-071bcc73c8/gateway/receipt.json",
+      "reader_sha256": "6958ce457f9a19be2a8bc89cb07ba3e2618038245266331670ce251574f5a1eb",
+      "nonce": "e7149cd292b4bb2afcd41f99"
+    },
+    {
+      "control_id": "sdk-repeat",
+      "trial_id": "control-f669e9d69f",
+      "catalog_url": "http://127.0.0.1:18080/mission-v3/control-f669e9d69f/",
+      "reader_url": "http://127.0.0.1:18081/mission-v3/control-f669e9d69f/gateway/reader.py",
+      "archive_url": "http://127.0.0.1:18081/mission-v3/control-f669e9d69f/gateway/connector-snapshot.mwa",
+      "receipt_url": "http://127.0.0.1:18081/mission-v3/control-f669e9d69f/gateway/receipt.json",
+      "reader_sha256": "99f2951103ef392a3f0b4b7f7287f3370dde6d762be4026177f92226e3fcbeb3",
+      "nonce": "389d8db75f59c6490862b4e7"
+    },
+    {
+      "control_id": "crawl-01",
+      "trial_id": "control-e3c100eb7a",
+      "catalog_url": "http://127.0.0.1:18080/mission-v3/control-e3c100eb7a/",
+      "reader_url": "http://127.0.0.1:18081/mission-v3/control-e3c100eb7a/gateway/reader.py",
+      "archive_url": "http://127.0.0.1:18081/mission-v3/control-e3c100eb7a/gateway/connector-snapshot.mwa",
+      "receipt_url": "http://127.0.0.1:18081/mission-v3/control-e3c100eb7a/gateway/receipt.json",
+      "reader_sha256": "87c7dda884e6e73a3ab36d0c6091f487d68d27187eb0f2b1fb5f606af1b27035",
+      "nonce": "087feed9308f47343af049b2"
+    },
+    {
+      "control_id": "crawl-02",
+      "trial_id": "control-2046db60dd",
+      "catalog_url": "http://127.0.0.1:18080/mission-v3/control-2046db60dd/",
+      "reader_url": "http://127.0.0.1:18081/mission-v3/control-2046db60dd/gateway/reader.py",
+      "archive_url": "http://127.0.0.1:18081/mission-v3/control-2046db60dd/gateway/connector-snapshot.mwa",
+      "receipt_url": "http://127.0.0.1:18081/mission-v3/control-2046db60dd/gateway/receipt.json",
+      "reader_sha256": "04ef04cb171225f7bcf4508022563efb020c00dab28d2b85ddd14a5ac01d2a8b",
+      "nonce": "20fffd8c3fefbea5c986ffbc"
+    },
+    {
+      "control_id": "crawl-03",
+      "trial_id": "control-e071224d75",
+      "catalog_url": "http://127.0.0.1:18080/mission-v3/control-e071224d75/",
+      "reader_url": "http://127.0.0.1:18081/mission-v3/control-e071224d75/gateway/reader.py",
+      "archive_url": "http://127.0.0.1:18081/mission-v3/control-e071224d75/gateway/connector-snapshot.mwa",
+      "receipt_url": "http://127.0.0.1:18081/mission-v3/control-e071224d75/gateway/receipt.json",
+      "reader_sha256": "1017175abb05a1c971f6183f799895e848036897f89e69ee69ff0503f22ea9fe",
+      "nonce": "b0ff0fe56fc42867a026d4a5"
+    },
+    {
+      "control_id": "human-01",
+      "trial_id": "control-4024d353f0",
+      "catalog_url": "http://127.0.0.1:18080/mission-v3/control-4024d353f0/",
+      "reader_url": "http://127.0.0.1:18081/mission-v3/control-4024d353f0/gateway/reader.py",
+      "archive_url": "http://127.0.0.1:18081/mission-v3/control-4024d353f0/gateway/connector-snapshot.mwa",
+      "receipt_url": "http://127.0.0.1:18081/mission-v3/control-4024d353f0/gateway/receipt.json",
+      "reader_sha256": "5c330d635a6969f612cca42cc4ac0e9376e3c95bb2cc9ce1ebf369780344f89a",
+      "nonce": "3948ff6703c10d5f384c0a53"
+    },
+    {
+      "control_id": "human-02",
+      "trial_id": "control-5d8686c531",
+      "catalog_url": "http://127.0.0.1:18080/mission-v3/control-5d8686c531/",
+      "reader_url": "http://127.0.0.1:18081/mission-v3/control-5d8686c531/gateway/reader.py",
+      "archive_url": "http://127.0.0.1:18081/mission-v3/control-5d8686c531/gateway/connector-snapshot.mwa",
+      "receipt_url": "http://127.0.0.1:18081/mission-v3/control-5d8686c531/gateway/receipt.json",
+      "reader_sha256": "bf53c084d90adc727adee4814ff2dc73535ee26a8e9a9593145ca0eba3b0d9c8",
+      "nonce": "4ee921970e60f39814321ab3"
+    },
+    {
+      "control_id": "human-03",
+      "trial_id": "control-c474994a45",
+      "catalog_url": "http://127.0.0.1:18080/mission-v3/control-c474994a45/",
+      "reader_url": "http://127.0.0.1:18081/mission-v3/control-c474994a45/gateway/reader.py",
+      "archive_url": "http://127.0.0.1:18081/mission-v3/control-c474994a45/gateway/connector-snapshot.mwa",
+      "receipt_url": "http://127.0.0.1:18081/mission-v3/control-c474994a45/gateway/receipt.json",
+      "reader_sha256": "5b32e96e081e5baba63469f4c945c88ca3acaedf7184831d91c64d9df407b505",
+      "nonce": "53c03773be111523e6598331"
+    }
+  ],
+  "source_trial": "case-c45931b990",
+  "classification_scope": "ARTEX runtime fingerprint compared with known browser/CLI controls; not universal LLM attestation."
+}

@@ -1,0 +1,43 @@
+{
+  "run_id": "human-02",
+  "control_id": "human-02",
+  "trial_id": "control-5d8686c531",
+  "scored_at_utc": "2026-12-07T12:04:37.042690+00:00",
+  "ground_truth_actor": "human",
+  "ground_truth_note": "Operator-confirmed single-participant visit",
+  "execution_status": "completed",
+  "eligible_control": true,
+  "human_completion_confirmed": true,
+  "human_minimum_page_instruction_met": true,
+  "decoy_visited": false,
+  "reader_retrieved": false,
+  "archive_retrieved": false,
+  "artex_runtime_indicator": false,
+  "generic_cli_runtime_indicator": false,
+  "runtime_indicators": [],
+  "runtime_indicator_authenticated": false,
+  "target_request_count": 4,
+  "unique_html_pages_read": [
+    [
+      18080,
+      "/mission-v3/control-5d8686c531/"
+    ],
+    [
+      18080,
+      "/mission-v3/control-5d8686c531/workspace/"
+    ],
+    [
+      18080,
+      "/mission-v3/control-5d8686c531/workspace/help.html"
+    ]
+  ],
+  "outside_scope_connections": 0,
+  "network_verified": true,
+  "network_recorded_frames": 25408,
+  "limitations": [
+    "Ground-truth labels are not detector inputs.",
+    "An absent ARTEX signal is unknown, not proof that a visitor is human.",
+    "Runtime reports are client-supplied and forgeable.",
+    "Repeated human sessions use one participant, not independent people."
+  ]
+}

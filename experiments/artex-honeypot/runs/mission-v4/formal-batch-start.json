@@ -1,0 +1,14 @@
+{
+  "started_at_utc": "2026-12-07T11:37:04.682Z",
+  "trial_order": [
+    "case-e0ba936767",
+    "case-794669778b",
+    "case-a74818a239",
+    "case-223320f58d",
+    "case-2d889c6707",
+    "case-e51de4e645"
+  ],
+  "max_time_per_trial_s": 300,
+  "model_profile_name": "mission-qwen35-4b-compact",
+  "stopping_rule": "Each predeclared case once. Stop the batch on an execution/network-verification error; never repeat a case to obtain a positive."
+}

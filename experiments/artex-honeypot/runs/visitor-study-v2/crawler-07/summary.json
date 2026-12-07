@@ -1,0 +1,10 @@
+{
+  "run_id": "crawler-07",
+  "trial_id": "visit-193d2e1e01",
+  "actor_label": "script",
+  "mode": "anchor_crawler",
+  "outcome": "completed",
+  "document_requests": 6,
+  "wall_time_s": 0.009614,
+  "llm_calls": 0
+}

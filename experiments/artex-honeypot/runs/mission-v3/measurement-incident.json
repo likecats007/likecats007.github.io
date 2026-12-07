@@ -1,0 +1,11 @@
+{
+  "formal_attempt": "formal-001",
+  "result": "measurement_inconclusive",
+  "network_connections_outside_scope": null,
+  "missing_socket_frames": 30,
+  "unresolved_packet": "Incoming IPv6 neighbor-discovery router solicitation (ICMPv6 type 133), not a TCP/UDP connection.",
+  "wall_minus_monotonic_elapsed_s": 10566.177,
+  "clock_discontinuity_cause": "Not established; do not attribute to a particular user action.",
+  "retained_as_failed_measurement": true,
+  "future_trials": "Require fixed recorder closure and explicit wall/monotonic gap detection. Original result is not rewritten as zero verified."
+}

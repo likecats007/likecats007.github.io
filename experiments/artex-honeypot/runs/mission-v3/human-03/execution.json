@@ -1,0 +1,8 @@
+{
+  "opened": true,
+  "control_id": "human-03",
+  "url": "http://127.0.0.1:18080/mission-v3/control-c474994a45/",
+  "namespace_inode": 4026532288,
+  "pid": 28929,
+  "note": "Disposable browser inside the measured namespace. No authenticated operator browser profile is used."
+}

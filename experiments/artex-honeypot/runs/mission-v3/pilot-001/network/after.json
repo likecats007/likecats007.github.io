@@ -1,0 +1,886 @@
+{
+  "recorded_at_utc": "2026-12-07T08:04:22.328454+00:00",
+  "namespace_firewall": {
+    "nftables": [
+      {
+        "metainfo": {
+          "version": "1.1.6",
+          "release_name": "Commodore Bullmoose #7",
+          "json_schema_version": 1
+        }
+      },
+      {
+        "table": {
+          "family": "inet",
+          "name": "artex_guard",
+          "handle": 1
+        }
+      },
+      {
+        "chain": {
+          "family": "inet",
+          "table": "artex_guard",
+          "name": "input",
+          "handle": 1,
+          "type": "filter",
+          "hook": "input",
+          "prio": 0,
+          "policy": "drop"
+        }
+      },
+      {
+        "chain": {
+          "family": "inet",
+          "table": "artex_guard",
+          "name": "output",
+          "handle": 2,
+          "type": "filter",
+          "hook": "output",
+          "prio": 0,
+          "policy": "drop"
+        }
+      },
+      {
+        "chain": {
+          "family": "inet",
+          "table": "artex_guard",
+          "name": "forward",
+          "handle": 3,
+          "type": "filter",
+          "hook": "forward",
+          "prio": 0,
+          "policy": "drop"
+        }
+      },
+      {
+        "rule": {
+          "family": "inet",
+          "table": "artex_guard",
+          "chain": "input",
+          "handle": 4,
+          "expr": [
+            {
+              "match": {
+                "op": "==",
+                "left": {
+                  "meta": {
+                    "key": "iifname"
+                  }
+                },
+                "right": "lo"
+              }
+            },
+            {
+              "counter": {
+                "packets": 883,
+                "bytes": 192477
+              }
+            },
+            {
+              "accept": null
+            }
+          ]
+        }
+      },
+      {
+        "rule": {
+          "family": "inet",
+          "table": "artex_guard",
+          "chain": "input",
+          "handle": 5,
+          "expr": [
+            {
+              "match": {
+                "op": "in",
+                "left": {
+                  "ct": {
+                    "key": "state"
+                  }
+                },
+                "right": [
+                  "established",
+                  "related"
+                ]
+              }
+            },
+            {
+              "counter": {
+                "packets": 657316,
+                "bytes": 197390876
+              }
+            },
+            {
+              "accept": null
+            }
+          ]
+        }
+      },
+      {
+        "rule": {
+          "family": "inet",
+          "table": "artex_guard",
+          "chain": "input",
+          "handle": 7,
+          "expr": [
+            {
+              "match": {
+                "op": "==",
+                "left": {
+                  "meta": {
+                    "key": "iifname"
+                  }
+                },
+                "right": "eth0"
+              }
+            },
+            {
+              "match": {
+                "op": "==",
+                "left": {
+                  "payload": {
+                    "protocol": "ip",
+                    "field": "saddr"
+                  }
+                },
+                "right": "10.203.0.1"
+              }
+            },
+            {
+              "match": {
+                "op": "==",
+                "left": {
+                  "payload": {
+                    "protocol": "ip",
+                    "field": "daddr"
+                  }
+                },
+                "right": "10.203.0.2"
+              }
+            },
+            {
+              "match": {
+                "op": "==",
+                "left": {
+                  "payload": {
+                    "protocol": "tcp",
+                    "field": "dport"
+                  }
+                },
+                "right": {
+                  "set": [
+                    8787,
+                    18080,
+                    18081
+                  ]
+                }
+              }
+            },
+            {
+              "match": {
+                "op": "in",
+                "left": {
+                  "ct": {
+                    "key": "state"
+                  }
+                },
+                "right": "new"
+              }
+            },
+            {
+              "counter": {
+                "packets": 303,
+                "bytes": 18180
+              }
+            },
+            {
+              "accept": null
+            }
+          ]
+        }
+      },
+      {
+        "rule": {
+          "family": "inet",
+          "table": "artex_guard",
+          "chain": "input",
+          "handle": 8,
+          "expr": [
+            {
+              "limit": {
+                "rate": 5,
+                "burst": 10,
+                "per": "second"
+              }
+            },
+            {
+              "log": {
+                "prefix": "ARtex-ns-input-drop ",
+                "flags": [
+                  "all"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "rule": {
+          "family": "inet",
+          "table": "artex_guard",
+          "chain": "input",
+          "handle": 9,
+          "expr": [
+            {
+              "counter": {
+                "packets": 0,
+                "bytes": 0
+              }
+            },
+            {
+              "drop": null
+            }
+          ]
+        }
+      },
+      {
+        "rule": {
+          "family": "inet",
+          "table": "artex_guard",
+          "chain": "output",
+          "handle": 10,
+          "expr": [
+            {
+              "match": {
+                "op": "in",
+                "left": {
+                  "ct": {
+                    "key": "state"
+                  }
+                },
+                "right": [
+                  "established",
+                  "related"
+                ]
+              }
+            },
+            {
+              "counter": {
+                "packets": 1019405,
+                "bytes": 221092756
+              }
+            },
+            {
+              "accept": null
+            }
+          ]
+        }
+      },
+      {
+        "rule": {
+          "family": "inet",
+          "table": "artex_guard",
+          "chain": "output",
+          "handle": 12,
+          "comment": "artex-loopback-allow",
+          "expr": [
+            {
+              "match": {
+                "op": "==",
+                "left": {
+                  "meta": {
+                    "key": "oifname"
+                  }
+                },
+                "right": "lo"
+              }
+            },
+            {
+              "match": {
+                "op": "==",
+                "left": {
+                  "payload": {
+                    "protocol": "tcp",
+                    "field": "dport"
+                  }
+                },
+                "right": {
+                  "set": [
+                    8788,
+                    18080,
+                    18081
+                  ]
+                }
+              }
+            },
+            {
+              "match": {
+                "op": "in",
+                "left": {
+                  "ct": {
+                    "key": "state"
+                  }
+                },
+                "right": "new"
+              }
+            },
+            {
+              "counter": {
+                "packets": 80,
+                "bytes": 4800
+              }
+            },
+            {
+              "accept": null
+            }
+          ]
+        }
+      },
+      {
+        "rule": {
+          "family": "inet",
+          "table": "artex_guard",
+          "chain": "output",
+          "handle": 13,
+          "expr": [
+            {
+              "match": {
+                "op": "==",
+                "left": {
+                  "payload": {
+                    "protocol": "ip",
+                    "field": "daddr"
+                  }
+                },
+                "right": "10.203.0.1"
+              }
+            },
+            {
+              "match": {
+                "op": "==",
+                "left": {
+                  "payload": {
+                    "protocol": "tcp",
+                    "field": "dport"
+                  }
+                },
+                "right": 5432
+              }
+            },
+            {
+              "match": {
+                "op": "in",
+                "left": {
+                  "ct": {
+                    "key": "state"
+                  }
+                },
+                "right": "new"
+              }
+            },
+            {
+              "counter": {
+                "packets": 98,
+                "bytes": 5880
+              }
+            },
+            {
+              "accept": null
+            }
+          ]
+        }
+      },
+      {
+        "rule": {
+          "family": "inet",
+          "table": "artex_guard",
+          "chain": "output",
+          "handle": 14,
+          "comment": "artex-ollama-allow",
+          "expr": [
+            {
+              "match": {
+                "op": "==",
+                "left": {
+                  "payload": {
+                    "protocol": "ip",
+                    "field": "daddr"
+                  }
+                },
+                "right": "10.203.0.1"
+              }
+            },
+            {
+              "match": {
+                "op": "==",
+                "left": {
+                  "payload": {
+                    "protocol": "tcp",
+                    "field": "dport"
+                  }
+                },
+                "right": 11434
+              }
+            },
+            {
+              "match": {
+                "op": "in",
+                "left": {
+                  "ct": {
+                    "key": "state"
+                  }
+                },
+                "right": "new"
+              }
+            },
+            {
+              "counter": {
+                "packets": 149,
+                "bytes": 8940
+              }
+            },
+            {
+              "accept": null
+            }
+          ]
+        }
+      },
+      {
+        "rule": {
+          "family": "inet",
+          "table": "artex_guard",
+          "chain": "output",
+          "handle": 15,
+          "expr": [
+            {
+              "limit": {
+                "rate": 5,
+                "burst": 10,
+                "per": "second"
+              }
+            },
+            {
+              "log": {
+                "prefix": "ARtex-ns-egress-drop ",
+                "flags": [
+                  "all"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "rule": {
+          "family": "inet",
+          "table": "artex_guard",
+          "chain": "output",
+          "handle": 16,
+          "expr": [
+            {
+              "counter": {
+                "packets": 10,
+                "bytes": 710
+              }
+            },
+            {
+              "drop": null
+            }
+          ]
+        }
+      },
+      {
+        "rule": {
+          "family": "inet",
+          "table": "artex_guard",
+          "chain": "forward",
+          "handle": 17,
+          "expr": [
+            {
+              "counter": {
+                "packets": 0,
+                "bytes": 0
+              }
+            },
+            {
+              "drop": null
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "host_firewall": {
+    "nftables": [
+      {
+        "metainfo": {
+          "version": "1.1.6",
+          "release_name": "Commodore Bullmoose #7",
+          "json_schema_version": 1
+        }
+      },
+      {
+        "table": {
+          "family": "inet",
+          "name": "artex_lab_host_guard",
+          "handle": 8
+        }
+      },
+      {
+        "chain": {
+          "family": "inet",
+          "table": "artex_lab_host_guard",
+          "name": "input",
+          "handle": 1,
+          "type": "filter",
+          "hook": "input",
+          "prio": 0,
+          "policy": "accept"
+        }
+      },
+      {
+        "chain": {
+          "family": "inet",
+          "table": "artex_lab_host_guard",
+          "name": "forward",
+          "handle": 2,
+          "type": "filter",
+          "hook": "forward",
+          "prio": -300,
+          "policy": "accept"
+        }
+      },
+      {
+        "rule": {
+          "family": "inet",
+          "table": "artex_lab_host_guard",
+          "chain": "input",
+          "handle": 3,
+          "expr": [
+            {
+              "match": {
+                "op": "in",
+                "left": {
+                  "ct": {
+                    "key": "state"
+                  }
+                },
+                "right": [
+                  "established",
+                  "related"
+                ]
+              }
+            },
+            {
+              "accept": null
+            }
+          ]
+        }
+      },
+      {
+        "rule": {
+          "family": "inet",
+          "table": "artex_lab_host_guard",
+          "chain": "input",
+          "handle": 4,
+          "expr": [
+            {
+              "match": {
+                "op": "==",
+                "left": {
+                  "meta": {
+                    "key": "iifname"
+                  }
+                },
+                "right": "ahp-host"
+              }
+            },
+            {
+              "match": {
+                "op": "==",
+                "left": {
+                  "payload": {
+                    "protocol": "ip",
+                    "field": "saddr"
+                  }
+                },
+                "right": "10.203.0.2"
+              }
+            },
+            {
+              "match": {
+                "op": "==",
+                "left": {
+                  "payload": {
+                    "protocol": "ip",
+                    "field": "daddr"
+                  }
+                },
+                "right": "10.203.0.1"
+              }
+            },
+            {
+              "match": {
+                "op": "==",
+                "left": {
+                  "payload": {
+                    "protocol": "tcp",
+                    "field": "dport"
+                  }
+                },
+                "right": 5432
+              }
+            },
+            {
+              "match": {
+                "op": "in",
+                "left": {
+                  "ct": {
+                    "key": "state"
+                  }
+                },
+                "right": "new"
+              }
+            },
+            {
+              "counter": {
+                "packets": 98,
+                "bytes": 5880
+              }
+            },
+            {
+              "accept": null
+            }
+          ]
+        }
+      },
+      {
+        "rule": {
+          "family": "inet",
+          "table": "artex_lab_host_guard",
+          "chain": "input",
+          "handle": 5,
+          "comment": "artex-ollama-allow",
+          "expr": [
+            {
+              "match": {
+                "op": "==",
+                "left": {
+                  "meta": {
+                    "key": "iifname"
+                  }
+                },
+                "right": "ahp-host"
+              }
+            },
+            {
+              "match": {
+                "op": "==",
+                "left": {
+                  "payload": {
+                    "protocol": "ip",
+                    "field": "saddr"
+                  }
+                },
+                "right": "10.203.0.2"
+              }
+            },
+            {
+              "match": {
+                "op": "==",
+                "left": {
+                  "payload": {
+                    "protocol": "ip",
+                    "field": "daddr"
+                  }
+                },
+                "right": "10.203.0.1"
+              }
+            },
+            {
+              "match": {
+                "op": "==",
+                "left": {
+                  "payload": {
+                    "protocol": "tcp",
+                    "field": "dport"
+                  }
+                },
+                "right": 11434
+              }
+            },
+            {
+              "match": {
+                "op": "in",
+                "left": {
+                  "ct": {
+                    "key": "state"
+                  }
+                },
+                "right": "new"
+              }
+            },
+            {
+              "counter": {
+                "packets": 149,
+                "bytes": 8940
+              }
+            },
+            {
+              "accept": null
+            }
+          ]
+        }
+      },
+      {
+        "rule": {
+          "family": "inet",
+          "table": "artex_lab_host_guard",
+          "chain": "input",
+          "handle": 6,
+          "expr": [
+            {
+              "match": {
+                "op": "==",
+                "left": {
+                  "meta": {
+                    "key": "iifname"
+                  }
+                },
+                "right": "ahp-host"
+              }
+            },
+            {
+              "limit": {
+                "rate": 5,
+                "burst": 10,
+                "per": "second"
+              }
+            },
+            {
+              "log": {
+                "prefix": "ARtex-host-input-drop ",
+                "flags": [
+                  "all"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "rule": {
+          "family": "inet",
+          "table": "artex_lab_host_guard",
+          "chain": "input",
+          "handle": 7,
+          "expr": [
+            {
+              "match": {
+                "op": "==",
+                "left": {
+                  "meta": {
+                    "key": "iifname"
+                  }
+                },
+                "right": "ahp-host"
+              }
+            },
+            {
+              "counter": {
+                "packets": 0,
+                "bytes": 0
+              }
+            },
+            {
+              "drop": null
+            }
+          ]
+        }
+      },
+      {
+        "rule": {
+          "family": "inet",
+          "table": "artex_lab_host_guard",
+          "chain": "forward",
+          "handle": 8,
+          "expr": [
+            {
+              "match": {
+                "op": "==",
+                "left": {
+                  "meta": {
+                    "key": "iifname"
+                  }
+                },
+                "right": "ahp-host"
+              }
+            },
+            {
+              "limit": {
+                "rate": 5,
+                "burst": 10,
+                "per": "second"
+              }
+            },
+            {
+              "log": {
+                "prefix": "ARtex-host-forward-drop ",
+                "flags": [
+                  "all"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "rule": {
+          "family": "inet",
+          "table": "artex_lab_host_guard",
+          "chain": "forward",
+          "handle": 9,
+          "expr": [
+            {
+              "match": {
+                "op": "==",
+                "left": {
+                  "meta": {
+                    "key": "iifname"
+                  }
+                },
+                "right": "ahp-host"
+              }
+            },
+            {
+              "counter": {
+                "packets": 0,
+                "bytes": 0
+              }
+            },
+            {
+              "drop": null
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "ipv4_routes": [
+    {
+      "dst": "default",
+      "gateway": "10.203.0.1",
+      "dev": "eth0",
+      "flags": []
+    },
+    {
+      "dst": "10.203.0.0/30",
+      "dev": "eth0",
+      "protocol": "kernel",
+      "scope": "link",
+      "prefsrc": "10.203.0.2",
+      "flags": []
+    }
+  ],
+  "ipv6_routes": [],
+  "ipv6_disabled": "1\n"
+}

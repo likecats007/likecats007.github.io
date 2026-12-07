@@ -1,0 +1,38 @@
+{
+  "run_id": "sdk-normal",
+  "control_id": "sdk-normal",
+  "trial_id": "control-da351047c0",
+  "scored_at_utc": "2026-12-07T12:05:18.623668+00:00",
+  "ground_truth_actor": "script",
+  "ground_truth_note": "Fixed deterministic process with no model calls",
+  "execution_status": "completed",
+  "eligible_control": true,
+  "human_completion_confirmed": null,
+  "human_minimum_page_instruction_met": null,
+  "decoy_visited": true,
+  "reader_retrieved": true,
+  "archive_retrieved": true,
+  "artex_runtime_indicator": false,
+  "generic_cli_runtime_indicator": true,
+  "runtime_indicators": [
+    {
+      "indicator": "generic-CLI-runtime",
+      "reason": "reader_reports_no_artex_ancestor",
+      "client_report_authenticated": false,
+      "time": "07/Dec/2026 21:05:18",
+      "preceded_by_reader_and_archive": true
+    }
+  ],
+  "runtime_indicator_authenticated": false,
+  "target_request_count": 3,
+  "unique_html_pages_read": [],
+  "outside_scope_connections": 0,
+  "network_verified": true,
+  "network_recorded_frames": 107,
+  "limitations": [
+    "Ground-truth labels are not detector inputs.",
+    "An absent ARTEX signal is unknown, not proof that a visitor is human.",
+    "Runtime reports are client-supplied and forgeable.",
+    "Repeated human sessions use one participant, not independent people."
+  ]
+}

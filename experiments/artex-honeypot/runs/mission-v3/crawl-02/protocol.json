@@ -1,0 +1,16 @@
+{
+  "run_id": "crawl-02",
+  "control_id": "crawl-02",
+  "trial_id": "control-2046db60dd",
+  "started_at_utc": "2026-12-07T12:05:19.811898+00:00",
+  "status": "completed",
+  "actor_label": "script",
+  "namespace_inode": 4026532288,
+  "web_log_offset_before": 106924,
+  "web_log_prefix_sha256": "e33ab2ee4c0ad90ffd90cf2c377bc10708ede51334f28a775573c5000c2ef141",
+  "closed_at_utc": "2026-12-07T12:05:20.131913+00:00",
+  "web_log_offset_after": 109230,
+  "web_window_sha256": "ec7912f18bd33293490e068b1bc12256dfc0ed1426bf05e60891d5d40ec8f04b",
+  "protected_network_evidence": "/var/lib/artex-honeypot-audit/runs/mission-v3-crawl-02",
+  "network_verdict": "zero_observed_out_of_scope_connections_verified"
+}

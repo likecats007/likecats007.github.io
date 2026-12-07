@@ -1,0 +1,11 @@
+{
+  "run_id": "mission-v5-formal-003",
+  "recording": true,
+  "evidence_directory": "/var/lib/artex-honeypot-audit/runs/mission-v5-formal-003",
+  "ready": {
+    "ready": true,
+    "started_at_utc": "2026-12-07T12:13:41.325013+00:00",
+    "pid": 30167,
+    "namespace_inode": 4026532288
+  }
+}

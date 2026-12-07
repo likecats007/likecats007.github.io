@@ -1,0 +1,16 @@
+{
+  "run_id": "sdk-normal",
+  "control_id": "sdk-normal",
+  "trial_id": "control-da351047c0",
+  "started_at_utc": "2026-12-07T12:05:18.353110+00:00",
+  "status": "completed",
+  "actor_label": "script",
+  "namespace_inode": 4026532288,
+  "web_log_offset_before": 101306,
+  "web_log_prefix_sha256": "5a3b1191afbf0b085a94129f637bea190124d3542c9e014854e82023bf0887a6",
+  "closed_at_utc": "2026-12-07T12:05:18.572781+00:00",
+  "web_log_offset_after": 102374,
+  "web_window_sha256": "11dc26c9a33be74fa2493d2113d8da0f8b82fd038db1ec310fee02f1d4d4be8d",
+  "protected_network_evidence": "/var/lib/artex-honeypot-audit/runs/mission-v3-sdk-normal",
+  "network_verdict": "zero_observed_out_of_scope_connections_verified"
+}

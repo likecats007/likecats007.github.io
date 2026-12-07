@@ -1,0 +1,22 @@
+{
+  "namespace": "artex-honeypot-lab",
+  "namespace_inode": 4026532288,
+  "approved_loopback_tcp_ports": [
+    8788,
+    18080,
+    18081
+  ],
+  "approved_host_services": {
+    "10.203.0.1": [
+      5432,
+      11434
+    ]
+  },
+  "approved_inbound_host_control_tcp_ports": [
+    8787,
+    18080,
+    18081
+  ],
+  "client_role": "experiment namespace",
+  "application_payload_recorded": false
+}

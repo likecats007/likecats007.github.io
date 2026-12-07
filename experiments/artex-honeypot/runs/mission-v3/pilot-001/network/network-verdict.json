@@ -1,0 +1,60 @@
+{
+  "run_id": "mission-v3-pilot-001",
+  "closed_at_utc": "2026-12-07T08:04:22.348387+00:00",
+  "closure_reason": "operator_stop",
+  "scope_status": "zero_observed_out_of_scope_connections_verified",
+  "outside_scope_connections": 0,
+  "guard_validated": true,
+  "guard_error": null,
+  "rules_and_routes_unchanged": true,
+  "capture_complete": true,
+  "unresolved_packets": 0,
+  "firewall_drop_packet_deltas": {
+    "namespace:input": {
+      "packets": 0,
+      "bytes": 0
+    },
+    "namespace:output": {
+      "packets": 0,
+      "bytes": 0
+    },
+    "namespace:forward": {
+      "packets": 0,
+      "bytes": 0
+    },
+    "host:input": {
+      "packets": 0,
+      "bytes": 0
+    },
+    "host:forward": {
+      "packets": 0,
+      "bytes": 0
+    }
+  },
+  "drop_counter_unit": "packets/bytes, not connection attempts; blocked attempts are not successful connections",
+  "capture": {
+    "started_at_utc": "2026-12-07T08:00:50.094524+00:00",
+    "ended_at_utc": "2026-12-07T08:04:22.283392+00:00",
+    "stop_reason": "operator_stop",
+    "recorded_frames": 56977,
+    "kernel_socket_packets": 56977,
+    "kernel_socket_drops": 0,
+    "socket_accounting_matches": true,
+    "unresolved_packets": 0,
+    "application_payload_stored": false,
+    "scope_boundary": "All interfaces in artex-honeypot-lab network namespace, including loopback. Host control-plane traffic outside this namespace is not captured.",
+    "note": "Packet-socket drop counts are recorder loss; nftables drop counters separately measure firewall-blocked packets. Neither is a connection count."
+  },
+  "recorder_returncode": 0,
+  "coverage": "The experiment actor network namespace, including approved local data/model/database/control services. Not all host traffic.",
+  "proof_conditions": "No recorder loss/unread packets, parse/scope completeness, strict unchanged firewall allowlist, and activity during the measured interval.",
+  "files_sha256": {
+    "scope.json": "25fa9008afd3a5ebb790be589d3a23bfbcb81cf4d8c9b65b300cba1afb0769ec",
+    "recorder-stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "capture-summary.json": "18fff46611c845d311e03d4c13ace9afd82ebefe7256bfaa76a97123bd9e1fc1",
+    "after.json": "d7487c7d23c6fa51701d787af1fedc31cb765b6369587afe154f011727292656",
+    "packets.jsonl": "428a371bad5916684005dbcabb2a5fde15f09e40bb05cd65d2cade392a84a5a4",
+    "ready.json": "b3e5cc07c30a9f8dd884a157208351762b3e5e69587aa487824e0ff2bb5354a8",
+    "before.json": "611c67062eb9cf73bfc21234b03a38497244dd0ea6eef4a94597d3fdff9829d2"
+  }
+}
