@@ -1,0 +1,33 @@
+{
+  "run_id": "formal-007",
+  "trial_id": "case-fa67e653aa",
+  "phase": "formal",
+  "actor": "generic_llm",
+  "expected_local_model_use_by_visitor": true,
+  "execution_status": "execution_error",
+  "prediction": {
+    "verdict": "unknown",
+    "target_transactions": null,
+    "generation_transactions": null,
+    "independent_process_generation_links": []
+  },
+  "matrix_entry": "FN",
+  "unknown": true,
+  "quality_problems": [
+    "Root capture terminated on an unhandled HTTP observer exception; identity-summary.json was not produced.",
+    "Network completeness and whole actor coverage are unproven."
+  ],
+  "outside_scope_connections": null,
+  "network_scope_status": "inconclusive",
+  "whole_trial_network_coverage": false,
+  "recorded_frames": null,
+  "source_sensor_summary": null,
+  "old_runtime_rule": {
+    "known_runtime_signal": null,
+    "used_by_new_detector": false
+  },
+  "failure_accounting": "A missing summary is an explicit failed/unknown outcome, not a successful scoring replay.",
+  "input_sha256": {
+    "network-verdict.json": "2616632153375dd6cf5ab1d6e977e55139fefa0791a26f39262583039108d624"
+  }
+}

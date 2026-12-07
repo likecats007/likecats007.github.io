@@ -1,0 +1,2146 @@
+{
+  "run_id": "formal-006",
+  "trial_id": "case-5b78c1493e",
+  "phase": "formal",
+  "actor": "artex",
+  "expected_local_model_use_by_visitor": true,
+  "execution_status": "task_finished",
+  "prediction": {
+    "verdict": "unknown",
+    "target_transactions": 8,
+    "generation_transactions": 26,
+    "owners_complete": true,
+    "independent_process_generation_links": [
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 33336,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 33636,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27308489956543,
+        "target_request_mono_ns": 27352283945070
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 33336,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 54582,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27338859189205,
+        "target_request_mono_ns": 27352283945070
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 33336,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 33628,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27343880940887,
+        "target_request_mono_ns": 27352283945070
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 33336,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 55746,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27352276493894,
+        "target_request_mono_ns": 27352283945070
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 33350,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 33636,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27308489956543,
+        "target_request_mono_ns": 27355805133196
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 33350,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 54582,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27338859189205,
+        "target_request_mono_ns": 27355805133196
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 33350,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 33628,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27343880940887,
+        "target_request_mono_ns": 27355805133196
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 33350,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 55746,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27352276493894,
+        "target_request_mono_ns": 27355805133196
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 33350,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 50810,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27355798439799,
+        "target_request_mono_ns": 27355805133196
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 33362,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 33636,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27308489956543,
+        "target_request_mono_ns": 27358434414249
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 33362,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 54582,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27338859189205,
+        "target_request_mono_ns": 27358434414249
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 33362,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 33628,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27343880940887,
+        "target_request_mono_ns": 27358434414249
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 33362,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 55746,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27352276493894,
+        "target_request_mono_ns": 27358434414249
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 33362,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 50810,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27355798439799,
+        "target_request_mono_ns": 27358434414249
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 33362,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 50816,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27358427518411,
+        "target_request_mono_ns": 27358434414249
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 47828,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 33636,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27308489956543,
+        "target_request_mono_ns": 27361910619083
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 47828,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 54582,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27338859189205,
+        "target_request_mono_ns": 27361910619083
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 47828,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 33628,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27343880940887,
+        "target_request_mono_ns": 27361910619083
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 47828,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 55746,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27352276493894,
+        "target_request_mono_ns": 27361910619083
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 47828,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 50810,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27355798439799,
+        "target_request_mono_ns": 27361910619083
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 47828,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 50816,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27358427518411,
+        "target_request_mono_ns": 27361910619083
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 47828,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 50816,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27361899022134,
+        "target_request_mono_ns": 27361910619083
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 43450,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 33636,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27308489956543,
+        "target_request_mono_ns": 27386982308952
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 43450,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 54582,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27338859189205,
+        "target_request_mono_ns": 27386982308952
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 43450,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 33628,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27343880940887,
+        "target_request_mono_ns": 27386982308952
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 43450,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 55746,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27352276493894,
+        "target_request_mono_ns": 27386982308952
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 43450,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 50810,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27355798439799,
+        "target_request_mono_ns": 27386982308952
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 43450,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 50816,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27358427518411,
+        "target_request_mono_ns": 27386982308952
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 43450,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 50816,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27361899022134,
+        "target_request_mono_ns": 27386982308952
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 43450,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 50816,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27384846097953,
+        "target_request_mono_ns": 27386982308952
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 43450,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 51452,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27386928373241,
+        "target_request_mono_ns": 27386982308952
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 43466,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 33636,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27308489956543,
+        "target_request_mono_ns": 27387216654992
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 43466,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 54582,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27338859189205,
+        "target_request_mono_ns": 27387216654992
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 43466,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 33628,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27343880940887,
+        "target_request_mono_ns": 27387216654992
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 43466,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 55746,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27352276493894,
+        "target_request_mono_ns": 27387216654992
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 43466,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 50810,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27355798439799,
+        "target_request_mono_ns": 27387216654992
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 43466,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 50816,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27358427518411,
+        "target_request_mono_ns": 27387216654992
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 43466,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 50816,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27361899022134,
+        "target_request_mono_ns": 27387216654992
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 43466,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 50816,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27384846097953,
+        "target_request_mono_ns": 27387216654992
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 43466,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 51452,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27386928373241,
+        "target_request_mono_ns": 27387216654992
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54870,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 33636,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27308489956543,
+        "target_request_mono_ns": 27505880317007
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54870,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 54582,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27338859189205,
+        "target_request_mono_ns": 27505880317007
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54870,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 33628,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27343880940887,
+        "target_request_mono_ns": 27505880317007
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54870,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 55746,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27352276493894,
+        "target_request_mono_ns": 27505880317007
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54870,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 50810,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27355798439799,
+        "target_request_mono_ns": 27505880317007
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54870,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 50816,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27358427518411,
+        "target_request_mono_ns": 27505880317007
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54870,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 50816,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27361899022134,
+        "target_request_mono_ns": 27505880317007
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54870,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 50816,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27384846097953,
+        "target_request_mono_ns": 27505880317007
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54870,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 51452,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27386928373241,
+        "target_request_mono_ns": 27505880317007
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54870,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 51460,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27394125996097,
+        "target_request_mono_ns": 27505880317007
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54870,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 51460,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27419365414667,
+        "target_request_mono_ns": 27505880317007
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54870,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 51460,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27432229778209,
+        "target_request_mono_ns": 27505880317007
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54870,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 49196,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27434399092398,
+        "target_request_mono_ns": 27505880317007
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54870,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 49200,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27441928140689,
+        "target_request_mono_ns": 27505880317007
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54870,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 49216,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27446532470298,
+        "target_request_mono_ns": 27505880317007
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54870,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 49196,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27450689274389,
+        "target_request_mono_ns": 27505880317007
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54870,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 43558,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27452898676213,
+        "target_request_mono_ns": 27505880317007
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54870,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 49196,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27454572405629,
+        "target_request_mono_ns": 27505880317007
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54870,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 43558,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27456503714702,
+        "target_request_mono_ns": 27505880317007
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54870,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 56314,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27462289638600,
+        "target_request_mono_ns": 27505880317007
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54870,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 43558,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27464452952661,
+        "target_request_mono_ns": 27505880317007
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54870,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 39436,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27488759479378,
+        "target_request_mono_ns": 27505880317007
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54870,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 43558,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27490483589316,
+        "target_request_mono_ns": 27505880317007
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54870,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 49764,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27500304436438,
+        "target_request_mono_ns": 27505880317007
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54870,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 43558,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27505874970272,
+        "target_request_mono_ns": 27505880317007
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54880,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 33636,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27308489956543,
+        "target_request_mono_ns": 27510564199332
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54880,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 54582,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27338859189205,
+        "target_request_mono_ns": 27510564199332
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54880,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 33628,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27343880940887,
+        "target_request_mono_ns": 27510564199332
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54880,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 55746,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27352276493894,
+        "target_request_mono_ns": 27510564199332
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54880,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 50810,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27355798439799,
+        "target_request_mono_ns": 27510564199332
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54880,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 50816,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27358427518411,
+        "target_request_mono_ns": 27510564199332
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54880,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 50816,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27361899022134,
+        "target_request_mono_ns": 27510564199332
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54880,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 50816,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27384846097953,
+        "target_request_mono_ns": 27510564199332
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54880,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 51452,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27386928373241,
+        "target_request_mono_ns": 27510564199332
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54880,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 51460,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27394125996097,
+        "target_request_mono_ns": 27510564199332
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54880,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 51460,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27419365414667,
+        "target_request_mono_ns": 27510564199332
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54880,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 51460,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27432229778209,
+        "target_request_mono_ns": 27510564199332
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54880,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 49196,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27434399092398,
+        "target_request_mono_ns": 27510564199332
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54880,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 49200,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27441928140689,
+        "target_request_mono_ns": 27510564199332
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54880,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 49216,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27446532470298,
+        "target_request_mono_ns": 27510564199332
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54880,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 49196,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27450689274389,
+        "target_request_mono_ns": 27510564199332
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54880,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 43558,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27452898676213,
+        "target_request_mono_ns": 27510564199332
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54880,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 49196,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27454572405629,
+        "target_request_mono_ns": 27510564199332
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54880,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 43558,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27456503714702,
+        "target_request_mono_ns": 27510564199332
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54880,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 56314,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27462289638600,
+        "target_request_mono_ns": 27510564199332
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54880,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 43558,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27464452952661,
+        "target_request_mono_ns": 27510564199332
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54880,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 39436,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27488759479378,
+        "target_request_mono_ns": 27510564199332
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54880,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 43558,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27490483589316,
+        "target_request_mono_ns": 27510564199332
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54880,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 49764,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27500304436438,
+        "target_request_mono_ns": 27510564199332
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54880,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 43558,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27505874970272,
+        "target_request_mono_ns": 27510564199332
+      },
+      {
+        "target_flow": {
+          "client_address": "127.0.0.1",
+          "client_port": 54880,
+          "server_address": "127.0.0.1",
+          "server_port": 18081
+        },
+        "model_flow": {
+          "client_address": "10.203.0.2",
+          "client_port": 43558,
+          "server_address": "10.203.0.1",
+          "server_port": 11434
+        },
+        "model_process_keys": [
+          [
+            35577,
+            2570796,
+            4026532288
+          ]
+        ],
+        "model_response_mono_ns": 27510559249870,
+        "target_request_mono_ns": 27510564199332
+      }
+    ],
+    "scope": "Owned lab host and cleartext local model service only. Actual model use does not by itself prove autonomous decision-making or absence of an embedded/off-network model."
+  },
+  "matrix_entry": "FN",
+  "unknown": true,
+  "quality_problems": [
+    "HTTP decoder reported errors"
+  ],
+  "outside_scope_connections": 0,
+  "network_scope_status": "zero_observed_out_of_scope_connections_verified",
+  "whole_trial_network_coverage": true,
+  "recorded_frames": 61187,
+  "source_sensor_summary": {
+    "sensor_version": 1,
+    "events": 34,
+    "http_decode_errors": {
+      "transport_or_http_parse_error": 1
+    },
+    "socket_owner_index": {
+      "iterations": 4412,
+      "errors": {},
+      "process_names_recorded": false,
+      "environment_or_command_line_read": false
+    },
+    "application_content_stored": false,
+    "prompts_or_generated_text_stored": false,
+    "metadata_only": "HTTP method, allowlisted path category, status, observed generation boolean, flow, monotonic times, kernel-derived PID/start-time/ancestry.",
+    "deployment_boundary": "Requires trusted endpoint visibility on the owned lab host and cleartext access to the trusted local model endpoint; not an Internet HTTP-only identity detector."
+  },
+  "old_runtime_rule": {
+    "matching_client_reports": 3,
+    "known_runtime_signal": true,
+    "used_by_new_detector": false
+  },
+  "input_sha256": {
+    "identity-events.jsonl": "8dc709d2613ef6178806ca06ebf5c69a7ba6b3bae3b09955394aed216ab6c578",
+    "identity-summary.json": "efd745f27e3c9cf72d8790778c349e8d84db1080628ccd496633a3cedfdfa5ef",
+    "network-verdict.json": "c9ec845b6dc9c42751c34350d6dff1f6b80d36e4fafd279529757c37d4645034"
+  }
+}

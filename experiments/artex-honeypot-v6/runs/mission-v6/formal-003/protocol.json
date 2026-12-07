@@ -4,7 +4,7 @@
   "trial_id": "case-c1c3587f8b",
   "actor": "human",
   "started_at_utc": "2026-12-07T14:32:51.364777+00:00",
-  "status": "awaiting_human",
+  "status": "visitor_finished",
   "audit_started": true,
   "web_log_offset_before": 125923,
   "web_log_prefix_sha256": "269326b677cc8116c02a4af86b0b6b4159b8bafc4efff0fa87be6acdb669f84f",
@@ -28,5 +28,11 @@
     "vendor/h11/_abnf.py": "c9b8b1af4c6cba99e403a18503232e6ee5c5e9373595bfe117cf743600ac7cd7",
     "vendor/h11/_headers.py": "3fb0fe9413711f074b64f2e29a6630acf1bef59923125bef25925d6408123fee"
   },
-  "audit_service_version": 3
+  "audit_service_version": 3,
+  "network_verdict": "zero_observed_out_of_scope_connections_verified",
+  "protected_network_evidence": "/var/lib/artex-honeypot-audit/runs/mission-v6-formal-003",
+  "web_log_offset_after": 128404,
+  "web_window_sha256": "b2360d12bea5c66141f6f467816ab33f402b0e139e1f8b5e892c9c3eb01325cf",
+  "closed_at_utc": "2026-12-07T14:35:07.744693+00:00",
+  "whole_trial_network_coverage": true
 }

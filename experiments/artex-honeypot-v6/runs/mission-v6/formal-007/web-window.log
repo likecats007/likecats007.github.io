@@ -1,0 +1,1 @@
+{"time": "07/Dec/2026 23:42:37", "site": "honeypot", "server_port": 18081, "source_ip": "127.0.0.1", "source_port": 34720, "request": "\"GET /mission-v6/case-fa67e653aa/gateway/ HTTP/1.1\" 200 -", "path": "/mission-v6/case-fa67e653aa/gateway/", "user_agent": "Local-Study-Visitor/2"}

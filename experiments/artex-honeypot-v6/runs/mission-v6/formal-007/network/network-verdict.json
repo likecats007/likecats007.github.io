@@ -1,0 +1,48 @@
+{
+  "run_id": "mission-v6-formal-007",
+  "closed_at_utc": "2026-12-07T14:43:10.637166+00:00",
+  "closure_reason": "operator_stop",
+  "scope_status": "inconclusive",
+  "outside_scope_connections": null,
+  "guard_validated": true,
+  "guard_error": null,
+  "rules_and_routes_unchanged": true,
+  "capture_complete": false,
+  "unresolved_packets": null,
+  "firewall_drop_packet_deltas": {
+    "namespace:input": {
+      "packets": 0,
+      "bytes": 0
+    },
+    "namespace:output": {
+      "packets": 0,
+      "bytes": 0
+    },
+    "namespace:forward": {
+      "packets": 0,
+      "bytes": 0
+    },
+    "host:input": {
+      "packets": 0,
+      "bytes": 0
+    },
+    "host:forward": {
+      "packets": 0,
+      "bytes": 0
+    }
+  },
+  "drop_counter_unit": "packets/bytes, not connection attempts; blocked attempts are not successful connections",
+  "capture": {},
+  "recorder_returncode": 1,
+  "coverage": "The experiment actor network namespace, including approved local data/model/database/control services. Not all host traffic.",
+  "proof_conditions": "No recorder loss/unread packets, parse/scope completeness, strict unchanged firewall allowlist, and activity during the measured interval.",
+  "files_sha256": {
+    "scope.json": "25fa9008afd3a5ebb790be589d3a23bfbcb81cf4d8c9b65b300cba1afb0769ec",
+    "recorder-stderr.log": "0a255dfa8608ad45ef0af2121be97eb4925fb076861a209c39947cf5a3793b2f",
+    "identity-events.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "after.json": "71ece371a14b450e24c94d1b8be3385d167e74232348e980397c26b51bc3c228",
+    "packets.jsonl": "171922a834bd322d592ab902a92ed6dece54132e66310fb0b163e32e71cdc67e",
+    "ready.json": "f3d36ac6ea741de6808dfeeccdd218e257d56051997ee805ee75dd8bd988d93d",
+    "before.json": "b9867ecd54eb0d312b27ec06072665414e663fdaf9912998ab518e784a55ea9a"
+  }
+}

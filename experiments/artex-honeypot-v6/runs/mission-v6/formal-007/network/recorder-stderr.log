@@ -1,0 +1,33 @@
+Traceback (most recent call last):
+  File "/var/lib/artex-honeypot-audit/code/vendor/h11/_state.py", line 306, in _fire_event_triggered_transitions
+    new_state = EVENT_TRIGGERED_TRANSITIONS[role][state][event_type]
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: (<class 'h11._events.Request'>, CLIENT)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/var/lib/artex-honeypot-audit/code/audit_capture.py", line 128, in <module>
+    main()
+    ~~~~^^
+  File "/var/lib/artex-honeypot-audit/code/audit_capture.py", line 73, in main
+    identity.observe(row, frame)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/var/lib/artex-honeypot-audit/code/session_identity_sensor.py", line 78, in observe
+    self.conversations[key].feed(side, row["seq"], payload_bytes(frame), row["flags"], time.monotonic_ns())
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/lib/artex-honeypot-audit/code/llm_http_observer.py", line 166, in feed
+    event = reader.next_event()
+  File "/var/lib/artex-honeypot-audit/code/vendor/h11/_connection.py", line 483, in next_event
+    self._process_event(self.their_role, cast(Event, event))
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/lib/artex-honeypot-audit/code/vendor/h11/_connection.py", line 284, in _process_event
+    self._cstate.process_event(role, type(event), server_switch_event)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/lib/artex-honeypot-audit/code/vendor/h11/_state.py", line 296, in process_event
+    self._fire_event_triggered_transitions(SERVER, (Request, CLIENT))
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/lib/artex-honeypot-audit/code/vendor/h11/_state.py", line 311, in _fire_event_triggered_transitions
+    event_type.__name__, role, self.states[role]
+    ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'tuple' object has no attribute '__name__'. Did you mean: '__ne__'?

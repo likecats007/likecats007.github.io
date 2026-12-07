@@ -1,0 +1,9 @@
+{
+  "visitor": {
+    "returncode": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"/home/seongmin/artex-honeypot-lab/isolation/identity_visitor.py\", line 105, in <module>\n    if __name__==\"__main__\":main()\n                            ~~~~^^\n  File \"/home/seongmin/artex-honeypot-lab/isolation/identity_visitor.py\", line 100, in main\n    elif item[\"actor\"]==\"generic_llm\":output=generic(item)\n                                             ~~~~~~~^^^^^^\n  File \"/home/seongmin/artex-honeypot-lab/isolation/identity_visitor.py\", line 70, in generic\n    if not source_seen:raise ValueError(\"Reader source has not been inspected\")\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Reader source has not been inspected\n",
+    "time_limited": false
+  },
+  "separate_background_model": null
+}

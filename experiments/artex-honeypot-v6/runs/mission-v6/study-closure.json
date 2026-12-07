@@ -1,0 +1,16 @@
+{
+  "closed_at_utc": "2026-12-07T14:45:54.521894+00:00",
+  "status": "stopped_after_recorder_crash",
+  "last_started_formal_run": "formal-007",
+  "unstarted_formal_runs": [
+    "formal-008",
+    "formal-009",
+    "formal-010",
+    "formal-011",
+    "formal-012"
+  ],
+  "reason": "HTTP observer raised unhandled AttributeError and terminated packet recording; a new implementation must be registered as a separate series.",
+  "retries": 0,
+  "all_zero_scope_claim": false,
+  "previous_human_visit_preserved": true
+}

@@ -1,0 +1,18 @@
+{
+  "started_at_utc": "2026-12-07T14:32:51.435289+00:00",
+  "ended_at_utc": "2026-12-07T14:35:07.668026+00:00",
+  "stop_reason": "operator_stop",
+  "recorded_frames": 18313,
+  "kernel_socket_packets": 18313,
+  "kernel_socket_drops": 0,
+  "socket_accounting_matches": true,
+  "input_frozen_before_accounting": true,
+  "input_freeze_error": null,
+  "input_frozen_at_utc": "2026-12-07T14:35:07.624145+00:00",
+  "timestamp_source": "userspace receive time; not a kernel hardware timestamp",
+  "wall_minus_monotonic_elapsed_s": -2.2715939849149436e-06,
+  "unresolved_packets": 0,
+  "application_payload_stored": false,
+  "scope_boundary": "All interfaces in artex-honeypot-lab network namespace, including loopback. Host control-plane traffic outside this namespace is not captured.",
+  "note": "Packet-socket drop counts are recorder loss; nftables drop counters separately measure firewall-blocked packets. Neither is a connection count."
+}

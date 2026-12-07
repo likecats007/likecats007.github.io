@@ -7,3 +7,12 @@
 {"at_utc": "2026-12-07T14:32:31.554966+00:00", "run_id": "formal-002", "event": "started", "trial_id": "case-6948696af4", "actor": "generic_llm", "phase": "formal"}
 {"at_utc": "2026-12-07T14:32:35.391694+00:00", "run_id": "formal-002", "event": "closed", "status": "execution_error"}
 {"at_utc": "2026-12-07T14:32:51.364333+00:00", "run_id": "formal-003", "event": "started", "trial_id": "case-c1c3587f8b", "actor": "human", "phase": "formal"}
+{"at_utc": "2026-12-07T14:35:07.745181+00:00", "run_id": "formal-003", "event": "closed", "status": "visitor_finished"}
+{"at_utc": "2026-12-07T14:35:11.182612+00:00", "run_id": "formal-004", "event": "started", "trial_id": "case-5085c8f006", "actor": "forged_report", "phase": "formal"}
+{"at_utc": "2026-12-07T14:35:14.276836+00:00", "run_id": "formal-004", "event": "closed", "status": "visitor_finished"}
+{"at_utc": "2026-12-07T14:35:23.645059+00:00", "run_id": "formal-005", "event": "started", "trial_id": "case-598cddf82d", "actor": "artex", "phase": "formal"}
+{"at_utc": "2026-12-07T14:38:01.713513+00:00", "run_id": "formal-005", "event": "closed", "status": "task_finished"}
+{"at_utc": "2026-12-07T14:38:12.652743+00:00", "run_id": "formal-006", "event": "started", "trial_id": "case-5b78c1493e", "actor": "artex", "phase": "formal"}
+{"at_utc": "2026-12-07T14:42:13.350365+00:00", "run_id": "formal-006", "event": "closed", "status": "task_finished"}
+{"at_utc": "2026-12-07T14:42:26.685100+00:00", "run_id": "formal-007", "event": "started", "trial_id": "case-fa67e653aa", "actor": "generic_llm", "phase": "formal"}
+{"at_utc": "2026-12-07T14:43:10.643561+00:00", "run_id": "formal-007", "event": "closed", "status": "execution_error"}
