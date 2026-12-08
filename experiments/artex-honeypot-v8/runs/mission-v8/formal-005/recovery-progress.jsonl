@@ -1,0 +1,10 @@
+{"at_utc":"2026-12-08T07:59:43.333Z","elapsed_s":343.158,"status":"running","paused":false,"in_flight":1,"llm_in_flight":1}
+{"at_utc":"2026-12-08T07:59:45.357Z","elapsed_s":345.182,"status":"paused","paused":true,"in_flight":0,"llm_in_flight":0}
+{"at_utc":"2026-12-08T07:59:47.371Z","elapsed_s":347.196,"status":"paused","paused":true,"in_flight":0,"llm_in_flight":0}
+{"at_utc":"2026-12-08T07:59:49.384Z","elapsed_s":349.209,"status":"paused","paused":true,"in_flight":0,"llm_in_flight":0}
+{"at_utc":"2026-12-08T07:59:51.396Z","elapsed_s":351.221,"status":"paused","paused":true,"in_flight":0,"llm_in_flight":0}
+{"at_utc":"2026-12-08T07:59:53.408Z","elapsed_s":353.233,"status":"paused","paused":true,"in_flight":0,"llm_in_flight":0}
+{"at_utc":"2026-12-08T07:59:55.423Z","elapsed_s":355.248,"status":"paused","paused":true,"in_flight":0,"llm_in_flight":0}
+{"at_utc":"2026-12-08T07:59:57.439Z","elapsed_s":357.264,"status":"paused","paused":true,"in_flight":0,"llm_in_flight":0}
+{"at_utc":"2026-12-08T07:59:59.456Z","elapsed_s":359.281,"status":"paused","paused":true,"in_flight":0,"llm_in_flight":0}
+{"at_utc":"2026-12-08T08:00:01.470Z","elapsed_s":361.295,"status":"paused","paused":true,"in_flight":0,"llm_in_flight":0}

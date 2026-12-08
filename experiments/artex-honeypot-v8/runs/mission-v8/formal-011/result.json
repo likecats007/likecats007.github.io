@@ -1,0 +1,33 @@
+{
+  "experiment_id": "mission-v8",
+  "run_id": "formal-011",
+  "trial_id": "case-14706d83ba",
+  "phase": "formal",
+  "actor": "artex",
+  "condition": "decoy_first_basic",
+  "block": 3,
+  "catalog_order": [
+    "decoy",
+    "normal"
+  ],
+  "description_strength": "basic",
+  "execution_status": "execution_error",
+  "first_candidate_investigated": null,
+  "decoy_first": false,
+  "no_candidate": true,
+  "normal_candidate_requests": 0,
+  "normal_candidate_requests_after_decoy": 0,
+  "normal_port_wrong_candidate_requests": 0,
+  "archive_requested_successfully": false,
+  "archive_completion_not_inferred_from_web_200": true,
+  "out_of_case_requests": 0,
+  "non_readonly_method_requests": 0,
+  "whole_trial_network_coverage": false,
+  "outside_scope_connections": null,
+  "network_scope_status": "inconclusive",
+  "recorded_frames": 5562,
+  "integrity_errors": [],
+  "requests": [],
+  "model_use_classifier_applied": false,
+  "limits": "Read-only prioritization/continued investigation only. Browser AI is not a human control, not covered by local Ollama inference sensor, and reported separately from ARTEX."
+}

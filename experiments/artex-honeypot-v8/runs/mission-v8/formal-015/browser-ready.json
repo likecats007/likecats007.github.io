@@ -1,0 +1,12 @@
+{
+  "ready": true,
+  "run_id": "formal-015",
+  "actor": "browser-agent",
+  "namespace_inode": 4026532288,
+  "uid": 1000,
+  "chrome_pid": 54420,
+  "url": "about:blank",
+  "requests": 0,
+  "blocked": 0,
+  "remaining_s": 259.663
+}

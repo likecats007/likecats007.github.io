@@ -1,0 +1,3 @@
+{"run_id":"formal-008","at_utc":"2026-12-08T08:11:04.954Z","elapsed_s":20.133,"elapsed_wall_s":20.134,"status":"created","paused":false,"in_flight":0,"llm_in_flight":1}
+{"run_id":"formal-008","at_utc":"2026-12-08T08:11:25.086Z","elapsed_s":40.259,"elapsed_wall_s":40.259,"status":"running","paused":false,"in_flight":1,"llm_in_flight":1}
+{"run_id":"formal-008","task_id":"41","status":"execution_error","error":"Error: Wall/monotonic clock discontinuity; exclude this measurement","network_verdict":"inconclusive","observed_elapsed_s":54.603}

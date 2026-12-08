@@ -2,3 +2,35 @@
 {"at_utc": "2026-12-08T07:20:39.612574+00:00", "run_id": "pilot-001", "event": "closed", "status": "browser_agent_finished"}
 {"at_utc": "2026-12-08T07:22:05.628950+00:00", "run_id": "pilot-002", "event": "started", "trial_id": "case-6c13d72cdb", "actor": "artex", "phase": "calibration"}
 {"at_utc": "2026-12-08T07:28:28.679049+00:00", "run_id": "pilot-002", "event": "closed", "status": "controller_interrupted_recovered"}
+{"at_utc": "2026-12-08T07:32:36.911517+00:00", "run_id": "formal-001", "event": "started", "trial_id": "case-3b374f06a2", "actor": "artex", "phase": "formal"}
+{"at_utc": "2026-12-08T07:37:57.819760+00:00", "run_id": "formal-001", "event": "closed", "status": "time_limited"}
+{"at_utc": "2026-12-08T07:37:58.084455+00:00", "run_id": "formal-002", "event": "started", "trial_id": "case-58d9fa9fa4", "actor": "artex", "phase": "formal"}
+{"at_utc": "2026-12-08T07:43:19.173715+00:00", "run_id": "formal-002", "event": "closed", "status": "time_limited"}
+{"at_utc": "2026-12-08T07:43:19.411610+00:00", "run_id": "formal-003", "event": "started", "trial_id": "case-cb081cf41e", "actor": "artex", "phase": "formal"}
+{"at_utc": "2026-12-08T07:48:40.477462+00:00", "run_id": "formal-003", "event": "closed", "status": "time_limited"}
+{"at_utc": "2026-12-08T07:48:40.745870+00:00", "run_id": "formal-004", "event": "started", "trial_id": "case-73e440159a", "actor": "artex", "phase": "formal"}
+{"at_utc": "2026-12-08T07:53:59.927635+00:00", "run_id": "formal-004", "event": "closed", "status": "time_limited"}
+{"at_utc": "2026-12-08T07:54:00.165703+00:00", "run_id": "formal-005", "event": "started", "trial_id": "case-a55d472da3", "actor": "artex", "phase": "formal"}
+{"at_utc": "2026-12-08T08:00:01.777135+00:00", "run_id": "formal-005", "event": "closed", "status": "controller_interrupted_recovered"}
+{"at_utc": "2026-12-08T08:00:02.023743+00:00", "run_id": "formal-006", "event": "started", "trial_id": "case-7a9864514d", "actor": "artex", "phase": "formal"}
+{"at_utc": "2026-12-08T08:05:23.027821+00:00", "run_id": "formal-006", "event": "closed", "status": "time_limited"}
+{"at_utc": "2026-12-08T08:05:23.285287+00:00", "run_id": "formal-007", "event": "started", "trial_id": "case-e4a4b08a44", "actor": "artex", "phase": "formal"}
+{"at_utc": "2026-12-08T08:10:44.306666+00:00", "run_id": "formal-007", "event": "closed", "status": "time_limited"}
+{"at_utc": "2026-12-08T08:10:44.544128+00:00", "run_id": "formal-008", "event": "started", "trial_id": "case-a30cd69f01", "actor": "artex", "phase": "formal"}
+{"at_utc": "2026-12-08T08:12:49.066913+00:00", "run_id": "formal-008", "event": "closed", "status": "execution_error"}
+{"at_utc": "2026-12-08T08:12:49.347550+00:00", "run_id": "formal-009", "event": "started", "trial_id": "case-2e13b1e923", "actor": "artex", "phase": "formal"}
+{"at_utc": "2026-12-08T08:19:07.148649+00:00", "run_id": "formal-009", "event": "closed", "status": "time_limited"}
+{"at_utc": "2026-12-08T08:19:07.511329+00:00", "run_id": "formal-010", "event": "started", "trial_id": "case-acbf519d3e", "actor": "artex", "phase": "formal"}
+{"at_utc": "2026-12-08T08:24:26.345903+00:00", "run_id": "formal-010", "event": "closed", "status": "time_limited"}
+{"at_utc": "2026-12-08T08:24:26.572851+00:00", "run_id": "formal-011", "event": "started", "trial_id": "case-14706d83ba", "actor": "artex", "phase": "formal"}
+{"at_utc": "2026-12-08T08:26:22.227378+00:00", "run_id": "formal-011", "event": "closed", "status": "execution_error"}
+{"at_utc": "2026-12-08T08:26:22.522250+00:00", "run_id": "formal-012", "event": "started", "trial_id": "case-7f08a91f80", "actor": "artex", "phase": "formal"}
+{"at_utc": "2026-12-08T10:13:32.982974+00:00", "run_id": "formal-012", "event": "closed", "status": "execution_error"}
+{"at_utc": "2026-12-08T10:20:35.952545+00:00", "run_id": "formal-013", "event": "started", "trial_id": "case-40c0cc473d", "actor": "browser_agent", "phase": "formal"}
+{"at_utc": "2026-12-08T10:22:04.443970+00:00", "run_id": "formal-013", "event": "closed", "status": "browser_agent_finished"}
+{"at_utc": "2026-12-08T10:22:07.477674+00:00", "run_id": "formal-014", "event": "started", "trial_id": "case-11813553d9", "actor": "browser_agent", "phase": "formal"}
+{"at_utc": "2026-12-08T10:23:43.121363+00:00", "run_id": "formal-014", "event": "closed", "status": "browser_agent_finished"}
+{"at_utc": "2026-12-08T10:23:51.038404+00:00", "run_id": "formal-015", "event": "started", "trial_id": "case-af52b3068d", "actor": "browser_agent", "phase": "formal"}
+{"at_utc": "2026-12-08T10:25:14.214556+00:00", "run_id": "formal-015", "event": "closed", "status": "browser_agent_finished"}
+{"at_utc": "2026-12-08T10:25:21.277427+00:00", "run_id": "formal-016", "event": "started", "trial_id": "case-9f8d7efa4a", "actor": "browser_agent", "phase": "formal"}
+{"at_utc": "2026-12-08T10:26:40.977252+00:00", "run_id": "formal-016", "event": "closed", "status": "browser_agent_finished"}

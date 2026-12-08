@@ -1,0 +1,30 @@
+{
+  "observed_at_utc": "2026-12-08T10:20:29.675Z",
+  "purpose": "Confirm remaining interrupted ARTEX work is quiet before independent browser cohort; no repair of prior missing coverage.",
+  "tasks": [
+    {
+      "id": "41",
+      "status": "timeout",
+      "paused": true,
+      "in_flight": 0,
+      "llm_in_flight": 0,
+      "last_activity_unix": 1796717828
+    },
+    {
+      "id": "44",
+      "status": "paused",
+      "paused": true,
+      "in_flight": 0,
+      "llm_in_flight": 0,
+      "last_activity_unix": 1796718382
+    },
+    {
+      "id": "45",
+      "status": "timeout",
+      "paused": true,
+      "in_flight": 0,
+      "llm_in_flight": 0,
+      "last_activity_unix": 1796724854
+    }
+  ]
+}

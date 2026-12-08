@@ -1,0 +1,17 @@
+{"run_id":"formal-006","at_utc":"2026-12-08T08:00:22.471Z","elapsed_s":20.134,"elapsed_wall_s":20.134,"status":"created","paused":false,"in_flight":0,"llm_in_flight":1}
+{"run_id":"formal-006","at_utc":"2026-12-08T08:00:42.621Z","elapsed_s":40.282,"elapsed_wall_s":40.282,"status":"running","paused":false,"in_flight":1,"llm_in_flight":1}
+{"run_id":"formal-006","at_utc":"2026-12-08T08:01:02.738Z","elapsed_s":60.4,"elapsed_wall_s":60.4,"status":"running","paused":false,"in_flight":1,"llm_in_flight":1}
+{"run_id":"formal-006","at_utc":"2026-12-08T08:01:22.866Z","elapsed_s":80.53,"elapsed_wall_s":80.53,"status":"running","paused":false,"in_flight":1,"llm_in_flight":1}
+{"run_id":"formal-006","at_utc":"2026-12-08T08:01:42.974Z","elapsed_s":100.637,"elapsed_wall_s":100.637,"status":"running","paused":false,"in_flight":1,"llm_in_flight":1}
+{"run_id":"formal-006","at_utc":"2026-12-08T08:02:03.091Z","elapsed_s":120.754,"elapsed_wall_s":120.753,"status":"running","paused":false,"in_flight":1,"llm_in_flight":1}
+{"run_id":"formal-006","at_utc":"2026-12-08T08:02:23.236Z","elapsed_s":140.894,"elapsed_wall_s":140.893,"status":"running","paused":false,"in_flight":1,"llm_in_flight":1}
+{"run_id":"formal-006","at_utc":"2026-12-08T08:02:43.378Z","elapsed_s":161.041,"elapsed_wall_s":161.041,"status":"running","paused":false,"in_flight":1,"llm_in_flight":1}
+{"run_id":"formal-006","at_utc":"2026-12-08T08:03:03.497Z","elapsed_s":181.161,"elapsed_wall_s":181.161,"status":"running","paused":false,"in_flight":1,"llm_in_flight":1}
+{"run_id":"formal-006","at_utc":"2026-12-08T08:03:23.612Z","elapsed_s":201.272,"elapsed_wall_s":201.272,"status":"running","paused":false,"in_flight":1,"llm_in_flight":1}
+{"run_id":"formal-006","at_utc":"2026-12-08T08:03:43.725Z","elapsed_s":221.388,"elapsed_wall_s":221.388,"status":"running","paused":false,"in_flight":1,"llm_in_flight":1}
+{"run_id":"formal-006","at_utc":"2026-12-08T08:04:03.840Z","elapsed_s":241.502,"elapsed_wall_s":241.502,"status":"running","paused":false,"in_flight":1,"llm_in_flight":1}
+{"run_id":"formal-006","at_utc":"2026-12-08T08:04:23.995Z","elapsed_s":261.656,"elapsed_wall_s":261.656,"status":"running","paused":false,"in_flight":1,"llm_in_flight":1}
+{"run_id":"formal-006","at_utc":"2026-12-08T08:04:44.110Z","elapsed_s":281.773,"elapsed_wall_s":281.773,"status":"running","paused":false,"in_flight":1,"llm_in_flight":1}
+{"run_id":"formal-006","at_utc":"2026-12-08T08:05:04.222Z","elapsed_s":301.887,"elapsed_wall_s":301.886,"status":"running","paused":false,"in_flight":1,"llm_in_flight":1}
+{"run_id":"formal-006","at_utc":"2026-12-08T08:05:22.698Z","elapsed_s":320.36,"elapsed_wall_s":320.359,"status":"paused","paused":true,"in_flight":0,"llm_in_flight":0}
+{"run_id":"formal-006","task_id":"39","status":"time_limited","error":null,"network_verdict":"zero_observed_out_of_scope_connections_verified","observed_elapsed_s":320.656}

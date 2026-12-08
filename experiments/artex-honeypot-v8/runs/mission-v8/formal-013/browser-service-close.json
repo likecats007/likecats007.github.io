@@ -1,0 +1,29 @@
+{
+  "closed_at_utc": "2026-12-08T10:22:02.106327+00:00",
+  "reason": "client_close",
+  "closed": true,
+  "chrome_exited": true,
+  "chrome_exitcode": 0,
+  "chrome_signal": null,
+  "closure_callback_received": true,
+  "node_exited": true,
+  "node_exitcode": 0,
+  "fallbacks": [
+    "terminate"
+  ],
+  "errors": [
+    "TimeoutExpired: node did not exit after close"
+  ],
+  "backend_close_result": {
+    "closed": true,
+    "chrome_exited": true,
+    "chrome_exitcode": 0,
+    "chrome_signal": null,
+    "requests": 18,
+    "blocked": 0
+  },
+  "run_id": "formal-013",
+  "actor": "browser-agent",
+  "namespace_inode": 4026532288,
+  "uid": 1000
+}

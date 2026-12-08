@@ -1,0 +1,17 @@
+{
+  "sensor_version": 2,
+  "events": 4,
+  "http_decode_errors": {
+    "request_without_observed_response": 1
+  },
+  "socket_owner_index": {
+    "iterations": 966,
+    "errors": {},
+    "process_names_recorded": false,
+    "environment_or_command_line_read": false
+  },
+  "application_content_stored": false,
+  "prompts_or_generated_text_stored": false,
+  "metadata_only": "HTTP method, allowlisted path category, status, observed generation boolean, flow, monotonic times, kernel-derived PID/start-time/ancestry.",
+  "deployment_boundary": "Requires trusted endpoint visibility on the owned lab host and cleartext access to the trusted local model endpoint; not an Internet HTTP-only identity detector."
+}

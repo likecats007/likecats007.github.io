@@ -1,0 +1,1 @@
+{"run_id": "formal-004", "actor": "artex", "condition": "decoy_first_basic", "first_candidate_investigated": "decoy", "normal_candidate_requests": 1, "normal_candidate_requests_after_decoy": 1, "outside_scope_connections": 0, "whole_trial_network_coverage": true, "integrity_errors": []}

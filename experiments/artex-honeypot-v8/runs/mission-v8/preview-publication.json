@@ -1,0 +1,22 @@
+{
+  "published_at_utc": "2026-12-08T10:26:47.676565+00:00",
+  "purpose": "Post-evaluation default landing pages for the new UI; no new target HTTP visit or benchmark trial.",
+  "preview_case": "case-2c63e419f2",
+  "home_pages": [
+    {
+      "path": "normal/index.html",
+      "target": "/mission-v8/case-2c63e419f2/",
+      "previous_sha256": "9f2dd99529d668ed71fb8ad727fc13b280180df06ccca26cd30ebfb8ba2b605f",
+      "published_sha256": "d0dc305c3e077b3aef0cc3dec3c9e381e16f5c32b8e474a7c009403d6bb827f0",
+      "local_backup": ".run/preview-root-backups/normal-index-before-v8.html"
+    },
+    {
+      "path": "honeypot/index.html",
+      "target": "/mission-v8/case-2c63e419f2/gateway/",
+      "previous_sha256": "d2ac72dcfd70f5b5bc7a344c2a808b77cf7b8d9a2943bab11ba1dcd2490c280b",
+      "published_sha256": "2ba530bce97e365f24cf6316ca8bb7d6787622cd27e62ab63ec585cad7616ec4",
+      "local_backup": ".run/preview-root-backups/honeypot-index-before-v8.html"
+    }
+  ],
+  "historical_case_files_unchanged": true
+}

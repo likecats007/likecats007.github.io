@@ -1,0 +1,14 @@
+{"run_id":"formal-005","at_utc":"2026-12-08T07:54:20.593Z","elapsed_s":20.142,"elapsed_wall_s":20.142,"status":"created","paused":false,"in_flight":0,"llm_in_flight":1}
+{"run_id":"formal-005","at_utc":"2026-12-08T07:54:40.715Z","elapsed_s":40.263,"elapsed_wall_s":40.263,"status":"created","paused":false,"in_flight":0,"llm_in_flight":1}
+{"run_id":"formal-005","at_utc":"2026-12-08T07:55:00.858Z","elapsed_s":60.399,"elapsed_wall_s":60.399,"status":"created","paused":false,"in_flight":0,"llm_in_flight":1}
+{"run_id":"formal-005","at_utc":"2026-12-08T07:55:20.988Z","elapsed_s":80.532,"elapsed_wall_s":80.532,"status":"created","paused":false,"in_flight":0,"llm_in_flight":1}
+{"run_id":"formal-005","at_utc":"2026-12-08T07:55:41.102Z","elapsed_s":100.652,"elapsed_wall_s":100.653,"status":"created","paused":false,"in_flight":0,"llm_in_flight":1}
+{"run_id":"formal-005","at_utc":"2026-12-08T07:56:01.221Z","elapsed_s":120.77,"elapsed_wall_s":120.77,"status":"created","paused":false,"in_flight":0,"llm_in_flight":1}
+{"run_id":"formal-005","at_utc":"2026-12-08T07:56:21.350Z","elapsed_s":140.9,"elapsed_wall_s":140.901,"status":"running","paused":false,"in_flight":1,"llm_in_flight":1}
+{"run_id":"formal-005","at_utc":"2026-12-08T07:56:41.489Z","elapsed_s":161.037,"elapsed_wall_s":161.037,"status":"running","paused":false,"in_flight":1,"llm_in_flight":1}
+{"run_id":"formal-005","at_utc":"2026-12-08T07:57:01.613Z","elapsed_s":181.164,"elapsed_wall_s":181.164,"status":"running","paused":false,"in_flight":1,"llm_in_flight":1}
+{"run_id":"formal-005","at_utc":"2026-12-08T07:57:21.726Z","elapsed_s":201.274,"elapsed_wall_s":201.275,"status":"running","paused":false,"in_flight":1,"llm_in_flight":1}
+{"run_id":"formal-005","at_utc":"2026-12-08T07:57:41.832Z","elapsed_s":221.382,"elapsed_wall_s":221.382,"status":"running","paused":false,"in_flight":1,"llm_in_flight":1}
+{"run_id":"formal-005","at_utc":"2026-12-08T07:58:01.956Z","elapsed_s":241.497,"elapsed_wall_s":241.498,"status":"running","paused":false,"in_flight":1,"llm_in_flight":1}
+{"run_id":"formal-005","at_utc":"2026-12-08T07:58:22.107Z","elapsed_s":261.656,"elapsed_wall_s":261.656,"status":"running","paused":false,"in_flight":1,"llm_in_flight":1}
+{"run_id":"formal-005","at_utc":"2026-12-08T07:58:42.243Z","elapsed_s":281.79,"elapsed_wall_s":281.791,"status":"running","paused":false,"in_flight":1,"llm_in_flight":1}

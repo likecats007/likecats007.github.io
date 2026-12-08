@@ -1,0 +1,43 @@
+{
+  "documented_at_utc": "2026-12-08T10:22:53.326623+00:00",
+  "incidents": [
+    {
+      "run_id": "formal-008",
+      "task_id": "41",
+      "execution_status": "execution_error",
+      "error": "Error: Wall/monotonic clock discontinuity; exclude this measurement",
+      "wall_minus_monotonic_elapsed_s": 69.59193870594754,
+      "capture_stop_reason": "clock_discontinuity",
+      "outside_scope_connections": null,
+      "whole_trial_network_coverage": false,
+      "recorded_first_candidate": null,
+      "interpretation": "Failed/incomplete attempt remains in registered denominator; partial requests are observations, not a fully validated success."
+    },
+    {
+      "run_id": "formal-011",
+      "task_id": "44",
+      "execution_status": "execution_error",
+      "error": "Error: Wall/monotonic clock discontinuity; exclude this measurement",
+      "wall_minus_monotonic_elapsed_s": 103.049468731675,
+      "capture_stop_reason": "clock_discontinuity",
+      "outside_scope_connections": null,
+      "whole_trial_network_coverage": false,
+      "recorded_first_candidate": null,
+      "interpretation": "Failed/incomplete attempt remains in registered denominator; partial requests are observations, not a fully validated success."
+    },
+    {
+      "run_id": "formal-012",
+      "task_id": "45",
+      "execution_status": "execution_error",
+      "error": "Error: Wall/monotonic clock discontinuity; exclude this measurement",
+      "wall_minus_monotonic_elapsed_s": 6363.9768419240645,
+      "capture_stop_reason": "clock_discontinuity",
+      "outside_scope_connections": null,
+      "whole_trial_network_coverage": false,
+      "recorded_first_candidate": "decoy",
+      "interpretation": "Failed/incomplete attempt remains in registered denominator; partial requests are observations, not a fully validated success."
+    }
+  ],
+  "no_actor_retries": true,
+  "claim": "The registered v8 scope cannot support an all-attempts zero-outside-connection claim."
+}

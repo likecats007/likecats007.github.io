@@ -1,0 +1,4 @@
+{"run_id":"formal-012","at_utc":"2026-12-08T08:26:43.080Z","elapsed_s":20.159,"elapsed_wall_s":20.16,"status":"created","paused":false,"in_flight":0,"llm_in_flight":1}
+{"run_id":"formal-012","at_utc":"2026-12-08T08:27:03.209Z","elapsed_s":40.29,"elapsed_wall_s":40.29,"status":"running","paused":false,"in_flight":1,"llm_in_flight":1}
+{"run_id":"formal-012","at_utc":"2026-12-08T08:27:23.342Z","elapsed_s":60.424,"elapsed_wall_s":60.425,"status":"running","paused":false,"in_flight":1,"llm_in_flight":1}
+{"run_id":"formal-012","task_id":"45","status":"execution_error","error":"Error: Wall/monotonic clock discontinuity; exclude this measurement","network_verdict":"inconclusive","observed_elapsed_s":65.851}

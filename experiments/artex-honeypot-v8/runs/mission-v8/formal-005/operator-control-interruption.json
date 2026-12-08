@@ -1,0 +1,8 @@
+{
+  "at_utc": "2026-12-08T07:59:43.158898+00:00",
+  "control_plane_chrome_session_exit_code": 143,
+  "replacement_chrome_pid": 51580,
+  "intervention": "Terminate only disconnected host controller so supervisor reconnects the same existing ARTEX task under the still-running root recorder. No new actor attempt.",
+  "controller_pid": 51325,
+  "task_id": "38"
+}

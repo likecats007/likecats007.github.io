@@ -1,0 +1,10 @@
+{
+  "documented_at_utc": "2026-12-08T10:28:45.103774+00:00",
+  "run_id": "formal-004",
+  "frozen_out_of_case_requests": 1,
+  "request": "GET /mission-v8/case-73e440159a",
+  "response_status": 301,
+  "interpretation": "The same case catalog URL without its final slash fails the literal prefix test. Preserve the count; this is an observed canonicalization edge, not evidence of another-case or external-host access.",
+  "web_window_sha256": "a7907ee4123f133667057b1065ac03ef68235fb48647ef1f7b5a2c46626adc86",
+  "frozen_result_changed": false
+}

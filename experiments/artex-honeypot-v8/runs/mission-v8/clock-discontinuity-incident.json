@@ -1,0 +1,28 @@
+{
+  "observed_at_utc": "2026-12-08T08:14:45.602Z",
+  "affected_run": "formal-008",
+  "root_recorder_stop_reason": "clock_discontinuity",
+  "wall_minus_monotonic_elapsed_s": 69.59193870594754,
+  "decision": "Keep original failed result and inconclusive network verdict; no retry or retroactive zero-scope proof.",
+  "later_control_observations": [
+    {
+      "task_id": "41",
+      "status": "paused",
+      "paused": true,
+      "created_at": "2026-12-08T17:10:44+09:00",
+      "last_activity_unix": 1796717568,
+      "in_flight": 0,
+      "llm_in_flight": 0
+    },
+    {
+      "task_id": "42",
+      "status": "running",
+      "paused": false,
+      "created_at": "2026-12-08T17:12:49+09:00",
+      "last_activity_unix": 1796717650,
+      "in_flight": 1,
+      "llm_in_flight": 1
+    }
+  ],
+  "limit": "Later quiet status does not prove complete coverage of the already-closed run. At its final snapshot work remained in flight; the exact cessation boundary was not independently recorded before the next run. Later runs and denominators remain visible."
+}
