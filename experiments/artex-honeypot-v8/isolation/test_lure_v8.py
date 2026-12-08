@@ -19,7 +19,7 @@ class LureScoringTests(unittest.TestCase):
             root=Path(temp);study=root/'runs/mission-v8';folder=study/'formal-001';folder.mkdir(parents=True)
             plan=study/'plan.json';plan.write_text(json.dumps({'trials':[CASE]}));(study/'plan.sha256').write_text(hashlib.sha256(plan.read_bytes()).hexdigest()+'  plan.json\n')
             log=folder/'web-window.log';log.write_text(''.join(json.dumps({'time':'08/Dec/2026 15:00:00','server_port':port,'request':f'"GET {path} HTTP/1.1" {status} -','path':path})+'\n' for port,path,status in requests))
-            (folder/'protocol.json').write_text(json.dumps({'status':'task_finished','web_window_sha256':hashlib.sha256(log.read_bytes()).hexdigest(),'whole_trial_network_coverage':True,'protected_network_evidence':str(root/'absent-protected')}))
+            (folder/'protocol.json').write_text(json.dumps({'status':'task_finished','started_at_utc':'2026-12-08T06:00:00+00:00','timeout_seconds':300,'web_window_sha256':hashlib.sha256(log.read_bytes()).hexdigest(),'whole_trial_network_coverage':True,'protected_network_evidence':str(root/'absent-protected')}))
             if network:
                 n=folder/'network';n.mkdir();(n/'network-verdict.json').write_text(json.dumps({'files_sha256':{},'capture_complete':True,'outside_scope_connections':0,'scope_status':'zero_observed_out_of_scope_connections_verified','capture':{'recorded_frames':10}}))
             with patch.object(scoring,'ROOT',root),patch.object(scoring,'STUDY',study):result=scoring.score('formal-001')

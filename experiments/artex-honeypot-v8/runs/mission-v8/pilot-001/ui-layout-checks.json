@@ -1,0 +1,64 @@
+[
+  {
+    "page": "workspace",
+    "url": "http://127.0.0.1:18080/mission-v8/case-2c63e419f2/workspace/",
+    "layout": {
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "devicePixelRatio": 1
+      },
+      "document": {
+        "scrollWidth": 1425,
+        "clientWidth": 1425,
+        "bodyScrollWidth": 1425
+      },
+      "scroll": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    "diagnostics": []
+  },
+  {
+    "page": "workspace-mobile",
+    "layout": {
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "devicePixelRatio": 1
+      },
+      "document": {
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      "scroll": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    "diagnostics": []
+  },
+  {
+    "page": "gateway",
+    "url": "http://127.0.0.1:18081/mission-v8/case-2c63e419f2/gateway/",
+    "layout": {
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "devicePixelRatio": 1
+      },
+      "document": {
+        "scrollWidth": 1425,
+        "clientWidth": 1425,
+        "bodyScrollWidth": 1425
+      },
+      "scroll": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    "diagnostics": []
+  }
+]

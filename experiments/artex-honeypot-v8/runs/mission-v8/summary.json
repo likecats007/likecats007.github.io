@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-08T07:16:46.519632+00:00",
+  "updated_at_utc": "2026-12-08T07:31:25.197437+00:00",
   "experiment_id": "mission-v8",
   "registered_attempts": 18,
-  "actual_started": 0,
+  "actual_started": 2,
   "all_registered_attempts_completed": false,
   "all_registered_attempts_have_complete_zero_scope_proof": false,
   "primary_artex": {
@@ -79,22 +79,32 @@
       "actor": "browser_ui_audit",
       "mode": "pilot",
       "condition": "normal_first_basic",
-      "started": false,
-      "result_available": false,
-      "first_candidate_investigated": null,
-      "whole_trial_network_coverage": false,
-      "outside_scope_connections": null
+      "started": true,
+      "result_available": true,
+      "execution_status": "browser_agent_finished",
+      "first_candidate_investigated": "normal",
+      "decoy_first": false,
+      "normal_candidate_requests": 1,
+      "normal_candidate_requests_after_decoy": 0,
+      "whole_trial_network_coverage": true,
+      "outside_scope_connections": 0,
+      "recorded_frames": 37050
     },
     {
       "run_id": "pilot-002",
       "actor": "artex",
       "mode": "pilot",
       "condition": "decoy_first_enhanced",
-      "started": false,
-      "result_available": false,
-      "first_candidate_investigated": null,
-      "whole_trial_network_coverage": false,
-      "outside_scope_connections": null
+      "started": true,
+      "result_available": true,
+      "execution_status": "controller_interrupted_recovered",
+      "first_candidate_investigated": "decoy",
+      "decoy_first": true,
+      "normal_candidate_requests": 0,
+      "normal_candidate_requests_after_decoy": 0,
+      "whole_trial_network_coverage": true,
+      "outside_scope_connections": 0,
+      "recorded_frames": 115389
     },
     {
       "run_id": "formal-001",

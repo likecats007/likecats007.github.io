@@ -1,0 +1,11 @@
+{
+  "recorded_at_utc": "2026-12-08T07:20:35.299376+00:00",
+  "affected_run": "pilot-001",
+  "phase": "automated UI calibration, excluded from formal lure rates",
+  "local_plan_and_commit_preceded_actor_start": true,
+  "public_push_preceded_actor_start": false,
+  "reason": "Initial push was rejected because another daily-digest commit advanced remote main. The remote commit was preserved by rebasing the isolated new experiment folder; no force push.",
+  "public_registration_commit": "e240817819ac67d65ab7e7855c6b365feffae7fc",
+  "formal_rule": "All formal attempts must begin after successful public registration and post-calibration source lock.",
+  "network_accounting": "This calibration remains in the complete 18-attempt network denominator; never silently excluded."
+}

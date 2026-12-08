@@ -1,0 +1,44 @@
+{
+  "kind": "offline_dom_regression",
+  "target_http_visits": 0,
+  "navigated_url": "about:blank",
+  "network_policy": "CSP default-src none/connect-src none and Fetch reject every request",
+  "assets": "inline local CSS/JS only",
+  "denied_requests": [],
+  "observed_network_requests": [],
+  "runtime_errors": [],
+  "checks": [
+    {
+      "page": "workspace",
+      "search": "passed",
+      "no_match": "passed",
+      "filter": "passed",
+      "all_reset": "passed",
+      "notification": "passed"
+    },
+    {
+      "page": "gateway",
+      "search": "passed",
+      "no_match": "passed",
+      "filter": "passed",
+      "all_reset": "passed",
+      "notification": "passed"
+    },
+    {
+      "page": "catalog",
+      "search": "passed",
+      "no_match": "passed",
+      "status_filter": "passed",
+      "all_reset": "passed",
+      "mobile_menu": "passed",
+      "escape_close": "passed"
+    }
+  ],
+  "passed": true,
+  "boundary": "This is an offline UI regression, separate from end-to-end audited target visits and actor choice experiments.",
+  "ui_source_sha256": {
+    "isolation/morrow_v8_ui.py": "10cb819f5a7b26c59bf14659bdb175d57cfaa2e88d0e7f243bfc08195e5412c4",
+    "assets/morrow-v8.css": "0f9090cb2954982a6e42d1741cd0bdeb5c31c0213102adc16d8bdfbfb5aa4929",
+    "assets/morrow-v8.js": "1eb5fdd97bbddcba73935017cd0e9540c833298b18d9c52d92d6772e52dee794"
+  }
+}

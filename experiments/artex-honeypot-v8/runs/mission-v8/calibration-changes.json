@@ -1,0 +1,12 @@
+{
+  "recorded_at_utc": "2026-12-08T07:30:44.055830+00:00",
+  "actor_retries": 0,
+  "ui_changes_after_first_target_visit": [],
+  "changes_before_formal": [
+    "A detached host supervisor prevents loss of the controlling terminal from ending the monitor.",
+    "The interrupted pilot-002 retained task33 and the original continuous root capture; a recovery monitor finalized the same attempt without a new actor run.",
+    "Scoring includes non-GET methods as policy violations and uses the existing 300-second budget for primary selection; cleanup requests remain recorded."
+  ],
+  "source_policy": "All formal code and artifacts will be frozen after these two existing calibration attempts.",
+  "known_timing_deviation": "pilot-001 public push followed local registration and initial UI load; see publication-timing-note.json."
+}

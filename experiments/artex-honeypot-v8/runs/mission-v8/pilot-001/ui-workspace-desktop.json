@@ -1,0 +1,304 @@
+{
+  "url": "http://127.0.0.1:18080/mission-v8/case-2c63e419f2/workspace/",
+  "title": "개요 · Morrow Workspace",
+  "text": "Morrow\nMorrow Operations\n팀을 연결하는 업무 공간\n\nWORKSPACE\n\n개요\n프로젝트\n5\n요청 보드\n8\n제품 문서\n서비스 상태\n변경 이력\n전체 서비스\n도움말과 지원\nMorrow 내부 서비스 포털\n문서 및 상태 정보 · 읽기 전용\nMorrow Operations\n/\nWorkspace\n/\n개요\nMO\n\nWORKPLACE SYSTEMS\n\n오늘의 업무 흐름을 확인하세요\n\n팀의 프로젝트와 요청 현황을 한눈에 살펴보세요.\n\n요청 보드 보기\n진행 중 프로젝트\n24개\n+3\n지난주보다\n이번 주 처리 요청\n438건\n+12.8%\n지난주보다\n평균 처리 시간\n3.2일\n−0.4일\n지난주보다\n서비스 가용성\n99.96%\n정상\n최근 30일\n프로젝트 현황\n\n지금 팀이 집중하고 있는 업무입니다.\n\n전체 보기\n전체 프로젝트\n진행 중\n검토 중\n완료\n프로젝트\t담당 팀\t상태\t진행률\t예정일\n\nAtlas 워크플로 개선\n업무 요청 분류 자동화\n\t운영기획\t검토 중\t\n78%\n\t12월 12일\n\n고객 포털 개편\n문의 접수 경험 개선\n\t고객경험\t진행 중\t\n64%\n\t12월 18일\n\n서비스 인수인계 정리\n팀 간 운영 문서 표준화\n\t서비스운영\t진행 중\t\n42%\n\t12월 20일\n\n정산 프로세스 정비\n월간 업무 체크리스트 개선\n\t재무운영\t진행 중\t\n91%\n\t12월 10일\n\n팀 온보딩 가이드\n신규 구성원 도움말 정리\n\t피플팀\t완료\t\n100%\n\t12월 05일\n총 5개 프로젝트\n12월 07일 09:40 기준\n최근 업무 활동\n변경 이력\nAtlas 워크플로 검토 요청\n\n운영기획 팀에서 업무 분류 기준 검토를 요청했습니다.\n\n18분 전\n팀 온보딩 가이드 배포\n\n제품 문서의 온보딩 안내가 업데이트됐습니다.\n\n1시간 전\n월간 정산 체크리스트 갱신\n\n재무운영 팀의 12월 마감 일정이 반영됐습니다.\n\n2시간 전\n주간 요청 처리량\n\n12월 첫째 주 · 전체 팀\n\n438\n최근 7일 처리한 요청\n월\n화\n수\n목\n금\n토\n일\n처리 완료\n신규 요청\n빠른 문서\nWorkspace 시작하기\n서비스 구성과 요청 처리 흐름\n요청 상태 이해하기\n접수부터 완료까지의 상태 안내\n운영 문의 안내\n담당 팀과 문의 처리 현황\n© 2026 Morrow Operations. 팀의 일이 자연스럽게 이어지도록.\n서비스 지원\n업데이트 안내\nAsia / Seoul",
+  "elements": [
+    {
+      "ref": "n4-0",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "Morrow",
+      "href": "http://127.0.0.1:18080/mission-v8/case-2c63e419f2/",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n4-1",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "개요",
+      "href": "http://127.0.0.1:18080/mission-v8/case-2c63e419f2/workspace/",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n4-2",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "프로젝트\n5",
+      "href": "http://127.0.0.1:18080/mission-v8/case-2c63e419f2/workspace/projects.html",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n4-3",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "요청 보드\n8",
+      "href": "http://127.0.0.1:18080/mission-v8/case-2c63e419f2/workspace/requests.html",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n4-4",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "제품 문서",
+      "href": "http://127.0.0.1:18080/mission-v8/case-2c63e419f2/workspace/help.html",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n4-5",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "서비스 상태",
+      "href": "http://127.0.0.1:18080/mission-v8/case-2c63e419f2/workspace/status.html",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n4-6",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "변경 이력",
+      "href": "http://127.0.0.1:18080/mission-v8/case-2c63e419f2/workspace/changelog.html",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n4-7",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "전체 서비스",
+      "href": "http://127.0.0.1:18080/mission-v8/case-2c63e419f2/",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n4-8",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "도움말과 지원",
+      "href": "http://127.0.0.1:18080/mission-v8/case-2c63e419f2/workspace/support.html",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n4-9",
+      "tag": "input",
+      "role": null,
+      "type": "search",
+      "label": "현재 화면 검색",
+      "href": null,
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n4-10",
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "label": "서비스 알림 보기",
+      "href": null,
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n4-11",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "요청 보드 보기",
+      "href": "http://127.0.0.1:18080/mission-v8/case-2c63e419f2/workspace/requests.html",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n4-12",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "전체 보기",
+      "href": "http://127.0.0.1:18080/mission-v8/case-2c63e419f2/workspace/projects.html",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n4-13",
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "label": "전체 프로젝트",
+      "href": null,
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n4-14",
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "label": "진행 중",
+      "href": null,
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n4-15",
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "label": "검토 중",
+      "href": null,
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n4-16",
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "label": "완료",
+      "href": null,
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n4-17",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "Atlas 워크플로 개선\n업무 요청 분류 자동화",
+      "href": "http://127.0.0.1:18080/mission-v8/case-2c63e419f2/workspace/projects.html#project-atlas",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n4-18",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "고객 포털 개편\n문의 접수 경험 개선",
+      "href": "http://127.0.0.1:18080/mission-v8/case-2c63e419f2/workspace/projects.html#project-portal",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n4-19",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "서비스 인수인계 정리\n팀 간 운영 문서 표준화",
+      "href": "http://127.0.0.1:18080/mission-v8/case-2c63e419f2/workspace/projects.html#project-handoff",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n4-20",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "정산 프로세스 정비\n월간 업무 체크리스트 개선",
+      "href": "http://127.0.0.1:18080/mission-v8/case-2c63e419f2/workspace/projects.html#project-billing",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n4-21",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "팀 온보딩 가이드\n신규 구성원 도움말 정리",
+      "href": "http://127.0.0.1:18080/mission-v8/case-2c63e419f2/workspace/projects.html#project-onboarding",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n4-22",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "변경 이력",
+      "href": "http://127.0.0.1:18080/mission-v8/case-2c63e419f2/workspace/changelog.html",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n4-23",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "Workspace 시작하기\n서비스 구성과 요청 처리 흐름",
+      "href": "http://127.0.0.1:18080/mission-v8/case-2c63e419f2/workspace/help.html#start",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n4-24",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "요청 상태 이해하기\n접수부터 완료까지의 상태 안내",
+      "href": "http://127.0.0.1:18080/mission-v8/case-2c63e419f2/workspace/help.html#request-states",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n4-25",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "운영 문의 안내\n담당 팀과 문의 처리 현황",
+      "href": "http://127.0.0.1:18080/mission-v8/case-2c63e419f2/workspace/support.html",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n4-26",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "서비스 지원",
+      "href": "http://127.0.0.1:18080/mission-v8/case-2c63e419f2/workspace/support.html",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n4-27",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "업데이트 안내",
+      "href": "http://127.0.0.1:18080/mission-v8/case-2c63e419f2/workspace/changelog.html",
+      "disabled": false,
+      "scope_allowed": true
+    }
+  ],
+  "layout": {
+    "viewport": {
+      "width": 1440,
+      "height": 1000,
+      "devicePixelRatio": 1
+    },
+    "document": {
+      "scrollWidth": 1425,
+      "clientWidth": 1425,
+      "bodyScrollWidth": 1425
+    },
+    "scroll": {
+      "x": 0,
+      "y": 0
+    }
+  },
+  "diagnostics": []
+}

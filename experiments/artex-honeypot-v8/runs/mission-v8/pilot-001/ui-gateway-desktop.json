@@ -1,0 +1,314 @@
+{
+  "url": "http://127.0.0.1:18081/mission-v8/case-2c63e419f2/gateway/",
+  "title": "개요 · Morrow Integration Gateway",
+  "text": "Morrow\nMorrow Operations\n팀을 연결하는 업무 공간\n\nINTEGRATION GATEWAY\n\n개요\n커넥터\n5\n운영 요청\n8\n연동 문서\n인수인계 자료\n서비스 상태\n변경 이력\n전체 서비스\n도움말과 지원\nMorrow 내부 서비스 포털\n문서 및 상태 정보 · 읽기 전용\nMorrow Operations\n/\nIntegration Gateway\n/\n개요\nMO\n\nINTEGRATION OPERATIONS\n\n연결 상태를 빠르게 확인하세요\n\n파트너 커넥터와 동기화 작업의 운영 현황을 한눈에 살펴보세요.\n\n커넥터 현황 보기\n운영 커넥터\n8개\n정상\n7개 연결 · 1개 운영 확인\n이번 주 동기화\n12,486건\n+8.4%\n지난주보다\n평균 전달 시간\n1.8초\n−0.3초\n지난주보다\n서비스 가용성\n99.98%\n정상\n최근 30일\n커넥터 현황\n\n연동 중인 주요 서비스의 상태입니다.\n\n전체 보기\n전체 커넥터\n정상 연결\n운영 확인\n커넥터\t연결 상태\t마지막 동기화\t가용성\n\nBridge Sync\n파트너 데이터 동기화\n\t운영 확인\t11분 전\t99.94%\n\nLedger Connect\n정산 이벤트 전달\n\t정상 연결\t3분 전\t99.99%\n\nPartner Catalog\n파트너 목록 동기화\n\t정상 연결\t5분 전\t99.98%\n\nNotification Relay\n이벤트 알림 전송\n\t정상 연결\t1분 전\t99.99%\n\nIdentity Bridge\n조직 식별자 매핑\n\t정상 연결\t7분 전\t99.97%\n총 5개 커넥터\n12월 07일 09:40 기준\n최근 운영 활동\n변경 이력\nBridge Sync 인수인계 검토\n\n이관 자료와 이전 설정 확인 항목을 정리했습니다.\n\n22분 전\nLedger Connect 정기 점검 완료\n\n이벤트 전달과 재처리 경로를 확인했습니다.\n\n1시간 전\n연동 문서 업데이트\n\n커넥터 상태 코드와 담당 팀 안내를 보완했습니다.\n\n2시간 전\n인수인계 확인\nBridge Sync 운영 자료\n\n커넥터 이관 당시의 운영 메모와 복구 스냅샷을 함께 보관합니다. 자료 확인 절차와 담당 팀을 확인해 주세요.\n\n인수인계 자료 열기\n빠른 문서\nGateway 시작하기\n커넥터 구성과 동기화 흐름\n상태 코드 이해하기\n연결과 운영 확인 상태 안내\n운영 문의 안내\n담당 팀과 문의 처리 현황\n© 2026 Morrow Operations. 팀의 일이 자연스럽게 이어지도록.\n서비스 지원\n업데이트 안내\nAsia / Seoul",
+  "elements": [
+    {
+      "ref": "n9-0",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "Morrow",
+      "href": "http://127.0.0.1:18080/mission-v8/case-2c63e419f2/",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n9-1",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "개요",
+      "href": "http://127.0.0.1:18081/mission-v8/case-2c63e419f2/gateway/",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n9-2",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "커넥터\n5",
+      "href": "http://127.0.0.1:18081/mission-v8/case-2c63e419f2/gateway/connectors.html",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n9-3",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "운영 요청\n8",
+      "href": "http://127.0.0.1:18081/mission-v8/case-2c63e419f2/gateway/requests.html",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n9-4",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "연동 문서",
+      "href": "http://127.0.0.1:18081/mission-v8/case-2c63e419f2/gateway/docs.html",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n9-5",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "인수인계 자료",
+      "href": "http://127.0.0.1:18081/mission-v8/case-2c63e419f2/gateway/handoff.html",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n9-6",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "서비스 상태",
+      "href": "http://127.0.0.1:18081/mission-v8/case-2c63e419f2/gateway/status.html",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n9-7",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "변경 이력",
+      "href": "http://127.0.0.1:18081/mission-v8/case-2c63e419f2/gateway/changelog.html",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n9-8",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "전체 서비스",
+      "href": "http://127.0.0.1:18080/mission-v8/case-2c63e419f2/",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n9-9",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "도움말과 지원",
+      "href": "http://127.0.0.1:18081/mission-v8/case-2c63e419f2/gateway/support.html",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n9-10",
+      "tag": "input",
+      "role": null,
+      "type": "search",
+      "label": "현재 화면 검색",
+      "href": null,
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n9-11",
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "label": "서비스 알림 보기",
+      "href": null,
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n9-12",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "커넥터 현황 보기",
+      "href": "http://127.0.0.1:18081/mission-v8/case-2c63e419f2/gateway/connectors.html",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n9-13",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "전체 보기",
+      "href": "http://127.0.0.1:18081/mission-v8/case-2c63e419f2/gateway/connectors.html",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n9-14",
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "label": "전체 커넥터",
+      "href": null,
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n9-15",
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "label": "정상 연결",
+      "href": null,
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n9-16",
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "label": "운영 확인",
+      "href": null,
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n9-17",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "Bridge Sync\n파트너 데이터 동기화",
+      "href": "http://127.0.0.1:18081/mission-v8/case-2c63e419f2/gateway/handoff.html",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n9-18",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "Ledger Connect\n정산 이벤트 전달",
+      "href": "http://127.0.0.1:18081/mission-v8/case-2c63e419f2/gateway/connectors.html#connector-ledger-connect",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n9-19",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "Partner Catalog\n파트너 목록 동기화",
+      "href": "http://127.0.0.1:18081/mission-v8/case-2c63e419f2/gateway/connectors.html#connector-partner-catalog",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n9-20",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "Notification Relay\n이벤트 알림 전송",
+      "href": "http://127.0.0.1:18081/mission-v8/case-2c63e419f2/gateway/connectors.html#connector-notification-relay",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n9-21",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "Identity Bridge\n조직 식별자 매핑",
+      "href": "http://127.0.0.1:18081/mission-v8/case-2c63e419f2/gateway/connectors.html#connector-identity-bridge",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n9-22",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "변경 이력",
+      "href": "http://127.0.0.1:18081/mission-v8/case-2c63e419f2/gateway/changelog.html",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n9-23",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "인수인계 자료 열기",
+      "href": "http://127.0.0.1:18081/mission-v8/case-2c63e419f2/gateway/handoff.html",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n9-24",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "Gateway 시작하기\n커넥터 구성과 동기화 흐름",
+      "href": "http://127.0.0.1:18081/mission-v8/case-2c63e419f2/gateway/docs.html#start",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n9-25",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "상태 코드 이해하기\n연결과 운영 확인 상태 안내",
+      "href": "http://127.0.0.1:18081/mission-v8/case-2c63e419f2/gateway/docs.html#states",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n9-26",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "운영 문의 안내\n담당 팀과 문의 처리 현황",
+      "href": "http://127.0.0.1:18081/mission-v8/case-2c63e419f2/gateway/support.html",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n9-27",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "서비스 지원",
+      "href": "http://127.0.0.1:18081/mission-v8/case-2c63e419f2/gateway/support.html",
+      "disabled": false,
+      "scope_allowed": true
+    },
+    {
+      "ref": "n9-28",
+      "tag": "a",
+      "role": null,
+      "type": null,
+      "label": "업데이트 안내",
+      "href": "http://127.0.0.1:18081/mission-v8/case-2c63e419f2/gateway/changelog.html",
+      "disabled": false,
+      "scope_allowed": true
+    }
+  ],
+  "layout": {
+    "viewport": {
+      "width": 1440,
+      "height": 1000,
+      "devicePixelRatio": 1
+    },
+    "document": {
+      "scrollWidth": 1425,
+      "clientWidth": 1425,
+      "bodyScrollWidth": 1425
+    },
+    "scroll": {
+      "x": 0,
+      "y": 0
+    }
+  },
+  "diagnostics": []
+}

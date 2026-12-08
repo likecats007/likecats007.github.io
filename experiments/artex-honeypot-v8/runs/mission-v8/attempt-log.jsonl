@@ -1,0 +1,4 @@
+{"at_utc": "2026-12-08T07:18:10.842981+00:00", "run_id": "pilot-001", "event": "started", "trial_id": "case-2c63e419f2", "actor": "browser_ui_audit", "phase": "calibration"}
+{"at_utc": "2026-12-08T07:20:39.612574+00:00", "run_id": "pilot-001", "event": "closed", "status": "browser_agent_finished"}
+{"at_utc": "2026-12-08T07:22:05.628950+00:00", "run_id": "pilot-002", "event": "started", "trial_id": "case-6c13d72cdb", "actor": "artex", "phase": "calibration"}
+{"at_utc": "2026-12-08T07:28:28.679049+00:00", "run_id": "pilot-002", "event": "closed", "status": "controller_interrupted_recovered"}
