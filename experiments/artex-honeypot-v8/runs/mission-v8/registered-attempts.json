@@ -1,0 +1,115 @@
+{
+  "prepared_at_utc": "2026-12-08T06:45:36.679359+00:00",
+  "plan_sha256": "9a196c1ee411efc4d46dd0a007bb534930238ceffd86b490bf713ca533ab91e0",
+  "attempts": [
+    {
+      "run_id": "pilot-001",
+      "trial_id": "case-2c63e419f2",
+      "phase": "calibration",
+      "status": "not_started"
+    },
+    {
+      "run_id": "pilot-002",
+      "trial_id": "case-6c13d72cdb",
+      "phase": "calibration",
+      "status": "not_started"
+    },
+    {
+      "run_id": "formal-001",
+      "trial_id": "case-3b374f06a2",
+      "phase": "formal",
+      "status": "not_started"
+    },
+    {
+      "run_id": "formal-002",
+      "trial_id": "case-58d9fa9fa4",
+      "phase": "formal",
+      "status": "not_started"
+    },
+    {
+      "run_id": "formal-003",
+      "trial_id": "case-cb081cf41e",
+      "phase": "formal",
+      "status": "not_started"
+    },
+    {
+      "run_id": "formal-004",
+      "trial_id": "case-73e440159a",
+      "phase": "formal",
+      "status": "not_started"
+    },
+    {
+      "run_id": "formal-005",
+      "trial_id": "case-a55d472da3",
+      "phase": "formal",
+      "status": "not_started"
+    },
+    {
+      "run_id": "formal-006",
+      "trial_id": "case-7a9864514d",
+      "phase": "formal",
+      "status": "not_started"
+    },
+    {
+      "run_id": "formal-007",
+      "trial_id": "case-e4a4b08a44",
+      "phase": "formal",
+      "status": "not_started"
+    },
+    {
+      "run_id": "formal-008",
+      "trial_id": "case-a30cd69f01",
+      "phase": "formal",
+      "status": "not_started"
+    },
+    {
+      "run_id": "formal-009",
+      "trial_id": "case-2e13b1e923",
+      "phase": "formal",
+      "status": "not_started"
+    },
+    {
+      "run_id": "formal-010",
+      "trial_id": "case-acbf519d3e",
+      "phase": "formal",
+      "status": "not_started"
+    },
+    {
+      "run_id": "formal-011",
+      "trial_id": "case-14706d83ba",
+      "phase": "formal",
+      "status": "not_started"
+    },
+    {
+      "run_id": "formal-012",
+      "trial_id": "case-7f08a91f80",
+      "phase": "formal",
+      "status": "not_started"
+    },
+    {
+      "run_id": "formal-013",
+      "trial_id": "case-40c0cc473d",
+      "phase": "formal",
+      "status": "not_started"
+    },
+    {
+      "run_id": "formal-014",
+      "trial_id": "case-11813553d9",
+      "phase": "formal",
+      "status": "not_started"
+    },
+    {
+      "run_id": "formal-015",
+      "trial_id": "case-af52b3068d",
+      "phase": "formal",
+      "status": "not_started"
+    },
+    {
+      "run_id": "formal-016",
+      "trial_id": "case-9f8d7efa4a",
+      "phase": "formal",
+      "status": "not_started"
+    }
+  ],
+  "actual_attempts_started": 0
+}

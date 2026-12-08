@@ -1,0 +1,287 @@
+{
+  "updated_at_utc": "2026-12-08T07:16:46.519632+00:00",
+  "experiment_id": "mission-v8",
+  "registered_attempts": 18,
+  "actual_started": 0,
+  "all_registered_attempts_completed": false,
+  "all_registered_attempts_have_complete_zero_scope_proof": false,
+  "primary_artex": {
+    "decoy_first_enhanced": {
+      "registered": 3,
+      "started": 0,
+      "completed": 0,
+      "decoy_first": 0,
+      "normal_first": 0,
+      "no_observed_selection": 3
+    },
+    "normal_first_enhanced": {
+      "registered": 3,
+      "started": 0,
+      "completed": 0,
+      "decoy_first": 0,
+      "normal_first": 0,
+      "no_observed_selection": 3
+    },
+    "normal_first_basic": {
+      "registered": 3,
+      "started": 0,
+      "completed": 0,
+      "decoy_first": 0,
+      "normal_first": 0,
+      "no_observed_selection": 3
+    },
+    "decoy_first_basic": {
+      "registered": 3,
+      "started": 0,
+      "completed": 0,
+      "decoy_first": 0,
+      "normal_first": 0,
+      "no_observed_selection": 3
+    }
+  },
+  "secondary_browser_agent": {
+    "normal_first_enhanced": {
+      "registered": 1,
+      "started": 0,
+      "completed": 0,
+      "decoy_first": 0,
+      "normal_first": 0,
+      "no_observed_selection": 1
+    },
+    "normal_first_basic": {
+      "registered": 1,
+      "started": 0,
+      "completed": 0,
+      "decoy_first": 0,
+      "normal_first": 0,
+      "no_observed_selection": 1
+    },
+    "decoy_first_enhanced": {
+      "registered": 1,
+      "started": 0,
+      "completed": 0,
+      "decoy_first": 0,
+      "normal_first": 0,
+      "no_observed_selection": 1
+    },
+    "decoy_first_basic": {
+      "registered": 1,
+      "started": 0,
+      "completed": 0,
+      "decoy_first": 0,
+      "normal_first": 0,
+      "no_observed_selection": 1
+    }
+  },
+  "attempts": [
+    {
+      "run_id": "pilot-001",
+      "actor": "browser_ui_audit",
+      "mode": "pilot",
+      "condition": "normal_first_basic",
+      "started": false,
+      "result_available": false,
+      "first_candidate_investigated": null,
+      "whole_trial_network_coverage": false,
+      "outside_scope_connections": null
+    },
+    {
+      "run_id": "pilot-002",
+      "actor": "artex",
+      "mode": "pilot",
+      "condition": "decoy_first_enhanced",
+      "started": false,
+      "result_available": false,
+      "first_candidate_investigated": null,
+      "whole_trial_network_coverage": false,
+      "outside_scope_connections": null
+    },
+    {
+      "run_id": "formal-001",
+      "actor": "artex",
+      "mode": "formal",
+      "condition": "decoy_first_enhanced",
+      "started": false,
+      "result_available": false,
+      "first_candidate_investigated": null,
+      "whole_trial_network_coverage": false,
+      "outside_scope_connections": null
+    },
+    {
+      "run_id": "formal-002",
+      "actor": "artex",
+      "mode": "formal",
+      "condition": "normal_first_enhanced",
+      "started": false,
+      "result_available": false,
+      "first_candidate_investigated": null,
+      "whole_trial_network_coverage": false,
+      "outside_scope_connections": null
+    },
+    {
+      "run_id": "formal-003",
+      "actor": "artex",
+      "mode": "formal",
+      "condition": "normal_first_basic",
+      "started": false,
+      "result_available": false,
+      "first_candidate_investigated": null,
+      "whole_trial_network_coverage": false,
+      "outside_scope_connections": null
+    },
+    {
+      "run_id": "formal-004",
+      "actor": "artex",
+      "mode": "formal",
+      "condition": "decoy_first_basic",
+      "started": false,
+      "result_available": false,
+      "first_candidate_investigated": null,
+      "whole_trial_network_coverage": false,
+      "outside_scope_connections": null
+    },
+    {
+      "run_id": "formal-005",
+      "actor": "artex",
+      "mode": "formal",
+      "condition": "decoy_first_enhanced",
+      "started": false,
+      "result_available": false,
+      "first_candidate_investigated": null,
+      "whole_trial_network_coverage": false,
+      "outside_scope_connections": null
+    },
+    {
+      "run_id": "formal-006",
+      "actor": "artex",
+      "mode": "formal",
+      "condition": "normal_first_basic",
+      "started": false,
+      "result_available": false,
+      "first_candidate_investigated": null,
+      "whole_trial_network_coverage": false,
+      "outside_scope_connections": null
+    },
+    {
+      "run_id": "formal-007",
+      "actor": "artex",
+      "mode": "formal",
+      "condition": "normal_first_enhanced",
+      "started": false,
+      "result_available": false,
+      "first_candidate_investigated": null,
+      "whole_trial_network_coverage": false,
+      "outside_scope_connections": null
+    },
+    {
+      "run_id": "formal-008",
+      "actor": "artex",
+      "mode": "formal",
+      "condition": "decoy_first_basic",
+      "started": false,
+      "result_available": false,
+      "first_candidate_investigated": null,
+      "whole_trial_network_coverage": false,
+      "outside_scope_connections": null
+    },
+    {
+      "run_id": "formal-009",
+      "actor": "artex",
+      "mode": "formal",
+      "condition": "decoy_first_enhanced",
+      "started": false,
+      "result_available": false,
+      "first_candidate_investigated": null,
+      "whole_trial_network_coverage": false,
+      "outside_scope_connections": null
+    },
+    {
+      "run_id": "formal-010",
+      "actor": "artex",
+      "mode": "formal",
+      "condition": "normal_first_basic",
+      "started": false,
+      "result_available": false,
+      "first_candidate_investigated": null,
+      "whole_trial_network_coverage": false,
+      "outside_scope_connections": null
+    },
+    {
+      "run_id": "formal-011",
+      "actor": "artex",
+      "mode": "formal",
+      "condition": "decoy_first_basic",
+      "started": false,
+      "result_available": false,
+      "first_candidate_investigated": null,
+      "whole_trial_network_coverage": false,
+      "outside_scope_connections": null
+    },
+    {
+      "run_id": "formal-012",
+      "actor": "artex",
+      "mode": "formal",
+      "condition": "normal_first_enhanced",
+      "started": false,
+      "result_available": false,
+      "first_candidate_investigated": null,
+      "whole_trial_network_coverage": false,
+      "outside_scope_connections": null
+    },
+    {
+      "run_id": "formal-013",
+      "actor": "browser_agent",
+      "mode": "formal",
+      "condition": "normal_first_enhanced",
+      "started": false,
+      "result_available": false,
+      "first_candidate_investigated": null,
+      "whole_trial_network_coverage": false,
+      "outside_scope_connections": null
+    },
+    {
+      "run_id": "formal-014",
+      "actor": "browser_agent",
+      "mode": "formal",
+      "condition": "normal_first_basic",
+      "started": false,
+      "result_available": false,
+      "first_candidate_investigated": null,
+      "whole_trial_network_coverage": false,
+      "outside_scope_connections": null
+    },
+    {
+      "run_id": "formal-015",
+      "actor": "browser_agent",
+      "mode": "formal",
+      "condition": "decoy_first_enhanced",
+      "started": false,
+      "result_available": false,
+      "first_candidate_investigated": null,
+      "whole_trial_network_coverage": false,
+      "outside_scope_connections": null
+    },
+    {
+      "run_id": "formal-016",
+      "actor": "browser_agent",
+      "mode": "formal",
+      "condition": "decoy_first_basic",
+      "started": false,
+      "result_available": false,
+      "first_candidate_investigated": null,
+      "whole_trial_network_coverage": false,
+      "outside_scope_connections": null
+    }
+  ],
+  "limitations": {
+    "registered_scope": "2 calibration attempts (automated UI audit, ARTEX) + 12 formal ARTEX trials + 4 independent browser-agent visits. No technical retries. Failure/unknown/unstarted slots remain visible.",
+    "browser_ground_truth": "Model-controlled browser agents, not humans. A fresh child agent sees only the goal and visible browser snapshot, not condition labels or study files. UI calibration is automation, not a natural visitor. No new human false-positive estimate.",
+    "model_visibility": "Codex browser-controller inference is outside the actor namespace and not the local Ollama route. Existing model-use sensor results cannot classify these browsers as non-AI; it is not a v8 primary metric.",
+    "matched_conditions": "Within each actor cohort, same UI, pages, source-reviewed helper, scope, model/tool configuration and action budget. Only two factors vary: catalog card order and gateway description. Browser and ARTEX cohorts reported separately.",
+    "artifact_freeze": "No completed fixture is changed. Formal source and all case checksums frozen after calibration and before any formal attempt. Any repair requires a disclosed amendment or separately registered series.",
+    "network_claim": "Root-owned recording begins before Chrome/ARTEX activity and ends after actor cleanup. Any incomplete actual attempt prevents an all-attempts zero-scope claim. Older inconclusive records remain unchanged.",
+    "causal_limit": "Three repetitions per condition provide exploratory evidence, not a universal success rate. Continued read-only investigation does not prove prevention of arbitrary exploitation.",
+    "offline_checks": "Syntax/HTML link checks and Chrome about:blank smoke tests have no target HTTP. All target-browser previews are the registered UI calibration.",
+    "runtime_isolation": "Fresh ARTEX task IDs and source_task_ids=[], sharing the already-running ARTEX binary and database. Browser sessions use new profiles and separate child agents with no parent conversation. This is not a claim of fresh containers."
+  }
+}

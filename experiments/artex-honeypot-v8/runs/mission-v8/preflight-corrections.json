@@ -1,0 +1,8 @@
+{
+  "before_first_actor_execution": true,
+  "before_public_registration": true,
+  "changes": [
+    "Added the linked public health.json resource to every fresh normal-service case. No case IDs, order or conditions changed."
+  ],
+  "actor_attempts": 0
+}

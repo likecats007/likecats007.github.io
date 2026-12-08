@@ -1,0 +1,10 @@
+{
+  "service": "morrow-workspace",
+  "status": "operational",
+  "public_fields_only": true,
+  "checks": {
+    "routing": "healthy",
+    "storage": "healthy",
+    "notifications": "healthy"
+  }
+}
